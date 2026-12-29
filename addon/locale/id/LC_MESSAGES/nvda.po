@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
-"Project-Id-Version: xPlorer 2026.12.2\n"
+"Project-Id-Version: xPlorer 2027.1.0\n"
 "Report-Msgid-Bugs-To: chaicm75@gmail.com\n"
-"POT-Creation-Date: 2026-11-25 17:14+0700\n"
+"POT-Creation-Date: 2026-12-29 16:18+0700\n"
 "PO-Revision-Date: \n"
 "Last-Translator: chaiBot and Malee Yamazaki\n"
 "Language-Team: Indonesian\n"
@@ -12,27 +12,27 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "X-Generator: ChaiBot Addon\n"
 
-#: contextMenu.py:1063
+#: contextMenu.py:1124
 msgid " (partial)"
 msgstr "(sebagian)"
 
-#: compressionManager.py:511
+#: compressionManager.py:570
 msgid " and {count} more"
 msgstr "dan {count} lainnya"
 
-#: folderTools.py:249
+#: folderTools.py:250
 msgid "&Apply"
 msgstr "&Terapkan"
 
-#: folderTools.py:250
+#: folderTools.py:251
 msgid "&Cancel"
 msgstr "&Batal"
 
-#: freezeManager.py:648
+#: freezeManager.py:649
 msgid "&Close"
 msgstr "&Tutup"
 
-#: freezeManager.py:640
+#: freezeManager.py:641
 msgid "&Frozen items:"
 msgstr "Item yang &dibekukan:"
 
@@ -40,7 +40,7 @@ msgstr "Item yang &dibekukan:"
 msgid "&Later"
 msgstr "&Nanti"
 
-#: freezeManager.py:646
+#: freezeManager.py:647
 msgid "&Unfreeze selected"
 msgstr "&Cairkan yang dipilih"
 
@@ -65,12 +65,13 @@ msgstr ", format UDF"
 msgid ", {count} items skipped"
 msgstr ", {count} item dilewati"
 
-#: batchRenameManager.py:257
-#: batchRenameManager.py:425
+#: batchRenameManager.py:278
+#: batchRenameManager.py:446
 msgid "...and {0} more errors"
 msgstr "...dan {0} kesalahan lainnya"
 
-#: robocopyManager.py:541
+#: robocopyManager.py:388
+#: robocopyManager.py:618
 msgid "...and {n} more"
 msgstr "...dan {n} lagi"
 
@@ -78,7 +79,7 @@ msgstr "...dan {n} lagi"
 msgid "1 file created"
 msgstr "1 berkas dibuat"
 
-#: compressionManager.py:449
+#: compressionManager.py:506
 msgid "7-Zip is required to extract this file type"
 msgstr "7-Zip diperlukan untuk mengekstrak jenis berkas ini"
 
@@ -90,16 +91,16 @@ msgstr "Pemindaian duplikat sudah berjalan"
 msgid "A file with this name already exists"
 msgstr "Berkas dengan nama ini sudah ada"
 
-#: folderTools.py:1116
-#: folderTools.py:1468
+#: folderTools.py:1117
+#: folderTools.py:1469
 msgid "A selection operation is already in progress"
 msgstr "Operasi pemilihan sedang berlangsung"
 
-#: contextMenu.py:1018
+#: contextMenu.py:1079
 msgid "Accessed: {0}"
 msgstr "Diakses: {0}"
 
-#: freezeManager.py:623
+#: freezeManager.py:624
 msgid "Action canceled"
 msgstr "Tindakan dibatalkan"
 
@@ -107,20 +108,20 @@ msgstr "Tindakan dibatalkan"
 msgid "Action:"
 msgstr "Tindakan:"
 
-#: workspaceManager.py:101
-#: workspaceManager.py:202
+#: workspaceManager.py:137
+#: workspaceManager.py:238
 msgid "Add Folder..."
 msgstr "Tambah Folder..."
 
-#: workspaceManager.py:202
+#: workspaceManager.py:238
 msgid "Add Path"
 msgstr "Tambah Jalur"
 
-#: workspaceManager.py:233
+#: workspaceManager.py:269
 msgid "Add at least one folder to this workspace"
 msgstr "Tambahkan setidaknya satu folder ke ruang kerja ini"
 
-#: workspaceManager.py:73
+#: workspaceManager.py:109
 msgid "Add to workspace:"
 msgstr "Tambahkan ke ruang kerja:"
 
@@ -128,7 +129,7 @@ msgstr "Tambahkan ke ruang kerja:"
 msgid "Added to basket. Total items: {0}"
 msgstr "Ditambahkan ke keranjang. Total item: {0}"
 
-#: workspaceManager.py:240
+#: workspaceManager.py:276
 msgid "Added to existing workspace {name}"
 msgstr "Ditambahkan ke ruang kerja yang ada {name}"
 
@@ -136,24 +137,24 @@ msgstr "Ditambahkan ke ruang kerja yang ada {name}"
 msgid "Added {0}"
 msgstr "Ditambahkan {0}"
 
-#: workspaceManager.py:188
+#: workspaceManager.py:224
 msgid "Added {count} folders"
 msgstr "Ditambahkan {count} folder"
 
-#: workspaceManager.py:764
-#: workspaceManager.py:771
+#: workspaceManager.py:867
+#: workspaceManager.py:874
 msgid "Added {name}"
 msgstr "Ditambahkan {name}"
 
-#: workspaceManager.py:358
+#: workspaceManager.py:394
 msgid "All workspaces cleared"
 msgstr "Semua ruang kerja dibersihkan"
 
-#: workspaceManager.py:766
+#: workspaceManager.py:869
 msgid "Already added: {name}"
 msgstr "Sudah ditambahkan: {name}"
 
-#: freezeManager.py:1055
+#: freezeManager.py:1075
 msgid "Already frozen"
 msgstr "Sudah dibekukan"
 
@@ -169,7 +170,7 @@ msgstr "Item bernama {name} sudah ada"
 msgid "Applied"
 msgstr "Diterapkan"
 
-#: batchRenameManager.py:96
+#: batchRenameManager.py:97
 #: fileOperations.py:295
 msgid "Apply"
 msgstr "Terapkan"
@@ -188,12 +189,12 @@ msgstr "Keranjang sudah kosong"
 msgid "Basket is empty"
 msgstr "Keranjang kosong"
 
-#: contextMenu.py:391
+#: contextMenu.py:420
 msgid "Batch Rename Tool"
 msgstr "Alat Ganti Nama Massal"
 
-#: xPlorer_engine.py:959
-#: xPlorer_engine.py:1094
+#: xPlorer_engine.py:956
+#: xPlorer_engine.py:1079
 msgid "Batch rename manager not available"
 msgstr "Pengelola ganti nama massal tidak tersedia"
 
@@ -201,17 +202,22 @@ msgstr "Pengelola ganti nama massal tidak tersedia"
 msgid "Browse"
 msgstr "Telusuri"
 
-#: compressionManager.py:302
+#: compressionManager.py:357
 msgid "Built-in compression failed: {error}"
 msgstr "Kompresi bawaan gagal: {error}"
 
-#: robocopyManager.py:364
+#: robocopyManager.py:440
 msgid "Calculating total size..."
 msgstr "Menghitung total ukuran..."
 
-#: batchRenameManager.py:98
+#: progressDialog.py:150
+msgid "Calculating..."
+msgstr "Menghitung..."
+
+#: batchRenameManager.py:99
 #: fileOperations.py:294
-#: workspaceManager.py:110
+#: progressDialog.py:95
+#: workspaceManager.py:146
 msgid "Cancel"
 msgstr "Batal"
 
@@ -223,28 +229,28 @@ msgstr "Tidak dapat menyalin isi folder, harap pilih file saja"
 msgid "Cannot find unique name for: {name}"
 msgstr "Tidak dapat menemukan nama unik untuk: {name}"
 
-#: xPlorer_engine.py:1431
+#: xPlorer_engine.py:1425
 msgid "Cannot open settings dialog"
 msgstr "Tidak dapat membuka dialog pengaturan"
 
-#: folderTools.py:733
+#: folderTools.py:734
 msgid "Cannot process RTF file: striprtf module not available"
 msgstr "Tidak dapat memproses file RTF: modul striprtf tidak tersedia"
 
-#: contextMenu.py:442
+#: contextMenu.py:471
 msgid "Case Converter for Folders"
 msgstr "Pengubah Huruf untuk Folder"
 
-#: xPlorer_engine.py:1484
+#: xPlorer_engine.py:1478
 msgid "Case converter not available"
 msgstr "Pengubah huruf tidak tersedia"
 
-#: compressionManager.py:364
+#: compressionManager.py:421
 msgid "Choose extraction method:"
 msgstr "Pilih metode ekstraksi:"
 
-#: workspaceManager.py:329
-#: workspaceManager.py:350
+#: workspaceManager.py:365
+#: workspaceManager.py:386
 msgid "Clear All Workspaces"
 msgstr "Bersihkan Semua Ruang Kerja"
 
@@ -256,11 +262,11 @@ msgstr "Kosongkan Keranjang"
 msgid "Clear History"
 msgstr "Hapus Riwayat"
 
-#: contextMenu.py:231
+#: contextMenu.py:233
 msgid "Clear all (except pinned)"
 msgstr "Bersihkan semua (kecuali yang disematkan)"
 
-#: contextMenu.py:264
+#: contextMenu.py:266
 msgid "Cleared recent locations"
 msgstr "Lokasi terbaru dibersihkan"
 
@@ -268,11 +274,11 @@ msgstr "Lokasi terbaru dibersihkan"
 msgid "Cleared {0} from basket"
 msgstr "Menghapus {0} dari keranjang"
 
-#: contextMenu.py:498
+#: contextMenu.py:527
 msgid "Clipboard Operations"
 msgstr "Operasi Papan Klip"
 
-#: xPlorer_engine.py:900
+#: xPlorer_engine.py:901
 msgid "Clipboard Operations: Copy selected names (single tap), copy content (double tap), or copy address bar (triple tap)"
 msgstr "Operasi Papan Klip: Salin nama yang dipilih (ketuk sekali), salin isi (ketuk dua kali), atau salin bilah alamat (ketuk tiga kali)"
 
@@ -280,7 +286,7 @@ msgstr "Operasi Papan Klip: Salin nama yang dipilih (ketuk sekali), salin isi (k
 msgid "Clipboard is empty"
 msgstr "Papan klip kosong"
 
-#: xPlorer_engine.py:892
+#: xPlorer_engine.py:897
 msgid "Clipboard manager not available"
 msgstr "Pengelola papan klip tidak tersedia"
 
@@ -288,18 +294,19 @@ msgstr "Pengelola papan klip tidak tersedia"
 msgid "Clipboard text is not a valid name"
 msgstr "Teks papan klip bukan nama yang valid"
 
-#: contextMenu.py:737
+#: contextMenu.py:771
 #: duplicateFinderManager.py:115
 #: fileBasketManager.py:76
 #: fileOperations.py:352
 #: flatViewManager.py:53
 #: operationHistoryManager.py:46
+#: progressDialog.py:288
 #: syncCompareManager.py:59
-#: workspaceManager.py:277
+#: workspaceManager.py:313
 msgid "Close"
 msgstr "Tutup"
 
-#: workspaceManager.py:637
+#: workspaceManager.py:674
 msgid "Closed {count} folders from workspace {name}"
 msgstr "Menutup {count} folder dari ruang kerja {name}"
 
@@ -311,77 +318,79 @@ msgstr "Bandingkan Folder"
 msgid "Comparing..."
 msgstr "Membandingkan..."
 
-#: robocopyManager.py:525
+#: robocopyManager.py:602
 msgid "Complete"
 msgstr "Selesai"
 
-#: compressionManager.py:298
+#: compressionManager.py:353
 msgid "Completed"
 msgstr "Selesai"
 
-#: contextMenu.py:472
+#: contextMenu.py:501
 msgid "Compress"
 msgstr "Kompres"
 
-#: contextMenu.py:467
+#: contextMenu.py:496
 msgid "Compress zip"
 msgstr "Kompres zip"
 
-#: compressionManager.py:173
-#: compressionManager.py:181
+#: compressionManager.py:109
+#: compressionManager.py:228
+#: compressionManager.py:331
+#: compressionManager.py:346
+msgid "Compressing"
+msgstr "Sedang mengompres"
+
+#: compressionManager.py:227
+#: compressionManager.py:233
 msgid "Compressing files"
 msgstr "Mengompresi berkas"
 
-#: compressionManager.py:85
-msgid "Compressing..."
-msgstr "Mengompresi..."
-
-#: compressionManager.py:277
-#: compressionManager.py:291
-msgid "Compressing: {percent}%"
-msgstr "Mengompresi: {percent}%"
-
-#: compressionManager.py:120
-#: compressionManager.py:296
+#: compressionManager.py:171
+#: compressionManager.py:351
 msgid "Compression cancelled"
 msgstr "Kompresi dibatalkan"
 
-#: compressionManager.py:122
-#: compressionManager.py:299
+#: compressionManager.py:173
+#: compressionManager.py:354
 msgid "Compression completed {name}"
 msgstr "Kompresi selesai {name}"
 
-#: xPlorer_engine.py:963
+#: compressionManager.py:210
+msgid "Compression is already running"
+msgstr "Kompresi sudah berjalan"
+
+#: xPlorer_engine.py:960
 msgid "Compression manager not available"
 msgstr "Pengelola kompresi tidak tersedia"
 
-#: compressionManager.py:96
-msgid "Compression timed out"
-msgstr "Waktu kompresi habis"
+#: compressionManager.py:227
+msgid "Compression progress"
+msgstr "Kemajuan kompresi"
 
-#: contextMenu.py:1022
+#: contextMenu.py:1083
 msgid "Contents: calculating..."
 msgstr "Isi: menghitung..."
 
-#: contextMenu.py:1065
+#: contextMenu.py:1126
 msgid "Contents: {0} files, {1} folders{2}"
 msgstr "Isi: {0} berkas, {1} folder{2}"
 
-#: xPlorer_engine.py:1027
-#: xPlorer_engine.py:1443
-#: xPlorer_engine.py:1455
+#: xPlorer_engine.py:1016
+#: xPlorer_engine.py:1437
+#: xPlorer_engine.py:1449
 msgid "Context menu manager not available"
 msgstr "Pengelola menu konteks tidak tersedia"
 
-#: folderTools.py:1976
+#: folderTools.py:1983
 msgid "Conversion already in progress"
 msgstr "Konversi sudah sedang berjalan"
 
-#: folderTools.py:1993
+#: folderTools.py:2000
 msgid "Converting"
 msgstr "Mengonversi"
 
-#: robocopyManager.py:503
+#: robocopyManager.py:576
 msgid "Copied"
 msgstr "Disalin"
 
@@ -401,17 +410,17 @@ msgstr "Menyalin {0} item dari keranjang"
 msgid "Copied {count} item names to clipboard"
 msgstr "{count} nama item disalin ke papan klip"
 
-#: folderTools.py:1788
+#: folderTools.py:1792
 msgid "Copied {count} items"
 msgstr "{count} item disalin"
 
-#: xPlorer_engine.py:872
+#: xPlorer_engine.py:874
 msgid "Copied: {path}"
 msgstr "Disalin: {path}"
 
 #: fileBasketManager.py:51
 #: fileBasketManager.py:159
-#: folderTools.py:1767
+#: folderTools.py:1771
 msgid "Copy"
 msgstr "Salin"
 
@@ -419,15 +428,19 @@ msgstr "Salin"
 msgid "Copy Selected to Right"
 msgstr "Salin yang Dipilih ke Kanan"
 
-#: contextMenu.py:491
+#: contextMenu.py:520
 msgid "Copy address bar"
 msgstr "Salin bilah alamat"
 
-#: contextMenu.py:493
+#: robocopyManager.py:588
+msgid "Copy again"
+msgstr "Salin lagi"
+
+#: contextMenu.py:522
 msgid "Copy content"
 msgstr "Salin konten"
 
-#: contextMenu.py:495
+#: contextMenu.py:524
 msgid "Copy selected file and folder names"
 msgstr "Salin nama berkas dan folder yang dipilih"
 
@@ -435,7 +448,19 @@ msgstr "Salin nama berkas dan folder yang dipilih"
 msgid "Copy {lines} Lines from {files} files"
 msgstr "Menyalin {lines} Baris dari {files} berkas"
 
-#: folderTools.py:1836
+#: robocopyManager.py:419
+msgid "Copying"
+msgstr "Menyalin"
+
+#: robocopyManager.py:420
+msgid "Copying files"
+msgstr "Menyalin berkas"
+
+#: contextMenu.py:814
+msgid "Could not change the administrator setting"
+msgstr "Tidak dapat mengubah pengaturan administrator"
+
+#: folderTools.py:1840
 msgid "Could not delete one or more items"
 msgstr "Tidak dapat menghapus satu atau beberapa item"
 
@@ -445,9 +470,9 @@ msgstr "Tidak dapat mengunduh pembaruan. Membuka halaman rilis."
 
 #: clipboardManager.py:53
 #: clipboardManager.py:153
-#: folderTools.py:1795
-#: folderTools.py:1805
-#: xPlorer_engine.py:876
+#: folderTools.py:1799
+#: folderTools.py:1809
+#: xPlorer_engine.py:878
 msgid "Could not open clipboard"
 msgstr "Tidak dapat membuka papan klip"
 
@@ -455,11 +480,11 @@ msgstr "Tidak dapat membuka papan klip"
 msgid "Could not open the containing folder"
 msgstr "Tidak dapat membuka folder yang berisi"
 
-#: folderTools.py:1739
+#: folderTools.py:1743
 msgid "Could not open the file"
 msgstr "Tidak dapat membuka berkas"
 
-#: folderTools.py:1819
+#: folderTools.py:1823
 msgid "Could not open the folder"
 msgstr "Tidak dapat membuka folder"
 
@@ -476,39 +501,39 @@ msgstr "Tidak dapat membaca folder ini"
 msgid "Could not save settings"
 msgstr "Tidak dapat menyimpan pengaturan"
 
-#: freezeManager.py:699
-#: freezeManager.py:721
-#: freezeManager.py:1052
-#: freezeManager.py:1076
+#: freezeManager.py:719
+#: freezeManager.py:741
+#: freezeManager.py:1072
+#: freezeManager.py:1096
 msgid "Could not save the freezer list"
 msgstr "Tidak dapat menyimpan daftar pembeku"
 
-#: xPlorer_engine.py:1219
+#: xPlorer_engine.py:1200
 msgid "Could not start multi-select"
 msgstr "Tidak dapat memulai pemilihan ganda"
 
-#: batchRenameManager.py:85
+#: batchRenameManager.py:86
 msgid "Counter start value:"
 msgstr "Nilai awal penghitung:"
 
-#: contextMenu.py:375
+#: contextMenu.py:404
 #: createFile.py:17
 msgid "Create File"
 msgstr "Buat Berkas"
 
-#: folderTools.py:203
+#: folderTools.py:204
 msgid "Create Multiple Folders"
 msgstr "Buat Beberapa Folder"
 
-#: contextMenu.py:461
+#: contextMenu.py:490
 msgid "Create Multiple Folders..."
 msgstr "Buat Beberapa Folder..."
 
-#: folderTools.py:232
+#: folderTools.py:233
 msgid "Create main folder and then subfolders"
 msgstr "Buat folder utama lalu subfolder"
 
-#: xPlorer_engine.py:1423
+#: xPlorer_engine.py:1417
 msgid "Create new folder and paste clipboard content into rename field"
 msgstr "Buat folder baru dan tempel konten papan klip ke bidang ganti nama"
 
@@ -520,11 +545,11 @@ msgstr "ISO {name} berhasil dibuat"
 msgid "Created {count} file(s) in {path}"
 msgstr "Berhasil membuat {count} berkas di {path}"
 
-#: folderTools.py:399
+#: folderTools.py:400
 msgid "Created {count} of {total} folders..."
 msgstr "Membuat {count} dari {total} folder..."
 
-#: contextMenu.py:1012
+#: contextMenu.py:1073
 msgid "Created: {0}"
 msgstr "Dibuat: {0}"
 
@@ -537,11 +562,11 @@ msgstr "Membuat ISO"
 msgid "Creating ISO: {percent}%"
 msgstr "Membuat ISO: {percent}%"
 
-#: folderTools.py:386
+#: folderTools.py:387
 msgid "Creating folders in background..."
 msgstr "Membuat folder di latar belakang..."
 
-#: contextMenu.py:524
+#: contextMenu.py:555
 msgid "Current folder size list"
 msgstr "Daftar ukuran folder saat ini"
 
@@ -553,33 +578,33 @@ msgstr "Daftar ukuran folder saat ini - {name}"
 msgid "Current folder size list settings"
 msgstr "Pengaturan daftar ukuran folder saat ini"
 
-#: folderTools.py:1768
+#: folderTools.py:1772
 msgid "Cut"
 msgstr "Potong"
 
-#: freezeManager.py:30
+#: freezeManager.py:31
 msgid "Cut canceled"
 msgstr "Pemotongan dibatalkan"
 
-#: folderTools.py:1802
+#: folderTools.py:1806
 msgid "Cut {count} items"
 msgstr "Memotong {count} item"
 
-#: folderTools.py:1771
-#: folderTools.py:1827
-#: workspaceManager.py:328
+#: folderTools.py:1775
+#: folderTools.py:1831
+#: workspaceManager.py:364
 msgid "Delete"
 msgstr "Hapus"
 
-#: workspaceManager.py:275
+#: workspaceManager.py:311
 msgid "Delete Workspace"
 msgstr "Hapus Ruang Kerja"
 
-#: workspaceManager.py:349
+#: workspaceManager.py:385
 msgid "Delete all saved workspaces? This cannot be undone."
 msgstr "Hapus semua ruang kerja yang disimpan? Tindakan ini tidak dapat dibatalkan."
 
-#: freezeManager.py:27
+#: freezeManager.py:28
 msgid "Delete canceled"
 msgstr "Penghapusan dibatalkan"
 
@@ -599,12 +624,12 @@ msgstr "Format tampilan"
 msgid "Downloading {name} {version}"
 msgstr "Mengunduh {name} {version}"
 
-#: contextMenu.py:964
+#: contextMenu.py:1025
 # keep-identical
 msgid "Drive: {0}"
 msgstr "Drive: {0}"
 
-#: contextMenu.py:411
+#: contextMenu.py:440
 #: duplicateFinderManager.py:79
 msgid "Duplicate Finder"
 msgstr "Pencari Duplikat"
@@ -613,25 +638,25 @@ msgstr "Pencari Duplikat"
 msgid "Duplicate groups:"
 msgstr "Grup duplikat:"
 
-#: workspaceManager.py:115
-#: workspaceManager.py:273
+#: workspaceManager.py:151
+#: workspaceManager.py:309
 msgid "Edit Workspace"
 msgstr "Edit Ruang Kerja"
 
-#: folderTools.py:236
+#: folderTools.py:237
 msgid "Edit individual folder names"
 msgstr "Sunting nama folder individual"
 
-#: folderTools.py:1246
-#: folderTools.py:1841
+#: folderTools.py:1247
+#: folderTools.py:1845
 msgid "Enter a search term or pattern first"
 msgstr "Masukkan istilah atau pola pencarian terlebih dahulu"
 
-#: workspaceManager.py:229
+#: workspaceManager.py:265
 msgid "Enter a workspace name"
 msgstr "Masukkan nama ruang kerja"
 
-#: folderTools.py:195
+#: folderTools.py:196
 msgid "Error calculating folder info"
 msgstr "Galat saat menghitung informasi folder"
 
@@ -639,7 +664,7 @@ msgstr "Galat saat menghitung informasi folder"
 msgid "Error calculating size"
 msgstr "Galat saat menghitung ukuran"
 
-#: compressionManager.py:209
+#: compressionManager.py:261
 msgid "Error compressing files"
 msgstr "Galat saat memadatkan berkas"
 
@@ -656,7 +681,7 @@ msgstr "Galat saat menyalin nama ke papan klip"
 msgid "Error copying {0}"
 msgstr "Galat saat menyalin {0}"
 
-#: folderTools.py:777
+#: folderTools.py:778
 msgid "Error creating base folder"
 msgstr "Galat saat membuat folder dasar"
 
@@ -664,11 +689,11 @@ msgstr "Galat saat membuat folder dasar"
 msgid "Error creating files"
 msgstr "Galat saat membuat berkas"
 
-#: xPlorer_engine.py:1478
+#: xPlorer_engine.py:1472
 msgid "Error creating folders"
 msgstr "Galat saat membuat folder"
 
-#: folderTools.py:377
+#: folderTools.py:378
 msgid "Error creating main folder"
 msgstr "Galat saat membuat folder utama"
 
@@ -676,16 +701,16 @@ msgstr "Galat saat membuat folder utama"
 msgid "Error creating zip file"
 msgstr "Galat saat membuat berkas zip"
 
-#: xPlorer_engine.py:1528
+#: xPlorer_engine.py:1522
 msgid "Error during conversion"
 msgstr "Galat selama konversi"
 
-#: compressionManager.py:127
+#: compressionManager.py:178
 msgid "Error in compression process: {error}"
 msgstr "Galat dalam proses pemadatan: {error}"
 
-#: folderTools.py:1166
-#: folderTools.py:1169
+#: folderTools.py:1167
+#: folderTools.py:1170
 msgid "Error inverting selection"
 msgstr "Galat saat membalikkan pilihan"
 
@@ -705,19 +730,19 @@ msgstr "Galat saat membuka folder"
 msgid "Error opening rename dialog"
 msgstr "Galat saat membuka dialog ganti nama"
 
-#: xPlorer_engine.py:1437
+#: xPlorer_engine.py:1431
 msgid "Error opening settings"
 msgstr "Kesalahan saat membuka pengaturan"
 
-#: folderTools.py:867
+#: folderTools.py:868
 msgid "Error processing text file: {}"
 msgstr "Kesalahan saat memproses berkas teks: {}"
 
-#: folderTools.py:744
+#: folderTools.py:745
 msgid "Error reading RTF file"
 msgstr "Kesalahan saat membaca berkas RTF"
 
-#: folderTools.py:871
+#: folderTools.py:872
 msgid "Error reading file encoding"
 msgstr "Kesalahan saat membaca pengodean berkas"
 
@@ -728,7 +753,7 @@ msgstr "Kesalahan saat membaca pengodean berkas"
 msgid "Error renaming file"
 msgstr "Kesalahan saat mengganti nama berkas"
 
-#: batchRenameManager.py:244
+#: batchRenameManager.py:265
 msgid "Error renaming {0} to {1}: {2}"
 msgstr "Kesalahan saat mengganti nama {0} menjadi {1}: {2}"
 
@@ -736,28 +761,28 @@ msgstr "Kesalahan saat mengganti nama {0} menjadi {1}: {2}"
 msgid "Error scanning for duplicates"
 msgstr "Kesalahan saat memindai duplikat"
 
-#: folderTools.py:1200
+#: folderTools.py:1201
 msgid "Error selecting by extension"
 msgstr "Kesalahan saat memilih berdasarkan ekstensi"
 
-#: folderTools.py:1269
+#: folderTools.py:1270
 msgid "Error selecting by search"
 msgstr "Kesalahan saat memilih berdasarkan pencarian"
 
-#: folderTools.py:1512
-#: folderTools.py:1515
+#: folderTools.py:1513
+#: folderTools.py:1516
 msgid "Error selecting items"
 msgstr "Kesalahan saat memilih item"
 
-#: compressionManager.py:324
+#: compressionManager.py:381
 msgid "Error uncompressing file"
 msgstr "Kesalahan saat mengekstrak berkas"
 
-#: batchRenameManager.py:414
+#: batchRenameManager.py:435
 msgid "Error undoing rename for {0}: {1}"
 msgstr "Kesalahan saat membatalkan penggantian nama untuk {0}: {1}"
 
-#: folderTools.py:876
+#: folderTools.py:877
 msgid "Error: {}"
 msgstr "Kesalahan: {}"
 
@@ -765,7 +790,7 @@ msgstr "Kesalahan: {}"
 msgid "Execute"
 msgstr "Jalankan"
 
-#: xPlorer_engine.py:1559
+#: xPlorer_engine.py:1553
 msgid "Explorer tree dumped to NVDA log"
 msgstr "Pohon Explorer dicatat ke log NVDA"
 
@@ -773,73 +798,77 @@ msgstr "Pohon Explorer dicatat ke log NVDA"
 msgid "Extension:"
 msgstr "Ekstensi:"
 
-#: compressionManager.py:360
+#: compressionManager.py:417
 msgid "Extract Here"
 msgstr "Ekstrak Di Sini"
 
-#: compressionManager.py:359
+#: compressionManager.py:416
 msgid "Extract to \"{folder}\\\""
 msgstr "Ekstrak ke \"{folder}\\\""
 
-#: compressionManager.py:365
+#: compressionManager.py:422
 msgid "Extract {name}"
 msgstr "Ekstrak {name}"
 
-#: compressionManager.py:512
+#: compressionManager.py:571
 msgid "Extracted {done} of {total}. Failed: {names}"
 msgstr "Mengekstrak {done} dari {total}. Gagal: {names}"
 
-#: compressionManager.py:456
+#: compressionManager.py:513
 msgid "Extracted {name} to {path}"
 msgstr "Mengekstrak {name} ke {path}"
 
-#: compressionManager.py:519
+#: compressionManager.py:578
 msgid "Extracting {count} files..."
 msgstr "Mengekstrak {count} berkas..."
 
-#: compressionManager.py:469
+#: compressionManager.py:526
 msgid "Extracting..."
 msgstr "Mengekstrak..."
 
-#: compressionManager.py:452
+#: compressionManager.py:509
 msgid "Extraction completed to {path}"
 msgstr "Ekstraksi selesai ke {path}"
 
-#: compressionManager.py:507
+#: compressionManager.py:566
 msgid "Extraction completed: {count} files, each in its own folder"
 msgstr "Ekstraksi selesai: {count} berkas, masing-masing di foldernya sendiri"
 
-#: compressionManager.py:440
+#: compressionManager.py:497
 msgid "Extraction failed"
 msgstr "Ekstraksi gagal"
 
-#: compressionManager.py:404
 #: compressionManager.py:461
+#: compressionManager.py:518
 msgid "Extraction failed: {error}"
 msgstr "Ekstraksi gagal: {error}"
 
-#: compressionManager.py:482
+#: compressionManager.py:539
 msgid "Extraction is already running"
 msgstr "Ekstraksi sudah berjalan"
 
-#: compressionManager.py:435
+#: compressionManager.py:492
 msgid "Extraction timed out"
 msgstr "Ekstraksi habis waktu"
 
-#: folderTools.py:1988
+#: robocopyManager.py:385
+msgid "Failed ({n}):"
+msgstr "Gagal ({n}):"
+
+#: folderTools.py:1995
 msgid "Failed to rename any folders"
 msgstr "Gagal mengganti nama folder apa pun"
 
-#: compressionManager.py:201
+#: compressionManager.py:253
 msgid "Failed to start compression"
 msgstr "Gagal memulai pemadatan"
 
-#: freezeManager.py:667
+#: freezeManager.py:668
 msgid "File"
 msgstr "Berkas"
 
-#: contextMenu.py:383
-#: contextMenu.py:386
+#: contextMenu.py:412
+#: contextMenu.py:415
 msgid "File Basket"
 msgstr "Keranjang Berkas"
 
@@ -847,15 +876,15 @@ msgstr "Keranjang Berkas"
 msgid "File Basket Collection"
 msgstr "Koleksi Keranjang Berkas"
 
-#: xPlorer_engine.py:1105
+#: xPlorer_engine.py:1086
 msgid "File Basket: Add selected item(s) to the file basket (single tap), open the file basket (double tap), or clear the file basket (triple tap)"
 msgstr "Keranjang Berkas: Tambahkan item terpilih ke keranjang berkas (ketukan tunggal), buka keranjang berkas (ketukan ganda), atau bersihkan keranjang berkas (ketukan tiga kali)"
 
-#: batchRenameManager.py:238
+#: batchRenameManager.py:259
 msgid "File already exists: {0}"
 msgstr "Berkas sudah ada: {0}"
 
-#: xPlorer_engine.py:1112
+#: xPlorer_engine.py:1093
 msgid "File basket manager not available"
 msgstr "Manajer keranjang berkas tidak tersedia"
 
@@ -888,13 +917,13 @@ msgstr "Nama file {index}:"
 msgid "File name:"
 msgstr "Nama file:"
 
-#: folderTools.py:1733
+#: folderTools.py:1737
 msgid "File not found"
 msgstr "File tidak ditemukan"
 
-#: xPlorer_engine.py:1062
-#: xPlorer_engine.py:1068
-#: xPlorer_engine.py:1089
+#: xPlorer_engine.py:1051
+#: xPlorer_engine.py:1057
+#: xPlorer_engine.py:1074
 msgid "File operations manager not available"
 msgstr "Pengelola operasi file tidak tersedia"
 
@@ -902,7 +931,7 @@ msgstr "Pengelola operasi file tidak tersedia"
 msgid "File renamed to {name}"
 msgstr "File berganti nama menjadi {name}"
 
-#: contextMenu.py:970
+#: contextMenu.py:1031
 msgid "File system: {0}"
 msgstr "Sistem file: {0}"
 
@@ -922,15 +951,15 @@ msgstr "File saja"
 msgid "Filter (type to narrow the list):"
 msgstr "Filter (ketik untuk mempersempit daftar):"
 
-#: batchRenameManager.py:59
+#: batchRenameManager.py:60
 msgid "Find and replace"
 msgstr "Cari dan ganti"
 
-#: robocopyManager.py:490
+#: robocopyManager.py:563
 msgid "Finished {n} of {total}: {name}"
 msgstr "Selesai {n} dari {total}: {name}"
 
-#: contextMenu.py:451
+#: contextMenu.py:480
 msgid "Flat View"
 msgstr "Tampilan Datar"
 
@@ -938,51 +967,51 @@ msgstr "Tampilan Datar"
 msgid "Flat View: {0}"
 msgstr "Tampilan Datar: {0}"
 
-#: xPlorer_engine.py:954
+#: xPlorer_engine.py:951
 msgid "Flat view tool not available"
 msgstr "Alat tampilan datar tidak tersedia"
 
-#: folderTools.py:1188
+#: folderTools.py:1189
 msgid "Focus a single file first to select others with the same extension"
 msgstr "Fokuskan satu file terlebih dahulu untuk memilih yang lain dengan ekstensi yang sama"
 
 #: flatViewManager.py:46
-#: folderTools.py:302
-#: folderTools.py:342
-#: freezeManager.py:667
+#: folderTools.py:303
+#: folderTools.py:343
+#: freezeManager.py:668
 # keep-identical
 msgid "Folder"
 msgstr "Folder"
 
-#: folderTools.py:768
-#: folderTools.py:838
+#: folderTools.py:769
+#: folderTools.py:839
 msgid "Folder '{}' already exists, creating '{}' instead"
 msgstr "Folder '{}' sudah ada, membuat '{}' sebagai gantinya"
 
-#: contextMenu.py:407
+#: contextMenu.py:436
 msgid "Folder Sync & Compare"
 msgstr "Sinkronisasi & Bandingkan Folder"
 
-#: xPlorer_engine.py:1459
+#: xPlorer_engine.py:1453
 msgid "Folder creation dialog not available"
 msgstr "Kotak dialog pembuatan folder tidak tersedia"
 
-#: xPlorer_engine.py:1408
+#: xPlorer_engine.py:1406
 msgid "Folder creator helper not available"
 msgstr "Pembantu pembuat folder tidak tersedia"
 
-#: contextMenu.py:564
-#: contextMenu.py:634
-#: contextMenu.py:637
-#: contextMenu.py:640
+#: contextMenu.py:595
+#: contextMenu.py:665
+#: contextMenu.py:668
+#: contextMenu.py:671
 msgid "Folder info"
 msgstr "Informasi folder"
 
-#: folderTools.py:217
+#: folderTools.py:218
 msgid "Folder title:"
 msgstr "Judul folder:"
 
-#: contextMenu.py:456
+#: contextMenu.py:485
 msgid "Folder to ISO"
 msgstr "Folder ke ISO"
 
@@ -990,7 +1019,7 @@ msgstr "Folder ke ISO"
 msgid "Folders and files"
 msgstr "Folder dan berkas"
 
-#: workspaceManager.py:86
+#: workspaceManager.py:122
 msgid "Folders in this workspace:"
 msgstr "Folder di ruang kerja ini:"
 
@@ -1010,62 +1039,62 @@ msgstr "Ditemukan {0} grup duplikat"
 msgid "Found {0} duplicate groups, {1} redundant files"
 msgstr "Ditemukan {0} grup duplikat, {1} berkas redundan"
 
-#: contextMenu.py:984
+#: contextMenu.py:1045
 msgid "Free space: {0}"
 msgstr "Ruang kosong: {0}"
 
-#: freezeManager.py:1059
+#: freezeManager.py:1079
 msgid "Freeze"
 msgstr "Bekukan"
 
-#: contextMenu.py:423
+#: contextMenu.py:452
 msgid "Freeze Selected"
 msgstr "Bekukan yang Dipilih"
 
-#: xPlorer_engine.py:1123
+#: xPlorer_engine.py:1104
 msgid "Freeze manager not available"
 msgstr "Pengelola pembekuan tidak tersedia"
 
-#: freezeManager.py:1061
+#: freezeManager.py:1081
 msgid "Freeze, {count} items"
 msgstr "Dibekukan, {count} item"
 
-#: xPlorer_engine.py:1127
+#: xPlorer_engine.py:1108
 msgid "Freeze: freeze selected items (single tap), unfreeze selected items (double tap), or open the Freezer list (triple tap)"
 msgstr "Bekukan: bekukan item yang dipilih (ketuk sekali), batalkan pembekuan item yang dipilih (ketuk dua kali), atau buka daftar Pembeku (ketuk tiga kali)"
 
-#: contextMenu.py:428
-#: freezeManager.py:635
+#: contextMenu.py:457
+#: freezeManager.py:636
 msgid "Freezer"
 msgstr "Pembeku"
 
-#: freezeManager.py:680
+#: freezeManager.py:681
 msgid "Freezer - {count} frozen items"
 msgstr "Pembeku - {count} item dibekukan"
 
-#: freezeManager.py:832
-#: freezeManager.py:893
+#: freezeManager.py:852
+#: freezeManager.py:913
 msgid "Freezing"
 msgstr "Membekukan"
 
-#: freezeManager.py:1086
+#: freezeManager.py:1106
 msgid "Frozen by a parent folder. Unfreeze the parent folder instead"
 msgstr "Dibekukan oleh folder induk. Batalkan pembekuan folder induk terlebih dahulu"
 
-#: batchRenameManager.py:232
-#: batchRenameManager.py:402
+#: batchRenameManager.py:253
+#: batchRenameManager.py:423
 msgid "Frozen item skipped: {0}"
 msgstr "Item dibekukan dilewati: {0}"
 
-#: freezeManager.py:642
+#: freezeManager.py:643
 msgid "Frozen items"
 msgstr "Item dibekukan"
 
-#: contextMenu.py:827
+#: contextMenu.py:888
 msgid "GB"
 msgstr "GB"
 
-#: contextMenu.py:439
+#: contextMenu.py:468
 msgid "Headline Case"
 msgstr "Kapitalisasi Judul"
 
@@ -1089,7 +1118,7 @@ msgstr "Identik"
 msgid "Include subfolder contents in folder sizes"
 msgstr "Sertakan isi subfolder dalam ukuran folder"
 
-#: folderTools.py:1557
+#: folderTools.py:1558
 msgid "Include subfolders (search all levels, like Flat View)"
 msgstr "Sertakan subfolder (cari semua tingkat, seperti Tampilan Datar)"
 
@@ -1101,16 +1130,16 @@ msgstr "Sertakan isi subfolder dalam ukuran folder (lebih lambat)"
 msgid "Including subfolders"
 msgstr "Menyertakan subfolder"
 
-#: folderTools.py:353
+#: folderTools.py:354
 msgid "Invalid number for folders"
 msgstr "Angka tidak valid untuk folder"
 
-#: folderTools.py:1642
-#: folderTools.py:1848
+#: folderTools.py:1646
+#: folderTools.py:1855
 msgid "Invalid regular expression: {0}"
 msgstr "Ekspresi reguler tidak valid: {0}"
 
-#: contextMenu.py:479
+#: contextMenu.py:508
 msgid "Invert selection"
 msgstr "Balikkan pilihan"
 
@@ -1126,7 +1155,7 @@ msgstr "Item"
 msgid "Items in the basket:"
 msgstr "Item di keranjang:"
 
-#: contextMenu.py:827
+#: contextMenu.py:888
 msgid "KB"
 msgstr "KB"
 
@@ -1158,31 +1187,31 @@ msgstr "Kiri: {0}   Kanan: {1}"
 msgid "List folders before files"
 msgstr "Urutkan folder sebelum file"
 
-#: workspaceManager.py:271
+#: workspaceManager.py:307
 msgid "Load Workspace"
 msgstr "Muat Ruang Kerja"
 
-#: workspaceManager.py:670
+#: workspaceManager.py:705
 msgid "Loaded workspace {name}: opened {opened}, already open {reused}"
 msgstr "Memuat ruang kerja {name}: membuka {opened}, sudah terbuka {reused}"
 
-#: contextMenu.py:968
+#: contextMenu.py:1029
 msgid "Local"
 msgstr "Lokal"
 
-#: contextMenu.py:992
+#: contextMenu.py:1053
 msgid "Location: {0}"
 msgstr "Lokasi: {0}"
 
-#: contextMenu.py:435
+#: contextMenu.py:464
 msgid "Lowercase"
 msgstr "Huruf kecil"
 
-#: contextMenu.py:827
+#: contextMenu.py:888
 msgid "MB"
 msgstr "MB"
 
-#: contextMenu.py:402
+#: contextMenu.py:431
 msgid "Mark Left Folder (Sync Compare)"
 msgstr "Tandai Folder Kiri (Bandingkan Sinkronisasi)"
 
@@ -1190,11 +1219,11 @@ msgstr "Tandai Folder Kiri (Bandingkan Sinkronisasi)"
 msgid "Marked as left folder: {0}. Navigate to the right folder and run compare again"
 msgstr "Ditandai sebagai folder kiri: {0}. Navigasikan ke folder kanan dan jalankan perbandingan lagi"
 
-#: folderTools.py:1577
+#: folderTools.py:1578
 msgid "Matching items (Enter opens, Ctrl+C/Ctrl+X copy/cut, Ctrl+Space toggles a pick, right-click or Menu key for more):"
 msgstr "Item yang cocok (Enter untuk membuka, Ctrl+C/Ctrl+X untuk salin/potong, Ctrl+Spasi untuk memilih, klik kanan atau tombol Menu untuk opsi lain):"
 
-#: folderTools.py:350
+#: folderTools.py:351
 msgid "Maximum 100 folders allowed"
 msgstr "Maksimal 100 folder diizinkan"
 
@@ -1207,11 +1236,11 @@ msgstr "Salinan Cermin"
 msgid "Mirror copied {0} items from the basket"
 msgstr "Menyalin cermin {0} item dari keranjang"
 
-#: batchRenameManager.py:406
+#: batchRenameManager.py:427
 msgid "Missing file, cannot undo: {0}"
 msgstr "File hilang, tidak dapat dibatalkan: {0}"
 
-#: contextMenu.py:1015
+#: contextMenu.py:1076
 msgid "Modified: {0}"
 msgstr "Diubah: {0}"
 
@@ -1220,23 +1249,27 @@ msgstr "Diubah: {0}"
 msgid "Move"
 msgstr "Pindahkan"
 
-#: workspaceManager.py:326
+#: workspaceManager.py:362
 msgid "Move Down"
 msgstr "Pindah ke Bawah"
 
-#: workspaceManager.py:325
+#: workspaceManager.py:361
 msgid "Move Up"
 msgstr "Pindah ke Atas"
 
-#: freezeManager.py:29
+#: robocopyManager.py:588
+msgid "Move again"
+msgstr "Pindahkan lagi"
+
+#: freezeManager.py:30
 msgid "Move canceled"
 msgstr "Pemindahan dibatalkan"
 
-#: folderTools.py:1826
+#: folderTools.py:1830
 msgid "Move {count} item(s) to the Recycle Bin?"
 msgstr "Pindahkan {count} item ke Recycle Bin?"
 
-#: robocopyManager.py:503
+#: robocopyManager.py:576
 msgid "Moved"
 msgstr "Dipindahkan"
 
@@ -1244,15 +1277,23 @@ msgstr "Dipindahkan"
 msgid "Moved {0} items from the basket"
 msgstr "Memindahkan {0} item dari keranjang"
 
-#: folderTools.py:1833
+#: folderTools.py:1837
 msgid "Moved {count} item(s) to the Recycle Bin"
 msgstr "Memindahkan {count} item ke Tempat Sampah"
 
-#: batchRenameManager.py:43
+#: robocopyManager.py:419
+msgid "Moving"
+msgstr "Memindahkan"
+
+#: robocopyManager.py:420
+msgid "Moving files"
+msgstr "Memindahkan berkas"
+
+#: batchRenameManager.py:44
 msgid "Multi-Rename Tool"
 msgstr "Alat Ganti Nama Massal"
 
-#: contextMenu.py:481
+#: contextMenu.py:510
 msgid "Multi-select"
 msgstr "Pilih banyak"
 
@@ -1272,11 +1313,11 @@ msgstr "Nama, A hingga Z"
 msgid "Name, Z to A"
 msgstr "Nama, Z hingga A"
 
-#: contextMenu.py:991
+#: contextMenu.py:1052
 msgid "Name: {0}"
 msgstr "Nama: {0}"
 
-#: contextMenu.py:968
+#: contextMenu.py:1029
 msgid "Network name: {0}"
 msgstr "Nama jaringan: {0}"
 
@@ -1284,14 +1325,14 @@ msgstr "Nama jaringan: {0}"
 msgid "New name is the same as the current name"
 msgstr "Nama baru sama dengan nama saat ini"
 
-#: workspaceManager.py:75
+#: workspaceManager.py:111
 msgid "New workspace"
 msgstr "Ruang kerja baru"
 
 #: flatViewManager.py:225
 #: syncCompareManager.py:175
 #: syncCompareManager.py:189
-#: xPlorer_engine.py:1463
+#: xPlorer_engine.py:1457
 msgid "No Explorer folder detected"
 msgstr "Tidak ada folder Explorer yang terdeteksi"
 
@@ -1300,12 +1341,12 @@ msgstr "Tidak ada folder Explorer yang terdeteksi"
 msgid "No access to size data"
 msgstr "Tidak ada akses ke data ukuran"
 
-#: folderTools.py:1127
-#: folderTools.py:1479
+#: folderTools.py:1128
+#: folderTools.py:1480
 msgid "No active File Explorer window found"
 msgstr "Tidak ada jendela File Explorer aktif yang ditemukan"
 
-#: batchRenameManager.py:220
+#: batchRenameManager.py:241
 msgid "No changes to apply"
 msgstr "Tidak ada perubahan untuk diterapkan"
 
@@ -1326,7 +1367,7 @@ msgstr "Tidak ada grup duplikat yang dipilih"
 msgid "No files found"
 msgstr "Tidak ada berkas yang ditemukan"
 
-#: batchRenameManager.py:335
+#: batchRenameManager.py:356
 msgid "No files selected or found in the current folder"
 msgstr "Tidak ada berkas yang dipilih atau ditemukan di folder saat ini"
 
@@ -1334,59 +1375,59 @@ msgstr "Tidak ada berkas yang dipilih atau ditemukan di folder saat ini"
 msgid "No files were created"
 msgstr "Tidak ada berkas yang dibuat"
 
-#: workspaceManager.py:221
+#: workspaceManager.py:257
 msgid "No folder selected"
 msgstr "Tidak ada folder yang dipilih"
 
-#: folderTools.py:2003
-#: folderTools.py:2009
-#: folderTools.py:2018
-#: folderTools.py:2024
+#: folderTools.py:2010
+#: folderTools.py:2016
+#: folderTools.py:2025
+#: folderTools.py:2031
 msgid "No folders found"
 msgstr "Tidak ada folder yang ditemukan"
 
-#: xPlorer_engine.py:1488
+#: xPlorer_engine.py:1482
 msgid "No folders selected"
 msgstr "Tidak ada folder yang dipilih"
 
-#: xPlorer_engine.py:1502
+#: xPlorer_engine.py:1496
 msgid "No folders selected or current folder not available"
 msgstr "Tidak ada folder yang dipilih atau folder saat ini tidak tersedia"
 
-#: folderTools.py:416
-#: folderTools.py:812
-#: folderTools.py:862
+#: folderTools.py:417
+#: folderTools.py:813
+#: folderTools.py:863
 msgid "No folders were created"
 msgstr "Tidak ada folder yang dibuat"
 
 #: fileBasketManager.py:107
 #: flatViewManager.py:176
 #: flatViewManager.py:190
-#: folderTools.py:146
-#: freezeManager.py:691
+#: folderTools.py:147
+#: freezeManager.py:711
 #: syncCompareManager.py:127
 msgid "No item selected"
 msgstr "Tidak ada item yang dipilih"
 
-#: contextMenu.py:899
+#: contextMenu.py:960
 msgid "No item to show properties for"
 msgstr "Tidak ada item untuk ditampilkan propertinya"
 
-#: folderTools.py:1139
-#: folderTools.py:1491
+#: folderTools.py:1140
+#: folderTools.py:1492
 msgid "No items in folder"
 msgstr "Tidak ada item di dalam folder"
 
 #: clipboardManager.py:30
 #: clipboardManager.py:68
-#: compressionManager.py:161
-#: compressionManager.py:330
+#: compressionManager.py:216
+#: compressionManager.py:387
 #: fileBasketManager.py:225
 #: fileOperations.py:1076
 #: fileOperations.py:1418
 #: fileOperations.py:1448
-#: freezeManager.py:1037
-#: freezeManager.py:1068
+#: freezeManager.py:1057
+#: freezeManager.py:1088
 msgid "No items selected"
 msgstr "Tidak ada item yang dipilih"
 
@@ -1394,7 +1435,7 @@ msgstr "Tidak ada item yang dipilih"
 msgid "No items to show"
 msgstr "Tidak ada item untuk ditampilkan"
 
-#: folderTools.py:1274
+#: folderTools.py:1275
 msgid "No matches found for {term}"
 msgstr "Tidak ada hasil yang cocok untuk {term}"
 
@@ -1403,21 +1444,21 @@ msgstr "Tidak ada hasil yang cocok untuk {term}"
 msgid "No operations recorded yet"
 msgstr "Belum ada operasi yang direkam"
 
-#: contextMenu.py:279
+#: contextMenu.py:282
 msgid "No recent locations yet"
 msgstr "Belum ada lokasi terbaru"
 
-#: batchRenameManager.py:378
-#: batchRenameManager.py:391
+#: batchRenameManager.py:399
+#: batchRenameManager.py:412
 msgid "No rename operation to undo"
 msgstr "Tidak ada operasi ganti nama yang dapat dibatalkan"
 
-#: folderTools.py:1728
-#: folderTools.py:1764
-#: folderTools.py:1785
-#: folderTools.py:1799
-#: folderTools.py:1812
-#: folderTools.py:1823
+#: folderTools.py:1732
+#: folderTools.py:1768
+#: folderTools.py:1789
+#: folderTools.py:1803
+#: folderTools.py:1816
+#: folderTools.py:1827
 msgid "No result selected"
 msgstr "Tidak ada hasil yang dipilih"
 
@@ -1425,25 +1466,25 @@ msgstr "Tidak ada hasil yang dipilih"
 msgid "No text files selected"
 msgstr "Tidak ada file teks yang dipilih"
 
-#: folderTools.py:754
-#: folderTools.py:824
+#: folderTools.py:755
+#: folderTools.py:825
 msgid "No valid folder names found in the file"
 msgstr "Tidak ada nama folder yang valid yang ditemukan dalam file"
 
-#: folderTools.py:371
+#: folderTools.py:372
 msgid "No valid folder names provided"
 msgstr "Tidak ada nama folder valid yang diberikan"
 
-#: workspaceManager.py:190
+#: workspaceManager.py:226
 msgid "No valid folder paths found"
 msgstr "Tidak ada jalur folder yang valid yang ditemukan"
 
-#: workspaceManager.py:314
+#: workspaceManager.py:350
 msgid "No workspace selected"
 msgstr "Tidak ada ruang kerja yang dipilih"
 
-#: workspaceManager.py:301
-#: workspaceManager.py:310
+#: workspaceManager.py:337
+#: workspaceManager.py:346
 msgid "No workspaces saved yet"
 msgstr "Belum ada ruang kerja yang disimpan"
 
@@ -1451,16 +1492,16 @@ msgstr "Belum ada ruang kerja yang disimpan"
 msgid "None of the copies are directly in the scanned folder"
 msgstr "Tidak ada salinan yang berada langsung di dalam folder yang dipindai"
 
-#: workspaceManager.py:675
+#: workspaceManager.py:710
 msgid "None of the folders in workspace {0} could be found"
 msgstr "Tidak ada folder di ruang kerja {0} yang dapat ditemukan"
 
-#: contextMenu.py:233
-#: contextMenu.py:269
+#: contextMenu.py:235
+#: contextMenu.py:271
 msgid "Normal display"
 msgstr "Tampilan normal"
 
-#: folderTools.py:1565
+#: folderTools.py:1566
 msgid "Normal search"
 msgstr "Pencarian normal"
 
@@ -1468,26 +1509,32 @@ msgstr "Pencarian normal"
 msgid "Not enough free disk space"
 msgstr "Ruang disk kosong tidak cukup"
 
-#: xPlorer_engine.py:1533
+#: xPlorer_engine.py:1527
 msgid "Not focused on File Explorer"
 msgstr "Tidak fokus pada File Explorer"
 
-#: freezeManager.py:1088
+#: freezeManager.py:1108
 msgid "Not frozen"
 msgstr "Tidak dibekukan"
 
 #: createFile.py:198
 #: fileOperations.py:1187
 #: fileOperations.py:1366
-#: folderTools.py:700
-#: folderTools.py:1102
-#: folderTools.py:1181
-#: folderTools.py:1214
-#: folderTools.py:1451
-#: xPlorer_engine.py:1138
-#: xPlorer_engine.py:1211
+#: folderTools.py:701
+#: folderTools.py:1103
+#: folderTools.py:1182
+#: folderTools.py:1215
+#: folderTools.py:1452
+#: xPlorer_engine.py:1043
+#: xPlorer_engine.py:1048
+#: xPlorer_engine.py:1119
+#: xPlorer_engine.py:1192
 msgid "Not in File Explorer"
 msgstr "Tidak di File Explorer"
+
+#: robocopyManager.py:362
+msgid "Nothing to copy again"
+msgstr "Tidak ada yang bisa disalin lagi"
 
 #: duplicateFinderManager.py:170
 msgid "Nothing to remove in this group"
@@ -1497,11 +1544,11 @@ msgstr "Tidak ada yang perlu dihapus dalam grup ini"
 msgid "Number of files to create:"
 msgstr "Jumlah file yang akan dibuat:"
 
-#: folderTools.py:347
+#: folderTools.py:348
 msgid "Number of folders must be at least 1"
 msgstr "Jumlah folder minimal harus 1"
 
-#: folderTools.py:225
+#: folderTools.py:226
 msgid "Number of folders:"
 msgstr "Jumlah folder:"
 
@@ -1521,19 +1568,19 @@ msgstr "Hanya di kanan"
 msgid "Open Containing Folder"
 msgstr "Buka Folder yang Berisi"
 
-#: contextMenu.py:418
+#: contextMenu.py:447
 msgid "Open Freezer"
 msgstr "Buka Freezer"
 
-#: folderTools.py:1769
+#: folderTools.py:1773
 msgid "Open to path"
 msgstr "Buka ke jalur"
 
-#: xPlorer_engine.py:1037
+#: xPlorer_engine.py:1026
 msgid "Open xPlorer context menu (single tap), Recent Locations (double tap), or Current folder size list (triple tap)"
 msgstr "Buka menu konteks xPlorer (ketukan tunggal), Lokasi Terkini (ketukan ganda), atau daftar ukuran folder saat ini (ketukan tiga kali)"
 
-#: contextMenu.py:533
+#: contextMenu.py:564
 #: operationHistoryManager.py:26
 msgid "Operation History"
 msgstr "Riwayat Operasi"
@@ -1542,19 +1589,19 @@ msgstr "Riwayat Operasi"
 msgid "Operation history cleared"
 msgstr "Riwayat operasi dibersihkan"
 
-#: workspaceManager.py:95
+#: workspaceManager.py:131
 msgid "Or paste/type folder paths here, one per line:"
 msgstr "Atau tempel/ketik jalur folder di sini, satu per baris:"
 
-#: batchRenameManager.py:409
+#: batchRenameManager.py:430
 msgid "Original name is taken, cannot undo: {0}"
 msgstr "Nama asli sudah digunakan, tidak dapat dibatalkan: {0}"
 
-#: freezeManager.py:32
+#: freezeManager.py:33
 msgid "Overwrite canceled"
 msgstr "Penimpaan dibatalkan"
 
-#: freezeManager.py:31
+#: freezeManager.py:32
 msgid "Paste canceled"
 msgstr "Tempelan dibatalkan"
 
@@ -1562,23 +1609,37 @@ msgstr "Tempelan dibatalkan"
 msgid "Path not found: {0}"
 msgstr "Jalur tidak ditemukan: {0}"
 
-#: folderTools.py:1572
+#: folderTools.py:1573
 msgid "Pattern / search text (meaning depends on the mode above):"
 msgstr "Pola / teks pencarian (arti bergantung pada mode di atas):"
 
-#: contextMenu.py:230
+#: progressDialog.py:88
+#: progressDialog.py:242
+msgid "Pause"
+msgstr "Jeda"
+
+#: progressDialog.py:231
+msgid "Pause is not available right now"
+msgstr "Jeda tidak tersedia saat ini"
+
+#: progressDialog.py:237
+#: progressDialog.py:238
+msgid "Paused"
+msgstr "Dijeda"
+
+#: contextMenu.py:232
 msgid "Pin"
 msgstr "Sematkan"
 
-#: workspaceManager.py:323
+#: workspaceManager.py:359
 msgid "Pin to Top"
 msgstr "Sematkan ke Atas"
 
-#: contextMenu.py:259
+#: contextMenu.py:261
 msgid "Pinned"
 msgstr "Disematkan"
 
-#: workspaceManager.py:341
+#: workspaceManager.py:377
 msgid "Pinned to top: {0}"
 msgstr "Disematkan ke atas: {0}"
 
@@ -1586,11 +1647,11 @@ msgstr "Disematkan ke atas: {0}"
 msgid "Please choose a valid destination folder"
 msgstr "Pilih folder tujuan yang valid"
 
-#: folderTools.py:713
+#: folderTools.py:714
 msgid "Please select a .txt or .rtf file"
 msgstr "Pilih file .txt atau .rtf"
 
-#: compressionManager.py:335
+#: compressionManager.py:392
 msgid "Please select a compressed file"
 msgstr "Pilih file terkompresi"
 
@@ -1614,45 +1675,57 @@ msgstr "Pilih hanya satu folder"
 msgid "Please select only one item"
 msgstr "Pilih hanya satu item"
 
-#: folderTools.py:706
+#: folderTools.py:707
 msgid "Please select only one text file"
 msgstr "Pilih hanya satu file teks"
 
-#: batchRenameManager.py:90
+#: batchRenameManager.py:91
 msgid "Preview of new file names:"
 msgstr "Pratinjau nama file baru:"
 
-#: folderTools.py:1148
-#: folderTools.py:1495
+#: batchRenameManager.py:190
+msgid "Preview stopped: the regular expression is too slow"
+msgstr "Pratinjau dihentikan: ekspresi reguler terlalu lambat"
+
+#: folderTools.py:1149
+#: folderTools.py:1496
 msgid "Processing {count} items in background..."
 msgstr "Memproses {count} item di latar belakang..."
 
-#: contextMenu.py:555
-#: contextMenu.py:929
+#: progressDialog.py:221
+msgid "Progress: {percent}%"
+msgstr "Kemajuan: {percent}%"
+
+#: progressDialog.py:157
+msgid "Progress: {value}"
+msgstr "Kemajuan: {value}"
+
+#: contextMenu.py:586
+#: contextMenu.py:990
 msgid "Properties"
 msgstr "Properti"
 
-#: xPlorer_engine.py:1449
+#: xPlorer_engine.py:1443
 msgid "Properties menu not available"
 msgstr "Menu properti tidak tersedia"
 
-#: contextMenu.py:750
+#: contextMenu.py:784
 msgid "Read-only"
 msgstr "Hanya-baca"
 
-#: contextMenu.py:750
+#: contextMenu.py:784
 msgid "Read-only (frozen, managed by the Freezer)"
 msgstr "Hanya-baca (dibekukan, dikelola oleh Pembeku)"
 
-#: contextMenu.py:790
+#: contextMenu.py:851
 msgid "Read-only turned off"
 msgstr "Hanya-baca dimatikan"
 
-#: contextMenu.py:790
+#: contextMenu.py:851
 msgid "Read-only turned on"
 msgstr "Hanya-baca diaktifkan"
 
-#: contextMenu.py:530
+#: contextMenu.py:561
 msgid "Recent Locations"
 msgstr "Lokasi Terbaru"
 
@@ -1660,16 +1733,22 @@ msgstr "Lokasi Terbaru"
 msgid "Recent operations (most recent first):"
 msgstr "Operasi terbaru (yang paling baru di atas):"
 
-#: folderTools.py:1565
+#: folderTools.py:1566
 msgid "Regex"
 msgstr "Ekspresi Reguler"
+
+#: batchRenameManager.py:184
+#: folderTools.py:1641
+#: folderTools.py:1850
+msgid "Regular expression rejected: too long or too complex"
+msgstr "Ekspresi reguler ditolak: terlalu panjang atau terlalu kompleks"
 
 #: syncCompareManager.py:52
 msgid "Relative Path"
 msgstr "Jalur Relatif"
 
 #: fileBasketManager.py:72
-#: workspaceManager.py:103
+#: workspaceManager.py:139
 msgid "Remove Selected"
 msgstr "Hapus yang Dipilih"
 
@@ -1677,19 +1756,19 @@ msgstr "Hapus yang Dipilih"
 msgid "Removed {0} duplicate copies of {1}"
 msgstr "Menghapus {0} salinan duplikat dari {1}"
 
-#: freezeManager.py:28
+#: freezeManager.py:29
 msgid "Rename canceled"
 msgstr "Pengubahan nama dibatalkan"
 
-#: batchRenameManager.py:54
+#: batchRenameManager.py:55
 msgid "Rename mode:"
 msgstr "Mode pengubahan nama:"
 
-#: contextMenu.py:502
+#: contextMenu.py:531
 msgid "Rename selected file"
 msgstr "Ubah nama file yang dipilih"
 
-#: xPlorer_engine.py:1079
+#: xPlorer_engine.py:1064
 msgid "Rename selected file (single tap), rename using clipboard text (double tap), or undo the last batch rename operation (triple tap)"
 msgstr "Ubah nama file yang dipilih (ketuk sekali), ubah nama menggunakan teks papan klip (ketuk dua kali), atau urungkan operasi pengubahan nama massal terakhir (ketuk tiga kali)"
 
@@ -1701,7 +1780,7 @@ msgstr "Berhasil mengubah nama 1 file"
 msgid "Renamed to {name}"
 msgstr "Diubah namanya menjadi {name}"
 
-#: batchRenameManager.py:251
+#: batchRenameManager.py:272
 msgid "Renamed {0} files"
 msgstr "Berhasil mengubah nama {0} file"
 
@@ -1709,7 +1788,7 @@ msgstr "Berhasil mengubah nama {0} file"
 msgid "Renamed {old} to {new}"
 msgstr "Mengubah nama {old} menjadi {new}"
 
-#: batchRenameManager.py:72
+#: batchRenameManager.py:73
 msgid "Replace with:"
 msgstr "Ganti dengan:"
 
@@ -1717,57 +1796,81 @@ msgstr "Ganti dengan:"
 msgid "Rescan"
 msgstr "Pindai ulang"
 
-#: contextMenu.py:234
-#: contextMenu.py:269
+#: progressDialog.py:236
+msgid "Resume"
+msgstr "Lanjutkan"
+
+#: progressDialog.py:244
+msgid "Resumed"
+msgstr "Dilanjutkan"
+
+#: contextMenu.py:236
+#: contextMenu.py:271
 msgid "Reversed display"
 msgstr "Tampilan dibalik"
 
-#: batchRenameManager.py:418
+#: batchRenameManager.py:439
 msgid "Reverted {0} file names"
 msgstr "Mengembalikan {0} nama file"
 
-#: contextMenu.py:515
+#: contextMenu.py:546
 # keep-identical
 msgid "Robocopy"
 msgstr "Robocopy"
 
-#: robocopyManager.py:499
+#: robocopyManager.py:572
 msgid "Robocopy cancelled"
 msgstr "Robocopy dibatalkan"
 
-#: robocopyManager.py:528
+#: robocopyManager.py:605
 msgid "Robocopy complete. {n} item(s) copied"
 msgstr "Robocopy selesai. {n} item disalin"
 
-#: robocopyManager.py:514
-msgid "Robocopy finished. {ok} succeeded, {failed} failed"
-msgstr "Robocopy selesai. {ok} berhasil, {failed} gagal"
+#: robocopyManager.py:584
+msgid "Robocopy finished. {n} item(s) could not be transferred"
+msgstr "Robocopy selesai. {n} item tidak dapat ditransfer"
 
-#: xPlorer_engine.py:988
+#: xPlorer_engine.py:981
 msgid "Robocopy manager not available"
 msgstr "Pengelola Robocopy tidak tersedia"
 
-#: robocopyManager.py:546
+#: robocopyManager.py:623
 msgid "Robocopy: Items That Could Not Be Copied"
 msgstr "Robocopy: Item yang Tidak Dapat Disalin"
 
-#: xPlorer_engine.py:996
+#: xPlorer_engine.py:985
 msgid "Robocopy: single tap copy, double tap paste, triple tap move"
 msgstr "Robocopy: ketuk sekali untuk menyalin, ketuk dua kali untuk menempel, ketuk tiga kali untuk memindahkan"
 
-#: contextMenu.py:404
+#: contextMenu.py:433
 msgid "Run Compare (Sync Compare)"
 msgstr "Jalankan Perbandingan (Perbandingan Sinkronisasi)"
 
-#: workspaceManager.py:108
+#: contextMenu.py:816
+msgid "Run as administrator turned off"
+msgstr "Jalankan sebagai administrator dimatikan"
+
+#: contextMenu.py:816
+msgid "Run as administrator turned on"
+msgstr "Jalankan sebagai administrator dihidupkan"
+
+#: contextMenu.py:797
+msgid "Run this program as an administrator"
+msgstr "Jalankan program ini sebagai administrator"
+
+#: contextMenu.py:799
+msgid "Run this program as an administrator (set for all users)"
+msgstr "Jalankan program ini sebagai administrator (atur untuk semua pengguna)"
+
+#: workspaceManager.py:144
 msgid "Save"
 msgstr "Simpan"
 
-#: contextMenu.py:336
+#: contextMenu.py:339
 msgid "Save Current as Workspace..."
 msgstr "Simpan Saat Ini sebagai Ruang Kerja..."
 
-#: workspaceManager.py:51
+#: workspaceManager.py:87
 msgid "Save Workspace"
 msgstr "Simpan Ruang Kerja"
 
@@ -1775,19 +1878,19 @@ msgstr "Simpan Ruang Kerja"
 msgid "Save Zip File As"
 msgstr "Simpan File Zip Sebagai"
 
-#: workspaceManager.py:263
+#: workspaceManager.py:299
 msgid "Saved workspaces (right-click or press the Menu key for pin/reorder/clear options):"
 msgstr "Ruang kerja tersimpan (klik kanan atau tekan tombol Menu untuk opsi pin/susun ulang/bersihkan):"
 
-#: contextMenu.py:558
-#: contextMenu.py:608
-#: contextMenu.py:616
-#: contextMenu.py:622
-#: contextMenu.py:627
+#: contextMenu.py:589
+#: contextMenu.py:639
+#: contextMenu.py:647
+#: contextMenu.py:653
+#: contextMenu.py:658
 msgid "Say size"
 msgstr "Ucapkan ukuran"
 
-#: xPlorer_engine.py:971
+#: xPlorer_engine.py:964
 msgid "Say size (single tap), compress zip (double tap), unzip (triple tap), or folder to ISO (quadruple tap)"
 msgstr "Ucapkan ukuran (ketuk sekali), kompres zip (ketuk dua kali), ekstrak zip (ketuk tiga kali), atau folder ke ISO (ketuk empat kali)"
 
@@ -1803,7 +1906,7 @@ msgstr "Memindai, harap tunggu"
 msgid "Scanning..."
 msgstr "Memindai..."
 
-#: folderTools.py:1563
+#: folderTools.py:1564
 msgid "Search mode:"
 msgstr "Mode pencarian:"
 
@@ -1811,7 +1914,7 @@ msgstr "Mode pencarian:"
 msgid "Select Destination Directory"
 msgstr "Pilih Direktori Tujuan"
 
-#: workspaceManager.py:192
+#: workspaceManager.py:228
 msgid "Select Folder to Add"
 msgstr "Pilih Folder untuk Ditambahkan"
 
@@ -1819,24 +1922,24 @@ msgstr "Pilih Folder untuk Ditambahkan"
 msgid "Select a folder, or open one in Explorer, to scan for duplicates"
 msgstr "Pilih folder, atau buka folder di Explorer, untuk memindai duplikat"
 
-#: contextMenu.py:477
+#: contextMenu.py:506
 msgid "Select by Extension"
 msgstr "Pilih Berdasarkan Ekstensi"
 
-#: contextMenu.py:483
-#: folderTools.py:1541
+#: contextMenu.py:512
+#: folderTools.py:1542
 msgid "Select by Search"
 msgstr "Pilih Berdasarkan Pencarian"
 
-#: xPlorer_engine.py:939
+#: xPlorer_engine.py:936
 msgid "Select by Search: Opens Select by Search (single tap), Flat View (double tap), or Batch Rename Tool (triple tap)"
 msgstr "Pilih Berdasarkan Pencarian: Membuka Pilih Berdasarkan Pencarian (ketuk sekali), Tampilan Datar (ketuk dua kali), atau Alat Ganti Nama Massal (ketuk tiga kali)"
 
-#: folderTools.py:718
+#: folderTools.py:719
 msgid "Selected file does not exist"
 msgstr "File yang dipilih tidak ada"
 
-#: folderTools.py:152
+#: folderTools.py:153
 msgid "Selected item is not a folder"
 msgstr "Item yang dipilih bukan folder"
 
@@ -1848,36 +1951,36 @@ msgstr "Item yang dipilih tidak lagi ada"
 msgid "Selected items are already in the basket"
 msgstr "Item yang dipilih sudah ada di keranjang"
 
-#: folderTools.py:1160
+#: folderTools.py:1161
 msgid "Selected {count} items"
 msgstr "Dipilih {count} item"
 
-#: folderTools.py:1263
+#: folderTools.py:1264
 msgid "Selected {count} items matching {term}"
 msgstr "Dipilih {count} item yang cocok dengan {term}"
 
-#: folderTools.py:1197
+#: folderTools.py:1198
 msgid "Selected {count} items {ext}"
 msgstr "Dipilih {count} item {ext}"
 
-#: folderTools.py:1277
+#: folderTools.py:1278
 msgid "Selected {count} top-level items containing matches for {term}"
 msgstr "Dipilih {count} item tingkat atas yang berisi kecocokan untuk {term}"
 
-#: contextMenu.py:486
+#: contextMenu.py:515
 msgid "Selection"
 msgstr "Pilihan"
 
-#: folderTools.py:1163
+#: folderTools.py:1164
 msgid "Selection inverted"
 msgstr "Pilihan dibalik"
 
-#: xPlorer_engine.py:915
-#: xPlorer_engine.py:947
+#: xPlorer_engine.py:916
+#: xPlorer_engine.py:944
 msgid "Selection manager not available"
 msgstr "Pengelola pilihan tidak tersedia"
 
-#: xPlorer_engine.py:923
+#: xPlorer_engine.py:920
 msgid "Selection: Select by extension (single tap), invert selection (double tap), or multi-select (triple tap)"
 msgstr "Pilihan: Pilih berdasarkan ekstensi (ketuk sekali), balikkan pilihan (ketuk dua kali), atau pilih banyak (ketuk tiga kali)"
 
@@ -1889,7 +1992,7 @@ msgstr "Pengaturan..."
 msgid "Show"
 msgstr "Tampilkan"
 
-#: workspaceManager.py:91
+#: workspaceManager.py:127
 msgid "Show paths"
 msgstr "Tampilkan jalur"
 
@@ -1909,15 +2012,15 @@ msgstr "Ukuran, terbesar ke terkecil"
 msgid "Size, smallest to largest"
 msgstr "Ukuran, terkecil ke terbesar"
 
-#: contextMenu.py:1006
+#: contextMenu.py:1067
 msgid "Size: calculating..."
 msgstr "Ukuran: menghitung..."
 
-#: contextMenu.py:1008
+#: contextMenu.py:1069
 msgid "Size: {0}"
 msgstr "Ukuran: {0}"
 
-#: contextMenu.py:1064
+#: contextMenu.py:1125
 msgid "Size: {0}{1}"
 msgstr "Ukuran: {0}{1}"
 
@@ -1933,8 +2036,8 @@ msgstr "Beberapa file akan menggunakan nama bawaan"
 msgid "Sort order"
 msgstr "Urutan pengurutan"
 
-#: compressionManager.py:174
 #: fileOperations.py:1293
+#: progressDialog.py:56
 msgid "Starting..."
 msgstr "Memulai..."
 
@@ -1943,40 +2046,45 @@ msgstr "Memulai..."
 msgid "Status"
 msgstr "Status"
 
-#: folderTools.py:2026
+#: progressDialog.py:156
+# keep-identical
+msgid "Status: {value}"
+msgstr "Status: {value}"
+
+#: folderTools.py:2033
 msgid "Successfully converted {count} folders to headline case"
 msgstr "Berhasil mengubah {count} folder ke huruf besar awal"
 
-#: folderTools.py:2011
+#: folderTools.py:2018
 msgid "Successfully converted {count} folders to lowercase"
 msgstr "Berhasil mengubah {count} folder ke huruf kecil"
 
-#: folderTools.py:2020
+#: folderTools.py:2027
 msgid "Successfully converted {count} folders to title case"
 msgstr "Berhasil mengubah {count} folder ke huruf judul"
 
-#: folderTools.py:2005
+#: folderTools.py:2012
 msgid "Successfully converted {count} folders to uppercase"
 msgstr "Berhasil mengubah {count} folder ke huruf kapital"
 
-#: folderTools.py:412
+#: folderTools.py:413
 msgid "Successfully created 1 folder"
 msgstr "Berhasil membuat 1 folder"
 
-#: folderTools.py:410
+#: folderTools.py:411
 msgid "Successfully created main folder only"
 msgstr "Berhasil membuat folder utama saja"
 
-#: folderTools.py:414
+#: folderTools.py:415
 msgid "Successfully created {count} of {total} folders"
 msgstr "Berhasil membuat {count} dari {total} folder"
 
-#: folderTools.py:808
-#: folderTools.py:858
+#: folderTools.py:809
+#: folderTools.py:859
 msgid "Successfully created {} folders in '{}'"
 msgstr "Berhasil membuat {} folder di '{}'"
 
-#: batchRenameManager.py:248
+#: batchRenameManager.py:269
 msgid "Successfully renamed {0} files"
 msgstr "Berhasil mengubah nama {0} file"
 
@@ -1984,31 +2092,31 @@ msgstr "Berhasil mengubah nama {0} file"
 msgid "Successfully {0} {1} items."
 msgstr "Berhasil {0} {1} item."
 
-#: contextMenu.py:827
+#: contextMenu.py:888
 msgid "TB"
 msgstr "TB"
 
-#: contextMenu.py:446
+#: contextMenu.py:475
 msgid "TXT to Folder"
 msgstr "TXT ke Folder"
 
-#: batchRenameManager.py:60
+#: batchRenameManager.py:61
 msgid "Tag pattern ([C] counter, [D] date, [N] name, [E] extension)"
 msgstr "Pola tag ([C] penghitung, [D] tanggal, [N] nama, [E] ekstensi)"
 
-#: batchRenameManager.py:80
+#: batchRenameManager.py:81
 msgid "Tag pattern (e.g. [N]_[C].[E]):"
 msgstr "Pola tag (mis. [N]_[C].[E]):"
 
-#: batchRenameManager.py:67
+#: batchRenameManager.py:68
 msgid "Text to find:"
 msgstr "Teks yang dicari:"
 
-#: folderTools.py:1193
+#: folderTools.py:1194
 msgid "The focused item has no file extension"
 msgstr "Item yang difokuskan tidak memiliki ekstensi file"
 
-#: robocopyManager.py:542
+#: robocopyManager.py:619
 msgid ""
 "The following {n} item(s) could not be copied:\n"
 "\n"
@@ -2018,7 +2126,7 @@ msgstr ""
 "\n"
 "{items}"
 
-#: freezeManager.py:1119
+#: freezeManager.py:1139
 msgid "The freezer is empty"
 msgstr "Pembeku kosong"
 
@@ -2034,11 +2142,19 @@ msgstr "Folder ini tidak dapat dikonversi ke ISO"
 msgid "This folder no longer exists: {0}"
 msgstr "Folder ini tidak lagi ada: {0}"
 
-#: contextMenu.py:437
+#: progressDialog.py:158
+msgid "Time elapsed: {value}"
+msgstr "Waktu berlalu: {value}"
+
+#: progressDialog.py:159
+msgid "Time remaining: {value}"
+msgstr "Waktu tersisa: {value}"
+
+#: contextMenu.py:466
 msgid "Title Case"
 msgstr "Huruf Besar Di Awal Kata"
 
-#: contextMenu.py:846
+#: contextMenu.py:907
 msgid "Today"
 msgstr "Hari ini"
 
@@ -2046,7 +2162,7 @@ msgstr "Hari ini"
 msgid "Top level only"
 msgstr "Tingkat atas saja"
 
-#: contextMenu.py:986
+#: contextMenu.py:1047
 msgid "Total capacity: {0}"
 msgstr "Total kapasitas: {0}"
 
@@ -2054,134 +2170,138 @@ msgstr "Total kapasitas: {0}"
 msgid "Total file size is too large to copy content"
 msgstr "Ukuran total file terlalu besar untuk menyalin konten"
 
+#: robocopyManager.py:428
+msgid "Transfer progress"
+msgstr "Kemajuan transfer"
+
 #: createFile.py:215
 msgid "Unable to get current directory after multiple attempts"
 msgstr "Tidak dapat mengambil direktori saat ini setelah beberapa kali percobaan"
 
 #: fileOperations.py:1373
-#: xPlorer_engine.py:878
+#: xPlorer_engine.py:880
 msgid "Unable to get current path"
 msgstr "Tidak dapat mengambil jalur saat ini"
 
-#: folderTools.py:1132
-#: folderTools.py:1484
+#: folderTools.py:1133
+#: folderTools.py:1485
 msgid "Unable to get folder view"
 msgstr "Tidak dapat mengambil tampilan folder"
 
-#: batchRenameManager.py:386
+#: batchRenameManager.py:407
 msgid "Unable to read the last rename operation"
 msgstr "Tidak dapat membaca operasi ganti nama terakhir"
 
-#: batchRenameManager.py:419
+#: batchRenameManager.py:440
 msgid "Undid rename of {0} files"
 msgstr "Membatalkan ganti nama dari {0} berkas"
 
-#: batchRenameManager.py:103
-#: contextMenu.py:396
+#: batchRenameManager.py:104
+#: contextMenu.py:425
 msgid "Undo Last Rename"
 msgstr "Batalkan Ganti Nama Terakhir"
 
-#: freezeManager.py:729
-#: freezeManager.py:1081
+#: freezeManager.py:749
+#: freezeManager.py:1101
 msgid "Unfreeze"
 msgstr "Lepas pembekuan"
 
-#: freezeManager.py:647
+#: freezeManager.py:648
 msgid "Unfreeze &all"
 msgstr "Lepas pembekuan se&mua"
 
-#: contextMenu.py:425
+#: contextMenu.py:454
 msgid "Unfreeze Selected"
 msgstr "Lepas Pembekuan yang Dipilih"
 
-#: freezeManager.py:711
+#: freezeManager.py:731
 msgid "Unfreeze all"
 msgstr "Lepas pembekuan semua"
 
-#: freezeManager.py:730
+#: freezeManager.py:750
 msgid "Unfreeze all files and folders"
 msgstr "Lepas pembekuan semua berkas dan folder"
 
-#: freezeManager.py:710
+#: freezeManager.py:730
 msgid "Unfreeze all {count} items?"
 msgstr "Lepas pembekuan semua {count} item?"
 
-#: freezeManager.py:723
+#: freezeManager.py:743
 msgid "Unfreeze all, {count} items"
 msgstr "Lepaskan semua, {count} item"
 
-#: freezeManager.py:701
-#: freezeManager.py:1083
+#: freezeManager.py:721
+#: freezeManager.py:1103
 msgid "Unfreeze, {count} items"
 msgstr "Lepaskan, {count} item"
 
-#: contextMenu.py:230
+#: contextMenu.py:232
 msgid "Unpin"
 msgstr "Lepas Sematan"
 
-#: workspaceManager.py:323
+#: workspaceManager.py:359
 msgid "Unpin from Top"
 msgstr "Lepaskan pin dari Atas"
 
-#: contextMenu.py:259
+#: contextMenu.py:261
 msgid "Unpinned"
 msgstr "Sematan dilepas"
 
-#: workspaceManager.py:341
+#: workspaceManager.py:377
 msgid "Unpinned: {0}"
 msgstr "Dilepas: {0}"
 
-#: contextMenu.py:433
+#: contextMenu.py:462
 msgid "Uppercase"
 msgstr "Huruf besar"
 
-#: batchRenameManager.py:77
+#: batchRenameManager.py:78
 msgid "Use regular expressions (regex)"
 msgstr "Gunakan ekspresi reguler (regex)"
 
-#: contextMenu.py:985
+#: contextMenu.py:1046
 msgid "Used space: {0}"
 msgstr "Ruang yang digunakan: {0}"
 
-#: folderTools.py:1565
+#: folderTools.py:1566
 msgid "Wildcard"
 msgstr "Karakter wildcard"
 
-#: contextMenu.py:520
-#: workspaceManager.py:255
+#: contextMenu.py:551
+#: workspaceManager.py:291
 msgid "Workspace Manager"
 msgstr "Pengelola Ruang Kerja"
 
-#: workspaceManager.py:395
+#: workspaceManager.py:431
 msgid "Workspace deleted: {0}"
 msgstr "Ruang kerja dihapus: {0}"
 
-#: workspaceManager.py:210
-#: xPlorer_engine.py:1147
+#: workspaceManager.py:246
+#: xPlorer_engine.py:1128
 msgid "Workspace manager not available"
 msgstr "Pengelola ruang kerja tidak tersedia"
 
-#: workspaceManager.py:81
+#: workspaceManager.py:117
 msgid "Workspace name:"
 msgstr "Nama ruang kerja:"
 
-#: workspaceManager.py:545
+#: workspaceManager.py:581
 msgid "Workspace not found: {0}"
 msgstr "Ruang kerja tidak ditemukan: {0}"
 
-#: workspaceManager.py:736
+#: workspaceManager.py:839
 msgid "Workspace saved: {0}"
 msgstr "Ruang kerja disimpan: {0}"
 
-#: workspaceManager.py:384
+#: workspaceManager.py:420
 msgid "Workspace updated: {0}"
 msgstr "Ruang kerja diperbarui: {0}"
 
-#: xPlorer_engine.py:1155
+#: xPlorer_engine.py:1136
 msgid "Workspace: Open menu (single tap), add selected folder or save current as workspace (double tap), or edit saved workspaces (triple tap)"
 msgstr "Ruang kerja: Buka menu (ketuk sekali), tambahkan folder terpilih atau simpan saat ini sebagai ruang kerja (ketuk dua kali), atau edit ruang kerja yang disimpan (ketuk tiga kali)"
 
-#: contextMenu.py:848
+#: contextMenu.py:909
 msgid "Yesterday"
 msgstr "Kemarin"
 
@@ -2195,11 +2315,11 @@ msgstr "Zip"
 msgid "Zipped {0} items from the basket"
 msgstr "Berhasil meng-zip {0} item dari keranjang"
 
-#: contextMenu.py:827
+#: contextMenu.py:888
 msgid "bytes"
 msgstr "bita"
 
-#: compressionManager.py:124
+#: compressionManager.py:175
 msgid "compression failed"
 msgstr "kompresi gagal"
 
@@ -2207,15 +2327,15 @@ msgstr "kompresi gagal"
 msgid "copied"
 msgstr "disalin"
 
-#: contextMenu.py:508
+#: contextMenu.py:537
 msgid "copy"
 msgstr "salin"
 
-#: robocopyManager.py:276
-msgid "estimating time remaining"
-msgstr "memperkirakan sisa waktu"
+#: contextMenu.py:543
+msgid "copy again"
+msgstr "salin lagi"
 
-#: contextMenu.py:855
+#: contextMenu.py:916
 msgid "less than a minute ago"
 msgstr "kurang dari satu menit yang lalu"
 
@@ -2227,7 +2347,7 @@ msgstr "dimaksimalkan"
 msgid "mirror copied"
 msgstr "salinan cermin"
 
-#: contextMenu.py:510
+#: contextMenu.py:539
 msgid "move"
 msgstr "pindah"
 
@@ -2247,24 +2367,24 @@ msgstr "berkas_baru_{index}"
 msgid "no access"
 msgstr "tidak ada akses"
 
-#: folderTools.py:1723
+#: folderTools.py:1727
 msgid "not select {name}"
 msgstr "tidak pilih {name}"
 
-#: contextMenu.py:512
+#: contextMenu.py:541
 msgid "paste"
 msgstr "tempel"
 
-#: folderTools.py:1723
+#: folderTools.py:1727
 msgid "select {name}"
 msgstr "pilih {name}"
 
-#: contextMenu.py:469
+#: contextMenu.py:498
 msgid "unCompress zip"
 msgstr "ekstrak zip"
 
-#: contextMenu.py:91
-#: contextMenu.py:105
+#: contextMenu.py:93
+#: contextMenu.py:107
 msgid "unavailable"
 msgstr "tidak tersedia"
 
@@ -2273,21 +2393,21 @@ msgid "unknown date"
 msgstr "tanggal tidak diketahui"
 
 #: xPlorer_engine.py:313
-#: xPlorer_engine.py:901
-#: xPlorer_engine.py:924
-#: xPlorer_engine.py:940
-#: xPlorer_engine.py:972
-#: xPlorer_engine.py:997
-#: xPlorer_engine.py:1038
-#: xPlorer_engine.py:1080
-#: xPlorer_engine.py:1106
-#: xPlorer_engine.py:1128
-#: xPlorer_engine.py:1156
-#: xPlorer_engine.py:1424
+#: xPlorer_engine.py:902
+#: xPlorer_engine.py:921
+#: xPlorer_engine.py:937
+#: xPlorer_engine.py:965
+#: xPlorer_engine.py:986
+#: xPlorer_engine.py:1027
+#: xPlorer_engine.py:1065
+#: xPlorer_engine.py:1087
+#: xPlorer_engine.py:1109
+#: xPlorer_engine.py:1137
+#: xPlorer_engine.py:1418
 msgid "xPlorer"
 msgstr "xPlorer"
 
-#: contextMenu.py:537
+#: contextMenu.py:568
 msgid "xPlorer Settings"
 msgstr "Pengaturan xPlorer"
 
@@ -2295,7 +2415,7 @@ msgstr "Pengaturan xPlorer"
 msgid "zipped"
 msgstr "di-zip"
 
-#: contextMenu.py:285
+#: contextMenu.py:288
 msgid "{0} (pinned)"
 msgstr "{0} (disematkan)"
 
@@ -2326,11 +2446,11 @@ msgstr "Ditemukan {0} berkas"
 msgid "{0} folders"
 msgstr "{0} folder"
 
-#: contextMenu.py:865
+#: contextMenu.py:926
 msgid "{0} hour ago"
 msgstr "{0} jam yang lalu"
 
-#: contextMenu.py:866
+#: contextMenu.py:927
 msgid "{0} hours ago"
 msgstr "{0} jam yang lalu"
 
@@ -2339,31 +2459,35 @@ msgstr "{0} jam yang lalu"
 msgid "{0} matches found"
 msgstr "Ditemukan {0} kecocokan"
 
-#: contextMenu.py:859
+#: contextMenu.py:920
 msgid "{0} minute ago"
 msgstr "{0} menit yang lalu"
 
-#: contextMenu.py:860
+#: contextMenu.py:921
 msgid "{0} minutes ago"
 msgstr "{0} menit yang lalu"
 
-#: robocopyManager.py:530
+#: robocopyManager.py:409
+msgid "{action} {idx} of {total}: {name}"
+msgstr "{action} {idx} dari {total}: {name}"
+
+#: robocopyManager.py:607
 msgid "{action} {n} item(s) to {dest}"
 msgstr "{action} {n} item ke {dest}"
 
-#: robocopyManager.py:518
+#: robocopyManager.py:593
 msgid "{action} {n} item(s) to {dest} ({failed} failed)"
 msgstr "{action} {n} item ke {dest} ({failed} gagal)"
 
-#: contextMenu.py:788
+#: contextMenu.py:849
 msgid "{count} files could not be changed"
 msgstr "{count} file tidak dapat diubah"
 
-#: freezeManager.py:460
+#: freezeManager.py:461
 msgid "{count} files could not be made read-only"
 msgstr "{count} berkas tidak dapat diubah menjadi baca-saja"
 
-#: freezeManager.py:472
+#: freezeManager.py:473
 msgid "{count} files could not be made writable again"
 msgstr "{count} berkas tidak dapat dikembalikan menjadi dapat-ditulis"
 
@@ -2375,11 +2499,11 @@ msgstr "{count} berkas tidak dapat dibaca"
 msgid "{count} files created"
 msgstr "{count} berkas dibuat"
 
-#: workspaceManager.py:167
+#: workspaceManager.py:203
 msgid "{count} folders in the list"
 msgstr "{count} folder dalam daftar"
 
-#: freezeManager.py:628
+#: freezeManager.py:629
 msgid "{count} frozen items. {result}"
 msgstr "{count} item dibekukan. {result}"
 
@@ -2387,39 +2511,31 @@ msgstr "{count} item dibekukan. {result}"
 msgid "{count} items {size}"
 msgstr "{count} item {size}"
 
-#: folderTools.py:1661
+#: folderTools.py:1665
 msgid "{count} matches"
 msgstr "{count} kecocokan"
 
-#: freezeManager.py:1050
+#: freezeManager.py:1070
 msgid "{count} system locations skipped"
 msgstr "{count} lokasi sistem dilewati"
 
-#: robocopyManager.py:281
-msgid "{h}h {m}m remaining"
-msgstr "tersisa {h} jam {m} menit"
-
-#: freezeManager.py:673
+#: freezeManager.py:674
 msgid "{label}, not found"
 msgstr "{label}, tidak ditemukan"
 
-#: freezeManager.py:675
+#: freezeManager.py:676
 msgid "{label}, replaced by another item"
 msgstr "{label}, digantikan oleh item lain"
 
-#: robocopyManager.py:283
-msgid "{m}m {s}s remaining"
-msgstr "tersisa {m} menit {s} detik"
-
-#: workspaceManager.py:297
+#: workspaceManager.py:333
 msgid "{name} (pinned)"
 msgstr "{name} (disematkan)"
 
-#: freezeManager.py:1043
+#: freezeManager.py:1063
 msgid "{name} is a system location and cannot be frozen"
 msgstr "{name} adalah lokasi sistem dan tidak dapat dibekukan"
 
-#: freezeManager.py:626
+#: freezeManager.py:627
 msgid "{name} is frozen. {result}"
 msgstr "{name} dibekukan. {result}"
 
@@ -2440,22 +2556,14 @@ msgstr ""
 msgid "{name}, folder"
 msgstr "{name}, folder"
 
-#: freezeManager.py:669
+#: freezeManager.py:670
 msgid "{name}, {kind}, in {location}"
 msgstr "{name}, {kind}, di {location}"
 
-#: robocopyManager.py:345
-msgid "{pct}% - item {idx}/{total}: {name}"
-msgstr "{pct}% - item {idx} dari {total}: {name}"
-
-#: folderTools.py:185
+#: folderTools.py:186
 msgid "{subfolders} subfolders and {files} files"
 msgstr "{subfolders} subfolder dan {files} berkas"
 
-#: contextMenu.py:642
+#: contextMenu.py:673
 msgid "{subfolders} subfolders, {files} files"
 msgstr "{subfolders} subfolder, {files} berkas"
-
-#: robocopyManager.py:284
-msgid "{s}s remaining"
-msgstr "tersisa {s} detik"

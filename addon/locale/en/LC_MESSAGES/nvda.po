@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
-"Project-Id-Version: xPlorer 2026.12.2\n"
+"Project-Id-Version: xPlorer 2027.1.0\n"
 "Report-Msgid-Bugs-To: chaicm75@gmail.com\n"
-"POT-Creation-Date: 2026-11-25 17:14+0700\n"
+"POT-Creation-Date: 2026-12-29 16:18+0700\n"
 "PO-Revision-Date: \n"
 "Last-Translator: chaiBot and Malee Yamazaki\n"
 "Language-Team: English\n"
@@ -12,27 +12,27 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "X-Generator: ChaiBot Addon\n"
 
-#: contextMenu.py:1063
+#: contextMenu.py:1124
 msgid " (partial)"
 msgstr " (partial)"
 
-#: compressionManager.py:511
+#: compressionManager.py:570
 msgid " and {count} more"
 msgstr " and {count} more"
 
-#: folderTools.py:249
+#: folderTools.py:250
 msgid "&Apply"
 msgstr "&Apply"
 
-#: folderTools.py:250
+#: folderTools.py:251
 msgid "&Cancel"
 msgstr "&Cancel"
 
-#: freezeManager.py:648
+#: freezeManager.py:649
 msgid "&Close"
 msgstr "&Close"
 
-#: freezeManager.py:640
+#: freezeManager.py:641
 msgid "&Frozen items:"
 msgstr "&Frozen items:"
 
@@ -40,7 +40,7 @@ msgstr "&Frozen items:"
 msgid "&Later"
 msgstr "&Later"
 
-#: freezeManager.py:646
+#: freezeManager.py:647
 msgid "&Unfreeze selected"
 msgstr "&Unfreeze selected"
 
@@ -65,12 +65,13 @@ msgstr ", UDF format"
 msgid ", {count} items skipped"
 msgstr ", {count} items skipped"
 
-#: batchRenameManager.py:257
-#: batchRenameManager.py:425
+#: batchRenameManager.py:278
+#: batchRenameManager.py:446
 msgid "...and {0} more errors"
 msgstr "...and {0} more errors"
 
-#: robocopyManager.py:541
+#: robocopyManager.py:388
+#: robocopyManager.py:618
 msgid "...and {n} more"
 msgstr "...and {n} more"
 
@@ -78,7 +79,7 @@ msgstr "...and {n} more"
 msgid "1 file created"
 msgstr "1 file created"
 
-#: compressionManager.py:449
+#: compressionManager.py:506
 msgid "7-Zip is required to extract this file type"
 msgstr "7-Zip is required to extract this file type"
 
@@ -90,16 +91,16 @@ msgstr "A duplicate scan is already running"
 msgid "A file with this name already exists"
 msgstr "A file with this name already exists"
 
-#: folderTools.py:1116
-#: folderTools.py:1468
+#: folderTools.py:1117
+#: folderTools.py:1469
 msgid "A selection operation is already in progress"
 msgstr "A selection operation is already in progress"
 
-#: contextMenu.py:1018
+#: contextMenu.py:1079
 msgid "Accessed: {0}"
 msgstr "Accessed: {0}"
 
-#: freezeManager.py:623
+#: freezeManager.py:624
 msgid "Action canceled"
 msgstr "Action canceled"
 
@@ -107,20 +108,20 @@ msgstr "Action canceled"
 msgid "Action:"
 msgstr "Action:"
 
-#: workspaceManager.py:101
-#: workspaceManager.py:202
+#: workspaceManager.py:137
+#: workspaceManager.py:238
 msgid "Add Folder..."
 msgstr "Add Folder..."
 
-#: workspaceManager.py:202
+#: workspaceManager.py:238
 msgid "Add Path"
 msgstr "Add Path"
 
-#: workspaceManager.py:233
+#: workspaceManager.py:269
 msgid "Add at least one folder to this workspace"
 msgstr "Add at least one folder to this workspace"
 
-#: workspaceManager.py:73
+#: workspaceManager.py:109
 msgid "Add to workspace:"
 msgstr "Add to workspace:"
 
@@ -128,7 +129,7 @@ msgstr "Add to workspace:"
 msgid "Added to basket. Total items: {0}"
 msgstr "Added to basket. Total items: {0}"
 
-#: workspaceManager.py:240
+#: workspaceManager.py:276
 msgid "Added to existing workspace {name}"
 msgstr "Added to existing workspace {name}"
 
@@ -136,24 +137,24 @@ msgstr "Added to existing workspace {name}"
 msgid "Added {0}"
 msgstr "Added {0}"
 
-#: workspaceManager.py:188
+#: workspaceManager.py:224
 msgid "Added {count} folders"
 msgstr "Added {count} folders"
 
-#: workspaceManager.py:764
-#: workspaceManager.py:771
+#: workspaceManager.py:867
+#: workspaceManager.py:874
 msgid "Added {name}"
 msgstr "Added {name}"
 
-#: workspaceManager.py:358
+#: workspaceManager.py:394
 msgid "All workspaces cleared"
 msgstr "All workspaces cleared"
 
-#: workspaceManager.py:766
+#: workspaceManager.py:869
 msgid "Already added: {name}"
 msgstr "Already added: {name}"
 
-#: freezeManager.py:1055
+#: freezeManager.py:1075
 msgid "Already frozen"
 msgstr "Already frozen"
 
@@ -169,7 +170,7 @@ msgstr "An item named {name} already exists"
 msgid "Applied"
 msgstr "Applied"
 
-#: batchRenameManager.py:96
+#: batchRenameManager.py:97
 #: fileOperations.py:295
 msgid "Apply"
 msgstr "Apply"
@@ -188,12 +189,12 @@ msgstr "Basket is already empty"
 msgid "Basket is empty"
 msgstr "Basket is empty"
 
-#: contextMenu.py:391
+#: contextMenu.py:420
 msgid "Batch Rename Tool"
 msgstr "Batch Rename Tool"
 
-#: xPlorer_engine.py:959
-#: xPlorer_engine.py:1094
+#: xPlorer_engine.py:956
+#: xPlorer_engine.py:1079
 msgid "Batch rename manager not available"
 msgstr "Batch rename manager not available"
 
@@ -201,17 +202,22 @@ msgstr "Batch rename manager not available"
 msgid "Browse"
 msgstr "Browse"
 
-#: compressionManager.py:302
+#: compressionManager.py:357
 msgid "Built-in compression failed: {error}"
 msgstr "Built-in compression failed: {error}"
 
-#: robocopyManager.py:364
+#: robocopyManager.py:440
 msgid "Calculating total size..."
 msgstr "Calculating total size..."
 
-#: batchRenameManager.py:98
+#: progressDialog.py:150
+msgid "Calculating..."
+msgstr "Calculating..."
+
+#: batchRenameManager.py:99
 #: fileOperations.py:294
-#: workspaceManager.py:110
+#: progressDialog.py:95
+#: workspaceManager.py:146
 msgid "Cancel"
 msgstr "Cancel"
 
@@ -223,28 +229,28 @@ msgstr "Cannot copy content of folders, please select files only"
 msgid "Cannot find unique name for: {name}"
 msgstr "Cannot find unique name for: {name}"
 
-#: xPlorer_engine.py:1431
+#: xPlorer_engine.py:1425
 msgid "Cannot open settings dialog"
 msgstr "Cannot open settings dialog"
 
-#: folderTools.py:733
+#: folderTools.py:734
 msgid "Cannot process RTF file: striprtf module not available"
 msgstr "Cannot process RTF file: striprtf module not available"
 
-#: contextMenu.py:442
+#: contextMenu.py:471
 msgid "Case Converter for Folders"
 msgstr "Case Converter for Folders"
 
-#: xPlorer_engine.py:1484
+#: xPlorer_engine.py:1478
 msgid "Case converter not available"
 msgstr "Case converter not available"
 
-#: compressionManager.py:364
+#: compressionManager.py:421
 msgid "Choose extraction method:"
 msgstr "Choose extraction method:"
 
-#: workspaceManager.py:329
-#: workspaceManager.py:350
+#: workspaceManager.py:365
+#: workspaceManager.py:386
 msgid "Clear All Workspaces"
 msgstr "Clear All Workspaces"
 
@@ -256,11 +262,11 @@ msgstr "Clear Basket"
 msgid "Clear History"
 msgstr "Clear History"
 
-#: contextMenu.py:231
+#: contextMenu.py:233
 msgid "Clear all (except pinned)"
 msgstr "Clear all (except pinned)"
 
-#: contextMenu.py:264
+#: contextMenu.py:266
 msgid "Cleared recent locations"
 msgstr "Cleared recent locations"
 
@@ -268,11 +274,11 @@ msgstr "Cleared recent locations"
 msgid "Cleared {0} from basket"
 msgstr "Cleared {0} from basket"
 
-#: contextMenu.py:498
+#: contextMenu.py:527
 msgid "Clipboard Operations"
 msgstr "Clipboard Operations"
 
-#: xPlorer_engine.py:900
+#: xPlorer_engine.py:901
 msgid "Clipboard Operations: Copy selected names (single tap), copy content (double tap), or copy address bar (triple tap)"
 msgstr "Clipboard Operations: Copy selected names (single tap), copy content (double tap), or copy address bar (triple tap)"
 
@@ -280,7 +286,7 @@ msgstr "Clipboard Operations: Copy selected names (single tap), copy content (do
 msgid "Clipboard is empty"
 msgstr "Clipboard is empty"
 
-#: xPlorer_engine.py:892
+#: xPlorer_engine.py:897
 msgid "Clipboard manager not available"
 msgstr "Clipboard manager not available"
 
@@ -288,18 +294,19 @@ msgstr "Clipboard manager not available"
 msgid "Clipboard text is not a valid name"
 msgstr "Clipboard text is not a valid name"
 
-#: contextMenu.py:737
+#: contextMenu.py:771
 #: duplicateFinderManager.py:115
 #: fileBasketManager.py:76
 #: fileOperations.py:352
 #: flatViewManager.py:53
 #: operationHistoryManager.py:46
+#: progressDialog.py:288
 #: syncCompareManager.py:59
-#: workspaceManager.py:277
+#: workspaceManager.py:313
 msgid "Close"
 msgstr "Close"
 
-#: workspaceManager.py:637
+#: workspaceManager.py:674
 msgid "Closed {count} folders from workspace {name}"
 msgstr "Closed {count} folders from workspace {name}"
 
@@ -311,77 +318,79 @@ msgstr "Compare Folders"
 msgid "Comparing..."
 msgstr "Comparing..."
 
-#: robocopyManager.py:525
+#: robocopyManager.py:602
 msgid "Complete"
 msgstr "Complete"
 
-#: compressionManager.py:298
+#: compressionManager.py:353
 msgid "Completed"
 msgstr "Completed"
 
-#: contextMenu.py:472
+#: contextMenu.py:501
 msgid "Compress"
 msgstr "Compress"
 
-#: contextMenu.py:467
+#: contextMenu.py:496
 msgid "Compress zip"
 msgstr "Compress zip"
 
-#: compressionManager.py:173
-#: compressionManager.py:181
+#: compressionManager.py:109
+#: compressionManager.py:228
+#: compressionManager.py:331
+#: compressionManager.py:346
+msgid "Compressing"
+msgstr "Compressing"
+
+#: compressionManager.py:227
+#: compressionManager.py:233
 msgid "Compressing files"
 msgstr "Compressing files"
 
-#: compressionManager.py:85
-msgid "Compressing..."
-msgstr "Compressing..."
-
-#: compressionManager.py:277
-#: compressionManager.py:291
-msgid "Compressing: {percent}%"
-msgstr "Compressing: {percent}%"
-
-#: compressionManager.py:120
-#: compressionManager.py:296
+#: compressionManager.py:171
+#: compressionManager.py:351
 msgid "Compression cancelled"
 msgstr "Compression cancelled"
 
-#: compressionManager.py:122
-#: compressionManager.py:299
+#: compressionManager.py:173
+#: compressionManager.py:354
 msgid "Compression completed {name}"
 msgstr "Compression completed {name}"
 
-#: xPlorer_engine.py:963
+#: compressionManager.py:210
+msgid "Compression is already running"
+msgstr "Compression is already running"
+
+#: xPlorer_engine.py:960
 msgid "Compression manager not available"
 msgstr "Compression manager not available"
 
-#: compressionManager.py:96
-msgid "Compression timed out"
-msgstr "Compression timed out"
+#: compressionManager.py:227
+msgid "Compression progress"
+msgstr "Compression progress"
 
-#: contextMenu.py:1022
+#: contextMenu.py:1083
 msgid "Contents: calculating..."
 msgstr "Contents: calculating..."
 
-#: contextMenu.py:1065
+#: contextMenu.py:1126
 msgid "Contents: {0} files, {1} folders{2}"
 msgstr "Contents: {0} files, {1} folders{2}"
 
-#: xPlorer_engine.py:1027
-#: xPlorer_engine.py:1443
-#: xPlorer_engine.py:1455
+#: xPlorer_engine.py:1016
+#: xPlorer_engine.py:1437
+#: xPlorer_engine.py:1449
 msgid "Context menu manager not available"
 msgstr "Context menu manager not available"
 
-#: folderTools.py:1976
+#: folderTools.py:1983
 msgid "Conversion already in progress"
 msgstr "Conversion already in progress"
 
-#: folderTools.py:1993
+#: folderTools.py:2000
 msgid "Converting"
 msgstr "Converting"
 
-#: robocopyManager.py:503
+#: robocopyManager.py:576
 msgid "Copied"
 msgstr "Copied"
 
@@ -401,17 +410,17 @@ msgstr "Copied {0} items from the basket"
 msgid "Copied {count} item names to clipboard"
 msgstr "Copied {count} item names to clipboard"
 
-#: folderTools.py:1788
+#: folderTools.py:1792
 msgid "Copied {count} items"
 msgstr "Copied {count} items"
 
-#: xPlorer_engine.py:872
+#: xPlorer_engine.py:874
 msgid "Copied: {path}"
 msgstr "Copied: {path}"
 
 #: fileBasketManager.py:51
 #: fileBasketManager.py:159
-#: folderTools.py:1767
+#: folderTools.py:1771
 msgid "Copy"
 msgstr "Copy"
 
@@ -419,15 +428,19 @@ msgstr "Copy"
 msgid "Copy Selected to Right"
 msgstr "Copy Selected to Right"
 
-#: contextMenu.py:491
+#: contextMenu.py:520
 msgid "Copy address bar"
 msgstr "Copy address bar"
 
-#: contextMenu.py:493
+#: robocopyManager.py:588
+msgid "Copy again"
+msgstr "Copy again"
+
+#: contextMenu.py:522
 msgid "Copy content"
 msgstr "Copy content"
 
-#: contextMenu.py:495
+#: contextMenu.py:524
 msgid "Copy selected file and folder names"
 msgstr "Copy selected file and folder names"
 
@@ -435,7 +448,19 @@ msgstr "Copy selected file and folder names"
 msgid "Copy {lines} Lines from {files} files"
 msgstr "Copy {lines} Lines from {files} files"
 
-#: folderTools.py:1836
+#: robocopyManager.py:419
+msgid "Copying"
+msgstr "Copying"
+
+#: robocopyManager.py:420
+msgid "Copying files"
+msgstr "Copying files"
+
+#: contextMenu.py:814
+msgid "Could not change the administrator setting"
+msgstr "Could not change the administrator setting"
+
+#: folderTools.py:1840
 msgid "Could not delete one or more items"
 msgstr "Could not delete one or more items"
 
@@ -445,9 +470,9 @@ msgstr "Could not download the update. Opening the releases page."
 
 #: clipboardManager.py:53
 #: clipboardManager.py:153
-#: folderTools.py:1795
-#: folderTools.py:1805
-#: xPlorer_engine.py:876
+#: folderTools.py:1799
+#: folderTools.py:1809
+#: xPlorer_engine.py:878
 msgid "Could not open clipboard"
 msgstr "Could not open clipboard"
 
@@ -455,11 +480,11 @@ msgstr "Could not open clipboard"
 msgid "Could not open the containing folder"
 msgstr "Could not open the containing folder"
 
-#: folderTools.py:1739
+#: folderTools.py:1743
 msgid "Could not open the file"
 msgstr "Could not open the file"
 
-#: folderTools.py:1819
+#: folderTools.py:1823
 msgid "Could not open the folder"
 msgstr "Could not open the folder"
 
@@ -476,39 +501,39 @@ msgstr "Could not read this folder"
 msgid "Could not save settings"
 msgstr "Could not save settings"
 
-#: freezeManager.py:699
-#: freezeManager.py:721
-#: freezeManager.py:1052
-#: freezeManager.py:1076
+#: freezeManager.py:719
+#: freezeManager.py:741
+#: freezeManager.py:1072
+#: freezeManager.py:1096
 msgid "Could not save the freezer list"
 msgstr "Could not save the freezer list"
 
-#: xPlorer_engine.py:1219
+#: xPlorer_engine.py:1200
 msgid "Could not start multi-select"
 msgstr "Could not start multi-select"
 
-#: batchRenameManager.py:85
+#: batchRenameManager.py:86
 msgid "Counter start value:"
 msgstr "Counter start value:"
 
-#: contextMenu.py:375
+#: contextMenu.py:404
 #: createFile.py:17
 msgid "Create File"
 msgstr "Create File"
 
-#: folderTools.py:203
+#: folderTools.py:204
 msgid "Create Multiple Folders"
 msgstr "Create Multiple Folders"
 
-#: contextMenu.py:461
+#: contextMenu.py:490
 msgid "Create Multiple Folders..."
 msgstr "Create Multiple Folders..."
 
-#: folderTools.py:232
+#: folderTools.py:233
 msgid "Create main folder and then subfolders"
 msgstr "Create main folder and then subfolders"
 
-#: xPlorer_engine.py:1423
+#: xPlorer_engine.py:1417
 msgid "Create new folder and paste clipboard content into rename field"
 msgstr "Create new folder and paste clipboard content into rename field"
 
@@ -520,11 +545,11 @@ msgstr "Created ISO {name}"
 msgid "Created {count} file(s) in {path}"
 msgstr "Created {count} file(s) in {path}"
 
-#: folderTools.py:399
+#: folderTools.py:400
 msgid "Created {count} of {total} folders..."
 msgstr "Created {count} of {total} folders..."
 
-#: contextMenu.py:1012
+#: contextMenu.py:1073
 msgid "Created: {0}"
 msgstr "Created: {0}"
 
@@ -537,11 +562,11 @@ msgstr "Creating ISO"
 msgid "Creating ISO: {percent}%"
 msgstr "Creating ISO: {percent}%"
 
-#: folderTools.py:386
+#: folderTools.py:387
 msgid "Creating folders in background..."
 msgstr "Creating folders in background..."
 
-#: contextMenu.py:524
+#: contextMenu.py:555
 msgid "Current folder size list"
 msgstr "Current folder size list"
 
@@ -553,33 +578,33 @@ msgstr "Current folder size list - {name}"
 msgid "Current folder size list settings"
 msgstr "Current folder size list settings"
 
-#: folderTools.py:1768
+#: folderTools.py:1772
 msgid "Cut"
 msgstr "Cut"
 
-#: freezeManager.py:30
+#: freezeManager.py:31
 msgid "Cut canceled"
 msgstr "Cut canceled"
 
-#: folderTools.py:1802
+#: folderTools.py:1806
 msgid "Cut {count} items"
 msgstr "Cut {count} items"
 
-#: folderTools.py:1771
-#: folderTools.py:1827
-#: workspaceManager.py:328
+#: folderTools.py:1775
+#: folderTools.py:1831
+#: workspaceManager.py:364
 msgid "Delete"
 msgstr "Delete"
 
-#: workspaceManager.py:275
+#: workspaceManager.py:311
 msgid "Delete Workspace"
 msgstr "Delete Workspace"
 
-#: workspaceManager.py:349
+#: workspaceManager.py:385
 msgid "Delete all saved workspaces? This cannot be undone."
 msgstr "Delete all saved workspaces? This cannot be undone."
 
-#: freezeManager.py:27
+#: freezeManager.py:28
 msgid "Delete canceled"
 msgstr "Delete canceled"
 
@@ -599,11 +624,11 @@ msgstr "Display format"
 msgid "Downloading {name} {version}"
 msgstr "Downloading {name} {version}"
 
-#: contextMenu.py:964
+#: contextMenu.py:1025
 msgid "Drive: {0}"
 msgstr "Drive: {0}"
 
-#: contextMenu.py:411
+#: contextMenu.py:440
 #: duplicateFinderManager.py:79
 msgid "Duplicate Finder"
 msgstr "Duplicate Finder"
@@ -612,25 +637,25 @@ msgstr "Duplicate Finder"
 msgid "Duplicate groups:"
 msgstr "Duplicate groups:"
 
-#: workspaceManager.py:115
-#: workspaceManager.py:273
+#: workspaceManager.py:151
+#: workspaceManager.py:309
 msgid "Edit Workspace"
 msgstr "Edit Workspace"
 
-#: folderTools.py:236
+#: folderTools.py:237
 msgid "Edit individual folder names"
 msgstr "Edit individual folder names"
 
-#: folderTools.py:1246
-#: folderTools.py:1841
+#: folderTools.py:1247
+#: folderTools.py:1845
 msgid "Enter a search term or pattern first"
 msgstr "Enter a search term or pattern first"
 
-#: workspaceManager.py:229
+#: workspaceManager.py:265
 msgid "Enter a workspace name"
 msgstr "Enter a workspace name"
 
-#: folderTools.py:195
+#: folderTools.py:196
 msgid "Error calculating folder info"
 msgstr "Error calculating folder info"
 
@@ -638,7 +663,7 @@ msgstr "Error calculating folder info"
 msgid "Error calculating size"
 msgstr "Error calculating size"
 
-#: compressionManager.py:209
+#: compressionManager.py:261
 msgid "Error compressing files"
 msgstr "Error compressing files"
 
@@ -655,7 +680,7 @@ msgstr "Error copying names to clipboard"
 msgid "Error copying {0}"
 msgstr "Error copying {0}"
 
-#: folderTools.py:777
+#: folderTools.py:778
 msgid "Error creating base folder"
 msgstr "Error creating base folder"
 
@@ -663,11 +688,11 @@ msgstr "Error creating base folder"
 msgid "Error creating files"
 msgstr "Error creating files"
 
-#: xPlorer_engine.py:1478
+#: xPlorer_engine.py:1472
 msgid "Error creating folders"
 msgstr "Error creating folders"
 
-#: folderTools.py:377
+#: folderTools.py:378
 msgid "Error creating main folder"
 msgstr "Error creating main folder"
 
@@ -675,16 +700,16 @@ msgstr "Error creating main folder"
 msgid "Error creating zip file"
 msgstr "Error creating zip file"
 
-#: xPlorer_engine.py:1528
+#: xPlorer_engine.py:1522
 msgid "Error during conversion"
 msgstr "Error during conversion"
 
-#: compressionManager.py:127
+#: compressionManager.py:178
 msgid "Error in compression process: {error}"
 msgstr "Error in compression process: {error}"
 
-#: folderTools.py:1166
-#: folderTools.py:1169
+#: folderTools.py:1167
+#: folderTools.py:1170
 msgid "Error inverting selection"
 msgstr "Error inverting selection"
 
@@ -704,19 +729,19 @@ msgstr "Error opening folder"
 msgid "Error opening rename dialog"
 msgstr "Error opening rename dialog"
 
-#: xPlorer_engine.py:1437
+#: xPlorer_engine.py:1431
 msgid "Error opening settings"
 msgstr "Error opening settings"
 
-#: folderTools.py:867
+#: folderTools.py:868
 msgid "Error processing text file: {}"
 msgstr "Error processing text file: {}"
 
-#: folderTools.py:744
+#: folderTools.py:745
 msgid "Error reading RTF file"
 msgstr "Error reading RTF file"
 
-#: folderTools.py:871
+#: folderTools.py:872
 msgid "Error reading file encoding"
 msgstr "Error reading file encoding"
 
@@ -727,7 +752,7 @@ msgstr "Error reading file encoding"
 msgid "Error renaming file"
 msgstr "Error renaming file"
 
-#: batchRenameManager.py:244
+#: batchRenameManager.py:265
 msgid "Error renaming {0} to {1}: {2}"
 msgstr "Error renaming {0} to {1}: {2}"
 
@@ -735,28 +760,28 @@ msgstr "Error renaming {0} to {1}: {2}"
 msgid "Error scanning for duplicates"
 msgstr "Error scanning for duplicates"
 
-#: folderTools.py:1200
+#: folderTools.py:1201
 msgid "Error selecting by extension"
 msgstr "Error selecting by extension"
 
-#: folderTools.py:1269
+#: folderTools.py:1270
 msgid "Error selecting by search"
 msgstr "Error selecting by search"
 
-#: folderTools.py:1512
-#: folderTools.py:1515
+#: folderTools.py:1513
+#: folderTools.py:1516
 msgid "Error selecting items"
 msgstr "Error selecting items"
 
-#: compressionManager.py:324
+#: compressionManager.py:381
 msgid "Error uncompressing file"
 msgstr "Error uncompressing file"
 
-#: batchRenameManager.py:414
+#: batchRenameManager.py:435
 msgid "Error undoing rename for {0}: {1}"
 msgstr "Error undoing rename for {0}: {1}"
 
-#: folderTools.py:876
+#: folderTools.py:877
 msgid "Error: {}"
 msgstr "Error: {}"
 
@@ -764,7 +789,7 @@ msgstr "Error: {}"
 msgid "Execute"
 msgstr "Execute"
 
-#: xPlorer_engine.py:1559
+#: xPlorer_engine.py:1553
 msgid "Explorer tree dumped to NVDA log"
 msgstr "Explorer tree dumped to NVDA log"
 
@@ -772,73 +797,77 @@ msgstr "Explorer tree dumped to NVDA log"
 msgid "Extension:"
 msgstr "Extension:"
 
-#: compressionManager.py:360
+#: compressionManager.py:417
 msgid "Extract Here"
 msgstr "Extract Here"
 
-#: compressionManager.py:359
+#: compressionManager.py:416
 msgid "Extract to \"{folder}\\\""
 msgstr "Extract to \"{folder}\\\""
 
-#: compressionManager.py:365
+#: compressionManager.py:422
 msgid "Extract {name}"
 msgstr "Extract {name}"
 
-#: compressionManager.py:512
+#: compressionManager.py:571
 msgid "Extracted {done} of {total}. Failed: {names}"
 msgstr "Extracted {done} of {total}. Failed: {names}"
 
-#: compressionManager.py:456
+#: compressionManager.py:513
 msgid "Extracted {name} to {path}"
 msgstr "Extracted {name} to {path}"
 
-#: compressionManager.py:519
+#: compressionManager.py:578
 msgid "Extracting {count} files..."
 msgstr "Extracting {count} files..."
 
-#: compressionManager.py:469
+#: compressionManager.py:526
 msgid "Extracting..."
 msgstr "Extracting..."
 
-#: compressionManager.py:452
+#: compressionManager.py:509
 msgid "Extraction completed to {path}"
 msgstr "Extraction completed to {path}"
 
-#: compressionManager.py:507
+#: compressionManager.py:566
 msgid "Extraction completed: {count} files, each in its own folder"
 msgstr "Extraction completed: {count} files, each in its own folder"
 
-#: compressionManager.py:440
+#: compressionManager.py:497
 msgid "Extraction failed"
 msgstr "Extraction failed"
 
-#: compressionManager.py:404
 #: compressionManager.py:461
+#: compressionManager.py:518
 msgid "Extraction failed: {error}"
 msgstr "Extraction failed: {error}"
 
-#: compressionManager.py:482
+#: compressionManager.py:539
 msgid "Extraction is already running"
 msgstr "Extraction is already running"
 
-#: compressionManager.py:435
+#: compressionManager.py:492
 msgid "Extraction timed out"
 msgstr "Extraction timed out"
 
-#: folderTools.py:1988
+#: robocopyManager.py:385
+msgid "Failed ({n}):"
+msgstr "Failed ({n}):"
+
+#: folderTools.py:1995
 msgid "Failed to rename any folders"
 msgstr "Failed to rename any folders"
 
-#: compressionManager.py:201
+#: compressionManager.py:253
 msgid "Failed to start compression"
 msgstr "Failed to start compression"
 
-#: freezeManager.py:667
+#: freezeManager.py:668
 msgid "File"
 msgstr "File"
 
-#: contextMenu.py:383
-#: contextMenu.py:386
+#: contextMenu.py:412
+#: contextMenu.py:415
 msgid "File Basket"
 msgstr "File Basket"
 
@@ -846,15 +875,15 @@ msgstr "File Basket"
 msgid "File Basket Collection"
 msgstr "File Basket Collection"
 
-#: xPlorer_engine.py:1105
+#: xPlorer_engine.py:1086
 msgid "File Basket: Add selected item(s) to the file basket (single tap), open the file basket (double tap), or clear the file basket (triple tap)"
 msgstr "File Basket: Add selected item(s) to the file basket (single tap), open the file basket (double tap), or clear the file basket (triple tap)"
 
-#: batchRenameManager.py:238
+#: batchRenameManager.py:259
 msgid "File already exists: {0}"
 msgstr "File already exists: {0}"
 
-#: xPlorer_engine.py:1112
+#: xPlorer_engine.py:1093
 msgid "File basket manager not available"
 msgstr "File basket manager not available"
 
@@ -887,13 +916,13 @@ msgstr "File name {index}:"
 msgid "File name:"
 msgstr "File name:"
 
-#: folderTools.py:1733
+#: folderTools.py:1737
 msgid "File not found"
 msgstr "File not found"
 
-#: xPlorer_engine.py:1062
-#: xPlorer_engine.py:1068
-#: xPlorer_engine.py:1089
+#: xPlorer_engine.py:1051
+#: xPlorer_engine.py:1057
+#: xPlorer_engine.py:1074
 msgid "File operations manager not available"
 msgstr "File operations manager not available"
 
@@ -901,7 +930,7 @@ msgstr "File operations manager not available"
 msgid "File renamed to {name}"
 msgstr "File renamed to {name}"
 
-#: contextMenu.py:970
+#: contextMenu.py:1031
 msgid "File system: {0}"
 msgstr "File system: {0}"
 
@@ -921,15 +950,15 @@ msgstr "Files only"
 msgid "Filter (type to narrow the list):"
 msgstr "Filter (type to narrow the list):"
 
-#: batchRenameManager.py:59
+#: batchRenameManager.py:60
 msgid "Find and replace"
 msgstr "Find and replace"
 
-#: robocopyManager.py:490
+#: robocopyManager.py:563
 msgid "Finished {n} of {total}: {name}"
 msgstr "Finished {n} of {total}: {name}"
 
-#: contextMenu.py:451
+#: contextMenu.py:480
 msgid "Flat View"
 msgstr "Flat View"
 
@@ -937,50 +966,50 @@ msgstr "Flat View"
 msgid "Flat View: {0}"
 msgstr "Flat View: {0}"
 
-#: xPlorer_engine.py:954
+#: xPlorer_engine.py:951
 msgid "Flat view tool not available"
 msgstr "Flat view tool not available"
 
-#: folderTools.py:1188
+#: folderTools.py:1189
 msgid "Focus a single file first to select others with the same extension"
 msgstr "Focus a single file first to select others with the same extension"
 
 #: flatViewManager.py:46
-#: folderTools.py:302
-#: folderTools.py:342
-#: freezeManager.py:667
+#: folderTools.py:303
+#: folderTools.py:343
+#: freezeManager.py:668
 msgid "Folder"
 msgstr "Folder"
 
-#: folderTools.py:768
-#: folderTools.py:838
+#: folderTools.py:769
+#: folderTools.py:839
 msgid "Folder '{}' already exists, creating '{}' instead"
 msgstr "Folder '{}' already exists, creating '{}' instead"
 
-#: contextMenu.py:407
+#: contextMenu.py:436
 msgid "Folder Sync & Compare"
 msgstr "Folder Sync & Compare"
 
-#: xPlorer_engine.py:1459
+#: xPlorer_engine.py:1453
 msgid "Folder creation dialog not available"
 msgstr "Folder creation dialog not available"
 
-#: xPlorer_engine.py:1408
+#: xPlorer_engine.py:1406
 msgid "Folder creator helper not available"
 msgstr "Folder creator helper not available"
 
-#: contextMenu.py:564
-#: contextMenu.py:634
-#: contextMenu.py:637
-#: contextMenu.py:640
+#: contextMenu.py:595
+#: contextMenu.py:665
+#: contextMenu.py:668
+#: contextMenu.py:671
 msgid "Folder info"
 msgstr "Folder info"
 
-#: folderTools.py:217
+#: folderTools.py:218
 msgid "Folder title:"
 msgstr "Folder title:"
 
-#: contextMenu.py:456
+#: contextMenu.py:485
 msgid "Folder to ISO"
 msgstr "Folder to ISO"
 
@@ -988,7 +1017,7 @@ msgstr "Folder to ISO"
 msgid "Folders and files"
 msgstr "Folders and files"
 
-#: workspaceManager.py:86
+#: workspaceManager.py:122
 msgid "Folders in this workspace:"
 msgstr "Folders in this workspace:"
 
@@ -1008,62 +1037,62 @@ msgstr "Found {0} duplicate groups"
 msgid "Found {0} duplicate groups, {1} redundant files"
 msgstr "Found {0} duplicate groups, {1} redundant files"
 
-#: contextMenu.py:984
+#: contextMenu.py:1045
 msgid "Free space: {0}"
 msgstr "Free space: {0}"
 
-#: freezeManager.py:1059
+#: freezeManager.py:1079
 msgid "Freeze"
 msgstr "Freeze"
 
-#: contextMenu.py:423
+#: contextMenu.py:452
 msgid "Freeze Selected"
 msgstr "Freeze Selected"
 
-#: xPlorer_engine.py:1123
+#: xPlorer_engine.py:1104
 msgid "Freeze manager not available"
 msgstr "Freeze manager not available"
 
-#: freezeManager.py:1061
+#: freezeManager.py:1081
 msgid "Freeze, {count} items"
 msgstr "Freeze, {count} items"
 
-#: xPlorer_engine.py:1127
+#: xPlorer_engine.py:1108
 msgid "Freeze: freeze selected items (single tap), unfreeze selected items (double tap), or open the Freezer list (triple tap)"
 msgstr "Freeze: freeze selected items (single tap), unfreeze selected items (double tap), or open the Freezer list (triple tap)"
 
-#: contextMenu.py:428
-#: freezeManager.py:635
+#: contextMenu.py:457
+#: freezeManager.py:636
 msgid "Freezer"
 msgstr "Freezer"
 
-#: freezeManager.py:680
+#: freezeManager.py:681
 msgid "Freezer - {count} frozen items"
 msgstr "Freezer - {count} frozen items"
 
-#: freezeManager.py:832
-#: freezeManager.py:893
+#: freezeManager.py:852
+#: freezeManager.py:913
 msgid "Freezing"
 msgstr "Freezing"
 
-#: freezeManager.py:1086
+#: freezeManager.py:1106
 msgid "Frozen by a parent folder. Unfreeze the parent folder instead"
 msgstr "Frozen by a parent folder. Unfreeze the parent folder instead"
 
-#: batchRenameManager.py:232
-#: batchRenameManager.py:402
+#: batchRenameManager.py:253
+#: batchRenameManager.py:423
 msgid "Frozen item skipped: {0}"
 msgstr "Frozen item skipped: {0}"
 
-#: freezeManager.py:642
+#: freezeManager.py:643
 msgid "Frozen items"
 msgstr "Frozen items"
 
-#: contextMenu.py:827
+#: contextMenu.py:888
 msgid "GB"
 msgstr "GB"
 
-#: contextMenu.py:439
+#: contextMenu.py:468
 msgid "Headline Case"
 msgstr "Headline Case"
 
@@ -1087,7 +1116,7 @@ msgstr "Identical"
 msgid "Include subfolder contents in folder sizes"
 msgstr "Include subfolder contents in folder sizes"
 
-#: folderTools.py:1557
+#: folderTools.py:1558
 msgid "Include subfolders (search all levels, like Flat View)"
 msgstr "Include subfolders (search all levels, like Flat View)"
 
@@ -1099,16 +1128,16 @@ msgstr "Include the contents of subfolders in folder sizes (slower)"
 msgid "Including subfolders"
 msgstr "Including subfolders"
 
-#: folderTools.py:353
+#: folderTools.py:354
 msgid "Invalid number for folders"
 msgstr "Invalid number for folders"
 
-#: folderTools.py:1642
-#: folderTools.py:1848
+#: folderTools.py:1646
+#: folderTools.py:1855
 msgid "Invalid regular expression: {0}"
 msgstr "Invalid regular expression: {0}"
 
-#: contextMenu.py:479
+#: contextMenu.py:508
 msgid "Invert selection"
 msgstr "Invert selection"
 
@@ -1124,7 +1153,7 @@ msgstr "Items"
 msgid "Items in the basket:"
 msgstr "Items in the basket:"
 
-#: contextMenu.py:827
+#: contextMenu.py:888
 msgid "KB"
 msgstr "KB"
 
@@ -1156,31 +1185,31 @@ msgstr "Left: {0}   Right: {1}"
 msgid "List folders before files"
 msgstr "List folders before files"
 
-#: workspaceManager.py:271
+#: workspaceManager.py:307
 msgid "Load Workspace"
 msgstr "Load Workspace"
 
-#: workspaceManager.py:670
+#: workspaceManager.py:705
 msgid "Loaded workspace {name}: opened {opened}, already open {reused}"
 msgstr "Loaded workspace {name}: opened {opened}, already open {reused}"
 
-#: contextMenu.py:968
+#: contextMenu.py:1029
 msgid "Local"
 msgstr "Local"
 
-#: contextMenu.py:992
+#: contextMenu.py:1053
 msgid "Location: {0}"
 msgstr "Location: {0}"
 
-#: contextMenu.py:435
+#: contextMenu.py:464
 msgid "Lowercase"
 msgstr "Lowercase"
 
-#: contextMenu.py:827
+#: contextMenu.py:888
 msgid "MB"
 msgstr "MB"
 
-#: contextMenu.py:402
+#: contextMenu.py:431
 msgid "Mark Left Folder (Sync Compare)"
 msgstr "Mark Left Folder (Sync Compare)"
 
@@ -1188,11 +1217,11 @@ msgstr "Mark Left Folder (Sync Compare)"
 msgid "Marked as left folder: {0}. Navigate to the right folder and run compare again"
 msgstr "Marked as left folder: {0}. Navigate to the right folder and run compare again"
 
-#: folderTools.py:1577
+#: folderTools.py:1578
 msgid "Matching items (Enter opens, Ctrl+C/Ctrl+X copy/cut, Ctrl+Space toggles a pick, right-click or Menu key for more):"
 msgstr "Matching items (Enter opens, Ctrl+C/Ctrl+X copy/cut, Ctrl+Space toggles a pick, right-click or Menu key for more):"
 
-#: folderTools.py:350
+#: folderTools.py:351
 msgid "Maximum 100 folders allowed"
 msgstr "Maximum 100 folders allowed"
 
@@ -1205,11 +1234,11 @@ msgstr "Mirror Copy"
 msgid "Mirror copied {0} items from the basket"
 msgstr "Mirror copied {0} items from the basket"
 
-#: batchRenameManager.py:406
+#: batchRenameManager.py:427
 msgid "Missing file, cannot undo: {0}"
 msgstr "Missing file, cannot undo: {0}"
 
-#: contextMenu.py:1015
+#: contextMenu.py:1076
 msgid "Modified: {0}"
 msgstr "Modified: {0}"
 
@@ -1218,23 +1247,27 @@ msgstr "Modified: {0}"
 msgid "Move"
 msgstr "Move"
 
-#: workspaceManager.py:326
+#: workspaceManager.py:362
 msgid "Move Down"
 msgstr "Move Down"
 
-#: workspaceManager.py:325
+#: workspaceManager.py:361
 msgid "Move Up"
 msgstr "Move Up"
 
-#: freezeManager.py:29
+#: robocopyManager.py:588
+msgid "Move again"
+msgstr "Move again"
+
+#: freezeManager.py:30
 msgid "Move canceled"
 msgstr "Move canceled"
 
-#: folderTools.py:1826
+#: folderTools.py:1830
 msgid "Move {count} item(s) to the Recycle Bin?"
 msgstr "Move {count} item(s) to the Recycle Bin?"
 
-#: robocopyManager.py:503
+#: robocopyManager.py:576
 msgid "Moved"
 msgstr "Moved"
 
@@ -1242,15 +1275,23 @@ msgstr "Moved"
 msgid "Moved {0} items from the basket"
 msgstr "Moved {0} items from the basket"
 
-#: folderTools.py:1833
+#: folderTools.py:1837
 msgid "Moved {count} item(s) to the Recycle Bin"
 msgstr "Moved {count} item(s) to the Recycle Bin"
 
-#: batchRenameManager.py:43
+#: robocopyManager.py:419
+msgid "Moving"
+msgstr "Moving"
+
+#: robocopyManager.py:420
+msgid "Moving files"
+msgstr "Moving files"
+
+#: batchRenameManager.py:44
 msgid "Multi-Rename Tool"
 msgstr "Multi-Rename Tool"
 
-#: contextMenu.py:481
+#: contextMenu.py:510
 msgid "Multi-select"
 msgstr "Multi-select"
 
@@ -1270,11 +1311,11 @@ msgstr "Name, A to Z"
 msgid "Name, Z to A"
 msgstr "Name, Z to A"
 
-#: contextMenu.py:991
+#: contextMenu.py:1052
 msgid "Name: {0}"
 msgstr "Name: {0}"
 
-#: contextMenu.py:968
+#: contextMenu.py:1029
 msgid "Network name: {0}"
 msgstr "Network name: {0}"
 
@@ -1282,14 +1323,14 @@ msgstr "Network name: {0}"
 msgid "New name is the same as the current name"
 msgstr "New name is the same as the current name"
 
-#: workspaceManager.py:75
+#: workspaceManager.py:111
 msgid "New workspace"
 msgstr "New workspace"
 
 #: flatViewManager.py:225
 #: syncCompareManager.py:175
 #: syncCompareManager.py:189
-#: xPlorer_engine.py:1463
+#: xPlorer_engine.py:1457
 msgid "No Explorer folder detected"
 msgstr "No Explorer folder detected"
 
@@ -1298,12 +1339,12 @@ msgstr "No Explorer folder detected"
 msgid "No access to size data"
 msgstr "No access to size data"
 
-#: folderTools.py:1127
-#: folderTools.py:1479
+#: folderTools.py:1128
+#: folderTools.py:1480
 msgid "No active File Explorer window found"
 msgstr "No active File Explorer window found"
 
-#: batchRenameManager.py:220
+#: batchRenameManager.py:241
 msgid "No changes to apply"
 msgstr "No changes to apply"
 
@@ -1324,7 +1365,7 @@ msgstr "No duplicate group selected"
 msgid "No files found"
 msgstr "No files found"
 
-#: batchRenameManager.py:335
+#: batchRenameManager.py:356
 msgid "No files selected or found in the current folder"
 msgstr "No files selected or found in the current folder"
 
@@ -1332,59 +1373,59 @@ msgstr "No files selected or found in the current folder"
 msgid "No files were created"
 msgstr "No files were created"
 
-#: workspaceManager.py:221
+#: workspaceManager.py:257
 msgid "No folder selected"
 msgstr "No folder selected"
 
-#: folderTools.py:2003
-#: folderTools.py:2009
-#: folderTools.py:2018
-#: folderTools.py:2024
+#: folderTools.py:2010
+#: folderTools.py:2016
+#: folderTools.py:2025
+#: folderTools.py:2031
 msgid "No folders found"
 msgstr "No folders found"
 
-#: xPlorer_engine.py:1488
+#: xPlorer_engine.py:1482
 msgid "No folders selected"
 msgstr "No folders selected"
 
-#: xPlorer_engine.py:1502
+#: xPlorer_engine.py:1496
 msgid "No folders selected or current folder not available"
 msgstr "No folders selected or current folder not available"
 
-#: folderTools.py:416
-#: folderTools.py:812
-#: folderTools.py:862
+#: folderTools.py:417
+#: folderTools.py:813
+#: folderTools.py:863
 msgid "No folders were created"
 msgstr "No folders were created"
 
 #: fileBasketManager.py:107
 #: flatViewManager.py:176
 #: flatViewManager.py:190
-#: folderTools.py:146
-#: freezeManager.py:691
+#: folderTools.py:147
+#: freezeManager.py:711
 #: syncCompareManager.py:127
 msgid "No item selected"
 msgstr "No item selected"
 
-#: contextMenu.py:899
+#: contextMenu.py:960
 msgid "No item to show properties for"
 msgstr "No item to show properties for"
 
-#: folderTools.py:1139
-#: folderTools.py:1491
+#: folderTools.py:1140
+#: folderTools.py:1492
 msgid "No items in folder"
 msgstr "No items in folder"
 
 #: clipboardManager.py:30
 #: clipboardManager.py:68
-#: compressionManager.py:161
-#: compressionManager.py:330
+#: compressionManager.py:216
+#: compressionManager.py:387
 #: fileBasketManager.py:225
 #: fileOperations.py:1076
 #: fileOperations.py:1418
 #: fileOperations.py:1448
-#: freezeManager.py:1037
-#: freezeManager.py:1068
+#: freezeManager.py:1057
+#: freezeManager.py:1088
 msgid "No items selected"
 msgstr "No items selected"
 
@@ -1392,7 +1433,7 @@ msgstr "No items selected"
 msgid "No items to show"
 msgstr "No items to show"
 
-#: folderTools.py:1274
+#: folderTools.py:1275
 msgid "No matches found for {term}"
 msgstr "No matches found for {term}"
 
@@ -1401,21 +1442,21 @@ msgstr "No matches found for {term}"
 msgid "No operations recorded yet"
 msgstr "No operations recorded yet"
 
-#: contextMenu.py:279
+#: contextMenu.py:282
 msgid "No recent locations yet"
 msgstr "No recent locations yet"
 
-#: batchRenameManager.py:378
-#: batchRenameManager.py:391
+#: batchRenameManager.py:399
+#: batchRenameManager.py:412
 msgid "No rename operation to undo"
 msgstr "No rename operation to undo"
 
-#: folderTools.py:1728
-#: folderTools.py:1764
-#: folderTools.py:1785
-#: folderTools.py:1799
-#: folderTools.py:1812
-#: folderTools.py:1823
+#: folderTools.py:1732
+#: folderTools.py:1768
+#: folderTools.py:1789
+#: folderTools.py:1803
+#: folderTools.py:1816
+#: folderTools.py:1827
 msgid "No result selected"
 msgstr "No result selected"
 
@@ -1423,25 +1464,25 @@ msgstr "No result selected"
 msgid "No text files selected"
 msgstr "No text files selected"
 
-#: folderTools.py:754
-#: folderTools.py:824
+#: folderTools.py:755
+#: folderTools.py:825
 msgid "No valid folder names found in the file"
 msgstr "No valid folder names found in the file"
 
-#: folderTools.py:371
+#: folderTools.py:372
 msgid "No valid folder names provided"
 msgstr "No valid folder names provided"
 
-#: workspaceManager.py:190
+#: workspaceManager.py:226
 msgid "No valid folder paths found"
 msgstr "No valid folder paths found"
 
-#: workspaceManager.py:314
+#: workspaceManager.py:350
 msgid "No workspace selected"
 msgstr "No workspace selected"
 
-#: workspaceManager.py:301
-#: workspaceManager.py:310
+#: workspaceManager.py:337
+#: workspaceManager.py:346
 msgid "No workspaces saved yet"
 msgstr "No workspaces saved yet"
 
@@ -1449,16 +1490,16 @@ msgstr "No workspaces saved yet"
 msgid "None of the copies are directly in the scanned folder"
 msgstr "None of the copies are directly in the scanned folder"
 
-#: workspaceManager.py:675
+#: workspaceManager.py:710
 msgid "None of the folders in workspace {0} could be found"
 msgstr "None of the folders in workspace {0} could be found"
 
-#: contextMenu.py:233
-#: contextMenu.py:269
+#: contextMenu.py:235
+#: contextMenu.py:271
 msgid "Normal display"
 msgstr "Normal display"
 
-#: folderTools.py:1565
+#: folderTools.py:1566
 msgid "Normal search"
 msgstr "Normal search"
 
@@ -1466,26 +1507,32 @@ msgstr "Normal search"
 msgid "Not enough free disk space"
 msgstr "Not enough free disk space"
 
-#: xPlorer_engine.py:1533
+#: xPlorer_engine.py:1527
 msgid "Not focused on File Explorer"
 msgstr "Not focused on File Explorer"
 
-#: freezeManager.py:1088
+#: freezeManager.py:1108
 msgid "Not frozen"
 msgstr "Not frozen"
 
 #: createFile.py:198
 #: fileOperations.py:1187
 #: fileOperations.py:1366
-#: folderTools.py:700
-#: folderTools.py:1102
-#: folderTools.py:1181
-#: folderTools.py:1214
-#: folderTools.py:1451
-#: xPlorer_engine.py:1138
-#: xPlorer_engine.py:1211
+#: folderTools.py:701
+#: folderTools.py:1103
+#: folderTools.py:1182
+#: folderTools.py:1215
+#: folderTools.py:1452
+#: xPlorer_engine.py:1043
+#: xPlorer_engine.py:1048
+#: xPlorer_engine.py:1119
+#: xPlorer_engine.py:1192
 msgid "Not in File Explorer"
 msgstr "Not in File Explorer"
+
+#: robocopyManager.py:362
+msgid "Nothing to copy again"
+msgstr "Nothing to copy again"
 
 #: duplicateFinderManager.py:170
 msgid "Nothing to remove in this group"
@@ -1495,11 +1542,11 @@ msgstr "Nothing to remove in this group"
 msgid "Number of files to create:"
 msgstr "Number of files to create:"
 
-#: folderTools.py:347
+#: folderTools.py:348
 msgid "Number of folders must be at least 1"
 msgstr "Number of folders must be at least 1"
 
-#: folderTools.py:225
+#: folderTools.py:226
 msgid "Number of folders:"
 msgstr "Number of folders:"
 
@@ -1519,19 +1566,19 @@ msgstr "Only in right"
 msgid "Open Containing Folder"
 msgstr "Open Containing Folder"
 
-#: contextMenu.py:418
+#: contextMenu.py:447
 msgid "Open Freezer"
 msgstr "Open Freezer"
 
-#: folderTools.py:1769
+#: folderTools.py:1773
 msgid "Open to path"
 msgstr "Open to path"
 
-#: xPlorer_engine.py:1037
+#: xPlorer_engine.py:1026
 msgid "Open xPlorer context menu (single tap), Recent Locations (double tap), or Current folder size list (triple tap)"
 msgstr "Open xPlorer context menu (single tap), Recent Locations (double tap), or Current folder size list (triple tap)"
 
-#: contextMenu.py:533
+#: contextMenu.py:564
 #: operationHistoryManager.py:26
 msgid "Operation History"
 msgstr "Operation History"
@@ -1540,19 +1587,19 @@ msgstr "Operation History"
 msgid "Operation history cleared"
 msgstr "Operation history cleared"
 
-#: workspaceManager.py:95
+#: workspaceManager.py:131
 msgid "Or paste/type folder paths here, one per line:"
 msgstr "Or paste/type folder paths here, one per line:"
 
-#: batchRenameManager.py:409
+#: batchRenameManager.py:430
 msgid "Original name is taken, cannot undo: {0}"
 msgstr "Original name is taken, cannot undo: {0}"
 
-#: freezeManager.py:32
+#: freezeManager.py:33
 msgid "Overwrite canceled"
 msgstr "Overwrite canceled"
 
-#: freezeManager.py:31
+#: freezeManager.py:32
 msgid "Paste canceled"
 msgstr "Paste canceled"
 
@@ -1560,23 +1607,37 @@ msgstr "Paste canceled"
 msgid "Path not found: {0}"
 msgstr "Path not found: {0}"
 
-#: folderTools.py:1572
+#: folderTools.py:1573
 msgid "Pattern / search text (meaning depends on the mode above):"
 msgstr "Pattern / search text (meaning depends on the mode above):"
 
-#: contextMenu.py:230
+#: progressDialog.py:88
+#: progressDialog.py:242
+msgid "Pause"
+msgstr "Pause"
+
+#: progressDialog.py:231
+msgid "Pause is not available right now"
+msgstr "Pause is not available right now"
+
+#: progressDialog.py:237
+#: progressDialog.py:238
+msgid "Paused"
+msgstr "Paused"
+
+#: contextMenu.py:232
 msgid "Pin"
 msgstr "Pin"
 
-#: workspaceManager.py:323
+#: workspaceManager.py:359
 msgid "Pin to Top"
 msgstr "Pin to Top"
 
-#: contextMenu.py:259
+#: contextMenu.py:261
 msgid "Pinned"
 msgstr "Pinned"
 
-#: workspaceManager.py:341
+#: workspaceManager.py:377
 msgid "Pinned to top: {0}"
 msgstr "Pinned to top: {0}"
 
@@ -1584,11 +1645,11 @@ msgstr "Pinned to top: {0}"
 msgid "Please choose a valid destination folder"
 msgstr "Please choose a valid destination folder"
 
-#: folderTools.py:713
+#: folderTools.py:714
 msgid "Please select a .txt or .rtf file"
 msgstr "Please select a .txt or .rtf file"
 
-#: compressionManager.py:335
+#: compressionManager.py:392
 msgid "Please select a compressed file"
 msgstr "Please select a compressed file"
 
@@ -1612,45 +1673,57 @@ msgstr "Please select only one folder"
 msgid "Please select only one item"
 msgstr "Please select only one item"
 
-#: folderTools.py:706
+#: folderTools.py:707
 msgid "Please select only one text file"
 msgstr "Please select only one text file"
 
-#: batchRenameManager.py:90
+#: batchRenameManager.py:91
 msgid "Preview of new file names:"
 msgstr "Preview of new file names:"
 
-#: folderTools.py:1148
-#: folderTools.py:1495
+#: batchRenameManager.py:190
+msgid "Preview stopped: the regular expression is too slow"
+msgstr "Preview stopped: the regular expression is too slow"
+
+#: folderTools.py:1149
+#: folderTools.py:1496
 msgid "Processing {count} items in background..."
 msgstr "Processing {count} items in background..."
 
-#: contextMenu.py:555
-#: contextMenu.py:929
+#: progressDialog.py:221
+msgid "Progress: {percent}%"
+msgstr "Progress: {percent}%"
+
+#: progressDialog.py:157
+msgid "Progress: {value}"
+msgstr "Progress: {value}"
+
+#: contextMenu.py:586
+#: contextMenu.py:990
 msgid "Properties"
 msgstr "Properties"
 
-#: xPlorer_engine.py:1449
+#: xPlorer_engine.py:1443
 msgid "Properties menu not available"
 msgstr "Properties menu not available"
 
-#: contextMenu.py:750
+#: contextMenu.py:784
 msgid "Read-only"
 msgstr "Read-only"
 
-#: contextMenu.py:750
+#: contextMenu.py:784
 msgid "Read-only (frozen, managed by the Freezer)"
 msgstr "Read-only (frozen, managed by the Freezer)"
 
-#: contextMenu.py:790
+#: contextMenu.py:851
 msgid "Read-only turned off"
 msgstr "Read-only turned off"
 
-#: contextMenu.py:790
+#: contextMenu.py:851
 msgid "Read-only turned on"
 msgstr "Read-only turned on"
 
-#: contextMenu.py:530
+#: contextMenu.py:561
 msgid "Recent Locations"
 msgstr "Recent Locations"
 
@@ -1658,16 +1731,22 @@ msgstr "Recent Locations"
 msgid "Recent operations (most recent first):"
 msgstr "Recent operations (most recent first):"
 
-#: folderTools.py:1565
+#: folderTools.py:1566
 msgid "Regex"
 msgstr "Regex"
+
+#: batchRenameManager.py:184
+#: folderTools.py:1641
+#: folderTools.py:1850
+msgid "Regular expression rejected: too long or too complex"
+msgstr "Regular expression rejected: too long or too complex"
 
 #: syncCompareManager.py:52
 msgid "Relative Path"
 msgstr "Relative Path"
 
 #: fileBasketManager.py:72
-#: workspaceManager.py:103
+#: workspaceManager.py:139
 msgid "Remove Selected"
 msgstr "Remove Selected"
 
@@ -1675,19 +1754,19 @@ msgstr "Remove Selected"
 msgid "Removed {0} duplicate copies of {1}"
 msgstr "Removed {0} duplicate copies of {1}"
 
-#: freezeManager.py:28
+#: freezeManager.py:29
 msgid "Rename canceled"
 msgstr "Rename canceled"
 
-#: batchRenameManager.py:54
+#: batchRenameManager.py:55
 msgid "Rename mode:"
 msgstr "Rename mode:"
 
-#: contextMenu.py:502
+#: contextMenu.py:531
 msgid "Rename selected file"
 msgstr "Rename selected file"
 
-#: xPlorer_engine.py:1079
+#: xPlorer_engine.py:1064
 msgid "Rename selected file (single tap), rename using clipboard text (double tap), or undo the last batch rename operation (triple tap)"
 msgstr "Rename selected file (single tap), rename using clipboard text (double tap), or undo the last batch rename operation (triple tap)"
 
@@ -1699,7 +1778,7 @@ msgstr "Renamed 1 file"
 msgid "Renamed to {name}"
 msgstr "Renamed to {name}"
 
-#: batchRenameManager.py:251
+#: batchRenameManager.py:272
 msgid "Renamed {0} files"
 msgstr "Renamed {0} files"
 
@@ -1707,7 +1786,7 @@ msgstr "Renamed {0} files"
 msgid "Renamed {old} to {new}"
 msgstr "Renamed {old} to {new}"
 
-#: batchRenameManager.py:72
+#: batchRenameManager.py:73
 msgid "Replace with:"
 msgstr "Replace with:"
 
@@ -1715,56 +1794,80 @@ msgstr "Replace with:"
 msgid "Rescan"
 msgstr "Rescan"
 
-#: contextMenu.py:234
-#: contextMenu.py:269
+#: progressDialog.py:236
+msgid "Resume"
+msgstr "Resume"
+
+#: progressDialog.py:244
+msgid "Resumed"
+msgstr "Resumed"
+
+#: contextMenu.py:236
+#: contextMenu.py:271
 msgid "Reversed display"
 msgstr "Reversed display"
 
-#: batchRenameManager.py:418
+#: batchRenameManager.py:439
 msgid "Reverted {0} file names"
 msgstr "Reverted {0} file names"
 
-#: contextMenu.py:515
+#: contextMenu.py:546
 msgid "Robocopy"
 msgstr "Robocopy"
 
-#: robocopyManager.py:499
+#: robocopyManager.py:572
 msgid "Robocopy cancelled"
 msgstr "Robocopy cancelled"
 
-#: robocopyManager.py:528
+#: robocopyManager.py:605
 msgid "Robocopy complete. {n} item(s) copied"
 msgstr "Robocopy complete. {n} item(s) copied"
 
-#: robocopyManager.py:514
-msgid "Robocopy finished. {ok} succeeded, {failed} failed"
-msgstr "Robocopy finished. {ok} succeeded, {failed} failed"
+#: robocopyManager.py:584
+msgid "Robocopy finished. {n} item(s) could not be transferred"
+msgstr "Robocopy finished. {n} item(s) could not be transferred"
 
-#: xPlorer_engine.py:988
+#: xPlorer_engine.py:981
 msgid "Robocopy manager not available"
 msgstr "Robocopy manager not available"
 
-#: robocopyManager.py:546
+#: robocopyManager.py:623
 msgid "Robocopy: Items That Could Not Be Copied"
 msgstr "Robocopy: Items That Could Not Be Copied"
 
-#: xPlorer_engine.py:996
+#: xPlorer_engine.py:985
 msgid "Robocopy: single tap copy, double tap paste, triple tap move"
 msgstr "Robocopy: single tap copy, double tap paste, triple tap move"
 
-#: contextMenu.py:404
+#: contextMenu.py:433
 msgid "Run Compare (Sync Compare)"
 msgstr "Run Compare (Sync Compare)"
 
-#: workspaceManager.py:108
+#: contextMenu.py:816
+msgid "Run as administrator turned off"
+msgstr "Run as administrator turned off"
+
+#: contextMenu.py:816
+msgid "Run as administrator turned on"
+msgstr "Run as administrator turned on"
+
+#: contextMenu.py:797
+msgid "Run this program as an administrator"
+msgstr "Run this program as an administrator"
+
+#: contextMenu.py:799
+msgid "Run this program as an administrator (set for all users)"
+msgstr "Run this program as an administrator (set for all users)"
+
+#: workspaceManager.py:144
 msgid "Save"
 msgstr "Save"
 
-#: contextMenu.py:336
+#: contextMenu.py:339
 msgid "Save Current as Workspace..."
 msgstr "Save Current as Workspace..."
 
-#: workspaceManager.py:51
+#: workspaceManager.py:87
 msgid "Save Workspace"
 msgstr "Save Workspace"
 
@@ -1772,19 +1875,19 @@ msgstr "Save Workspace"
 msgid "Save Zip File As"
 msgstr "Save Zip File As"
 
-#: workspaceManager.py:263
+#: workspaceManager.py:299
 msgid "Saved workspaces (right-click or press the Menu key for pin/reorder/clear options):"
 msgstr "Saved workspaces (right-click or press the Menu key for pin/reorder/clear options):"
 
-#: contextMenu.py:558
-#: contextMenu.py:608
-#: contextMenu.py:616
-#: contextMenu.py:622
-#: contextMenu.py:627
+#: contextMenu.py:589
+#: contextMenu.py:639
+#: contextMenu.py:647
+#: contextMenu.py:653
+#: contextMenu.py:658
 msgid "Say size"
 msgstr "Say size"
 
-#: xPlorer_engine.py:971
+#: xPlorer_engine.py:964
 msgid "Say size (single tap), compress zip (double tap), unzip (triple tap), or folder to ISO (quadruple tap)"
 msgstr "Say size (single tap), compress zip (double tap), unzip (triple tap), or folder to ISO (quadruple tap)"
 
@@ -1800,7 +1903,7 @@ msgstr "Scanning, please wait"
 msgid "Scanning..."
 msgstr "Scanning..."
 
-#: folderTools.py:1563
+#: folderTools.py:1564
 msgid "Search mode:"
 msgstr "Search mode:"
 
@@ -1808,7 +1911,7 @@ msgstr "Search mode:"
 msgid "Select Destination Directory"
 msgstr "Select Destination Directory"
 
-#: workspaceManager.py:192
+#: workspaceManager.py:228
 msgid "Select Folder to Add"
 msgstr "Select Folder to Add"
 
@@ -1816,24 +1919,24 @@ msgstr "Select Folder to Add"
 msgid "Select a folder, or open one in Explorer, to scan for duplicates"
 msgstr "Select a folder, or open one in Explorer, to scan for duplicates"
 
-#: contextMenu.py:477
+#: contextMenu.py:506
 msgid "Select by Extension"
 msgstr "Select by Extension"
 
-#: contextMenu.py:483
-#: folderTools.py:1541
+#: contextMenu.py:512
+#: folderTools.py:1542
 msgid "Select by Search"
 msgstr "Select by Search"
 
-#: xPlorer_engine.py:939
+#: xPlorer_engine.py:936
 msgid "Select by Search: Opens Select by Search (single tap), Flat View (double tap), or Batch Rename Tool (triple tap)"
 msgstr "Select by Search: Opens Select by Search (single tap), Flat View (double tap), or Batch Rename Tool (triple tap)"
 
-#: folderTools.py:718
+#: folderTools.py:719
 msgid "Selected file does not exist"
 msgstr "Selected file does not exist"
 
-#: folderTools.py:152
+#: folderTools.py:153
 msgid "Selected item is not a folder"
 msgstr "Selected item is not a folder"
 
@@ -1845,36 +1948,36 @@ msgstr "Selected item no longer exists"
 msgid "Selected items are already in the basket"
 msgstr "Selected items are already in the basket"
 
-#: folderTools.py:1160
+#: folderTools.py:1161
 msgid "Selected {count} items"
 msgstr "Selected {count} items"
 
-#: folderTools.py:1263
+#: folderTools.py:1264
 msgid "Selected {count} items matching {term}"
 msgstr "Selected {count} items matching {term}"
 
-#: folderTools.py:1197
+#: folderTools.py:1198
 msgid "Selected {count} items {ext}"
 msgstr "Selected {count} items {ext}"
 
-#: folderTools.py:1277
+#: folderTools.py:1278
 msgid "Selected {count} top-level items containing matches for {term}"
 msgstr "Selected {count} top-level items containing matches for {term}"
 
-#: contextMenu.py:486
+#: contextMenu.py:515
 msgid "Selection"
 msgstr "Selection"
 
-#: folderTools.py:1163
+#: folderTools.py:1164
 msgid "Selection inverted"
 msgstr "Selection inverted"
 
-#: xPlorer_engine.py:915
-#: xPlorer_engine.py:947
+#: xPlorer_engine.py:916
+#: xPlorer_engine.py:944
 msgid "Selection manager not available"
 msgstr "Selection manager not available"
 
-#: xPlorer_engine.py:923
+#: xPlorer_engine.py:920
 msgid "Selection: Select by extension (single tap), invert selection (double tap), or multi-select (triple tap)"
 msgstr "Selection: Select by extension (single tap), invert selection (double tap), or multi-select (triple tap)"
 
@@ -1886,7 +1989,7 @@ msgstr "Settings..."
 msgid "Show"
 msgstr "Show"
 
-#: workspaceManager.py:91
+#: workspaceManager.py:127
 msgid "Show paths"
 msgstr "Show paths"
 
@@ -1906,15 +2009,15 @@ msgstr "Size, largest to smallest"
 msgid "Size, smallest to largest"
 msgstr "Size, smallest to largest"
 
-#: contextMenu.py:1006
+#: contextMenu.py:1067
 msgid "Size: calculating..."
 msgstr "Size: calculating..."
 
-#: contextMenu.py:1008
+#: contextMenu.py:1069
 msgid "Size: {0}"
 msgstr "Size: {0}"
 
-#: contextMenu.py:1064
+#: contextMenu.py:1125
 msgid "Size: {0}{1}"
 msgstr "Size: {0}{1}"
 
@@ -1930,8 +2033,8 @@ msgstr "Some files will use default names"
 msgid "Sort order"
 msgstr "Sort order"
 
-#: compressionManager.py:174
 #: fileOperations.py:1293
+#: progressDialog.py:56
 msgid "Starting..."
 msgstr "Starting..."
 
@@ -1939,40 +2042,44 @@ msgstr "Starting..."
 msgid "Status"
 msgstr "Status"
 
-#: folderTools.py:2026
+#: progressDialog.py:156
+msgid "Status: {value}"
+msgstr "Status: {value}"
+
+#: folderTools.py:2033
 msgid "Successfully converted {count} folders to headline case"
 msgstr "Successfully converted {count} folders to headline case"
 
-#: folderTools.py:2011
+#: folderTools.py:2018
 msgid "Successfully converted {count} folders to lowercase"
 msgstr "Successfully converted {count} folders to lowercase"
 
-#: folderTools.py:2020
+#: folderTools.py:2027
 msgid "Successfully converted {count} folders to title case"
 msgstr "Successfully converted {count} folders to title case"
 
-#: folderTools.py:2005
+#: folderTools.py:2012
 msgid "Successfully converted {count} folders to uppercase"
 msgstr "Successfully converted {count} folders to uppercase"
 
-#: folderTools.py:412
+#: folderTools.py:413
 msgid "Successfully created 1 folder"
 msgstr "Successfully created 1 folder"
 
-#: folderTools.py:410
+#: folderTools.py:411
 msgid "Successfully created main folder only"
 msgstr "Successfully created main folder only"
 
-#: folderTools.py:414
+#: folderTools.py:415
 msgid "Successfully created {count} of {total} folders"
 msgstr "Successfully created {count} of {total} folders"
 
-#: folderTools.py:808
-#: folderTools.py:858
+#: folderTools.py:809
+#: folderTools.py:859
 msgid "Successfully created {} folders in '{}'"
 msgstr "Successfully created {} folders in '{}'"
 
-#: batchRenameManager.py:248
+#: batchRenameManager.py:269
 msgid "Successfully renamed {0} files"
 msgstr "Successfully renamed {0} files"
 
@@ -1980,31 +2087,31 @@ msgstr "Successfully renamed {0} files"
 msgid "Successfully {0} {1} items."
 msgstr "Successfully {0} {1} items."
 
-#: contextMenu.py:827
+#: contextMenu.py:888
 msgid "TB"
 msgstr "TB"
 
-#: contextMenu.py:446
+#: contextMenu.py:475
 msgid "TXT to Folder"
 msgstr "TXT to Folder"
 
-#: batchRenameManager.py:60
+#: batchRenameManager.py:61
 msgid "Tag pattern ([C] counter, [D] date, [N] name, [E] extension)"
 msgstr "Tag pattern ([C] counter, [D] date, [N] name, [E] extension)"
 
-#: batchRenameManager.py:80
+#: batchRenameManager.py:81
 msgid "Tag pattern (e.g. [N]_[C].[E]):"
 msgstr "Tag pattern (e.g. [N]_[C].[E]):"
 
-#: batchRenameManager.py:67
+#: batchRenameManager.py:68
 msgid "Text to find:"
 msgstr "Text to find:"
 
-#: folderTools.py:1193
+#: folderTools.py:1194
 msgid "The focused item has no file extension"
 msgstr "The focused item has no file extension"
 
-#: robocopyManager.py:542
+#: robocopyManager.py:619
 msgid ""
 "The following {n} item(s) could not be copied:\n"
 "\n"
@@ -2014,7 +2121,7 @@ msgstr ""
 "\n"
 "{items}"
 
-#: freezeManager.py:1119
+#: freezeManager.py:1139
 msgid "The freezer is empty"
 msgstr "The freezer is empty"
 
@@ -2030,11 +2137,19 @@ msgstr "This folder cannot be converted to ISO"
 msgid "This folder no longer exists: {0}"
 msgstr "This folder no longer exists: {0}"
 
-#: contextMenu.py:437
+#: progressDialog.py:158
+msgid "Time elapsed: {value}"
+msgstr "Time elapsed: {value}"
+
+#: progressDialog.py:159
+msgid "Time remaining: {value}"
+msgstr "Time remaining: {value}"
+
+#: contextMenu.py:466
 msgid "Title Case"
 msgstr "Title Case"
 
-#: contextMenu.py:846
+#: contextMenu.py:907
 msgid "Today"
 msgstr "Today"
 
@@ -2042,7 +2157,7 @@ msgstr "Today"
 msgid "Top level only"
 msgstr "Top level only"
 
-#: contextMenu.py:986
+#: contextMenu.py:1047
 msgid "Total capacity: {0}"
 msgstr "Total capacity: {0}"
 
@@ -2050,134 +2165,138 @@ msgstr "Total capacity: {0}"
 msgid "Total file size is too large to copy content"
 msgstr "Total file size is too large to copy content"
 
+#: robocopyManager.py:428
+msgid "Transfer progress"
+msgstr "Transfer progress"
+
 #: createFile.py:215
 msgid "Unable to get current directory after multiple attempts"
 msgstr "Unable to get current directory after multiple attempts"
 
 #: fileOperations.py:1373
-#: xPlorer_engine.py:878
+#: xPlorer_engine.py:880
 msgid "Unable to get current path"
 msgstr "Unable to get current path"
 
-#: folderTools.py:1132
-#: folderTools.py:1484
+#: folderTools.py:1133
+#: folderTools.py:1485
 msgid "Unable to get folder view"
 msgstr "Unable to get folder view"
 
-#: batchRenameManager.py:386
+#: batchRenameManager.py:407
 msgid "Unable to read the last rename operation"
 msgstr "Unable to read the last rename operation"
 
-#: batchRenameManager.py:419
+#: batchRenameManager.py:440
 msgid "Undid rename of {0} files"
 msgstr "Undid rename of {0} files"
 
-#: batchRenameManager.py:103
-#: contextMenu.py:396
+#: batchRenameManager.py:104
+#: contextMenu.py:425
 msgid "Undo Last Rename"
 msgstr "Undo Last Rename"
 
-#: freezeManager.py:729
-#: freezeManager.py:1081
+#: freezeManager.py:749
+#: freezeManager.py:1101
 msgid "Unfreeze"
 msgstr "Unfreeze"
 
-#: freezeManager.py:647
+#: freezeManager.py:648
 msgid "Unfreeze &all"
 msgstr "Unfreeze &all"
 
-#: contextMenu.py:425
+#: contextMenu.py:454
 msgid "Unfreeze Selected"
 msgstr "Unfreeze Selected"
 
-#: freezeManager.py:711
+#: freezeManager.py:731
 msgid "Unfreeze all"
 msgstr "Unfreeze all"
 
-#: freezeManager.py:730
+#: freezeManager.py:750
 msgid "Unfreeze all files and folders"
 msgstr "Unfreeze all files and folders"
 
-#: freezeManager.py:710
+#: freezeManager.py:730
 msgid "Unfreeze all {count} items?"
 msgstr "Unfreeze all {count} items?"
 
-#: freezeManager.py:723
+#: freezeManager.py:743
 msgid "Unfreeze all, {count} items"
 msgstr "Unfreeze all, {count} items"
 
-#: freezeManager.py:701
-#: freezeManager.py:1083
+#: freezeManager.py:721
+#: freezeManager.py:1103
 msgid "Unfreeze, {count} items"
 msgstr "Unfreeze, {count} items"
 
-#: contextMenu.py:230
+#: contextMenu.py:232
 msgid "Unpin"
 msgstr "Unpin"
 
-#: workspaceManager.py:323
+#: workspaceManager.py:359
 msgid "Unpin from Top"
 msgstr "Unpin from Top"
 
-#: contextMenu.py:259
+#: contextMenu.py:261
 msgid "Unpinned"
 msgstr "Unpinned"
 
-#: workspaceManager.py:341
+#: workspaceManager.py:377
 msgid "Unpinned: {0}"
 msgstr "Unpinned: {0}"
 
-#: contextMenu.py:433
+#: contextMenu.py:462
 msgid "Uppercase"
 msgstr "Uppercase"
 
-#: batchRenameManager.py:77
+#: batchRenameManager.py:78
 msgid "Use regular expressions (regex)"
 msgstr "Use regular expressions (regex)"
 
-#: contextMenu.py:985
+#: contextMenu.py:1046
 msgid "Used space: {0}"
 msgstr "Used space: {0}"
 
-#: folderTools.py:1565
+#: folderTools.py:1566
 msgid "Wildcard"
 msgstr "Wildcard"
 
-#: contextMenu.py:520
-#: workspaceManager.py:255
+#: contextMenu.py:551
+#: workspaceManager.py:291
 msgid "Workspace Manager"
 msgstr "Workspace Manager"
 
-#: workspaceManager.py:395
+#: workspaceManager.py:431
 msgid "Workspace deleted: {0}"
 msgstr "Workspace deleted: {0}"
 
-#: workspaceManager.py:210
-#: xPlorer_engine.py:1147
+#: workspaceManager.py:246
+#: xPlorer_engine.py:1128
 msgid "Workspace manager not available"
 msgstr "Workspace manager not available"
 
-#: workspaceManager.py:81
+#: workspaceManager.py:117
 msgid "Workspace name:"
 msgstr "Workspace name:"
 
-#: workspaceManager.py:545
+#: workspaceManager.py:581
 msgid "Workspace not found: {0}"
 msgstr "Workspace not found: {0}"
 
-#: workspaceManager.py:736
+#: workspaceManager.py:839
 msgid "Workspace saved: {0}"
 msgstr "Workspace saved: {0}"
 
-#: workspaceManager.py:384
+#: workspaceManager.py:420
 msgid "Workspace updated: {0}"
 msgstr "Workspace updated: {0}"
 
-#: xPlorer_engine.py:1155
+#: xPlorer_engine.py:1136
 msgid "Workspace: Open menu (single tap), add selected folder or save current as workspace (double tap), or edit saved workspaces (triple tap)"
 msgstr "Workspace: Open menu (single tap), add selected folder or save current as workspace (double tap), or edit saved workspaces (triple tap)"
 
-#: contextMenu.py:848
+#: contextMenu.py:909
 msgid "Yesterday"
 msgstr "Yesterday"
 
@@ -2190,11 +2309,11 @@ msgstr "Zip"
 msgid "Zipped {0} items from the basket"
 msgstr "Zipped {0} items from the basket"
 
-#: contextMenu.py:827
+#: contextMenu.py:888
 msgid "bytes"
 msgstr "bytes"
 
-#: compressionManager.py:124
+#: compressionManager.py:175
 msgid "compression failed"
 msgstr "compression failed"
 
@@ -2202,15 +2321,15 @@ msgstr "compression failed"
 msgid "copied"
 msgstr "copied"
 
-#: contextMenu.py:508
+#: contextMenu.py:537
 msgid "copy"
 msgstr "copy"
 
-#: robocopyManager.py:276
-msgid "estimating time remaining"
-msgstr "estimating time remaining"
+#: contextMenu.py:543
+msgid "copy again"
+msgstr "copy again"
 
-#: contextMenu.py:855
+#: contextMenu.py:916
 msgid "less than a minute ago"
 msgstr "less than a minute ago"
 
@@ -2222,7 +2341,7 @@ msgstr "maximized"
 msgid "mirror copied"
 msgstr "mirror copied"
 
-#: contextMenu.py:510
+#: contextMenu.py:539
 msgid "move"
 msgstr "move"
 
@@ -2242,24 +2361,24 @@ msgstr "new_file_{index}"
 msgid "no access"
 msgstr "no access"
 
-#: folderTools.py:1723
+#: folderTools.py:1727
 msgid "not select {name}"
 msgstr "not select {name}"
 
-#: contextMenu.py:512
+#: contextMenu.py:541
 msgid "paste"
 msgstr "paste"
 
-#: folderTools.py:1723
+#: folderTools.py:1727
 msgid "select {name}"
 msgstr "select {name}"
 
-#: contextMenu.py:469
+#: contextMenu.py:498
 msgid "unCompress zip"
 msgstr "unCompress zip"
 
-#: contextMenu.py:91
-#: contextMenu.py:105
+#: contextMenu.py:93
+#: contextMenu.py:107
 msgid "unavailable"
 msgstr "unavailable"
 
@@ -2268,21 +2387,21 @@ msgid "unknown date"
 msgstr "unknown date"
 
 #: xPlorer_engine.py:313
-#: xPlorer_engine.py:901
-#: xPlorer_engine.py:924
-#: xPlorer_engine.py:940
-#: xPlorer_engine.py:972
-#: xPlorer_engine.py:997
-#: xPlorer_engine.py:1038
-#: xPlorer_engine.py:1080
-#: xPlorer_engine.py:1106
-#: xPlorer_engine.py:1128
-#: xPlorer_engine.py:1156
-#: xPlorer_engine.py:1424
+#: xPlorer_engine.py:902
+#: xPlorer_engine.py:921
+#: xPlorer_engine.py:937
+#: xPlorer_engine.py:965
+#: xPlorer_engine.py:986
+#: xPlorer_engine.py:1027
+#: xPlorer_engine.py:1065
+#: xPlorer_engine.py:1087
+#: xPlorer_engine.py:1109
+#: xPlorer_engine.py:1137
+#: xPlorer_engine.py:1418
 msgid "xPlorer"
 msgstr "xPlorer"
 
-#: contextMenu.py:537
+#: contextMenu.py:568
 msgid "xPlorer Settings"
 msgstr "xPlorer Settings"
 
@@ -2290,7 +2409,7 @@ msgstr "xPlorer Settings"
 msgid "zipped"
 msgstr "zipped"
 
-#: contextMenu.py:285
+#: contextMenu.py:288
 msgid "{0} (pinned)"
 msgstr "{0} (pinned)"
 
@@ -2321,11 +2440,11 @@ msgstr "{0} files found"
 msgid "{0} folders"
 msgstr "{0} folders"
 
-#: contextMenu.py:865
+#: contextMenu.py:926
 msgid "{0} hour ago"
 msgstr "{0} hour ago"
 
-#: contextMenu.py:866
+#: contextMenu.py:927
 msgid "{0} hours ago"
 msgstr "{0} hours ago"
 
@@ -2334,31 +2453,35 @@ msgstr "{0} hours ago"
 msgid "{0} matches found"
 msgstr "{0} matches found"
 
-#: contextMenu.py:859
+#: contextMenu.py:920
 msgid "{0} minute ago"
 msgstr "{0} minute ago"
 
-#: contextMenu.py:860
+#: contextMenu.py:921
 msgid "{0} minutes ago"
 msgstr "{0} minutes ago"
 
-#: robocopyManager.py:530
+#: robocopyManager.py:409
+msgid "{action} {idx} of {total}: {name}"
+msgstr "{action} {idx} of {total}: {name}"
+
+#: robocopyManager.py:607
 msgid "{action} {n} item(s) to {dest}"
 msgstr "{action} {n} item(s) to {dest}"
 
-#: robocopyManager.py:518
+#: robocopyManager.py:593
 msgid "{action} {n} item(s) to {dest} ({failed} failed)"
 msgstr "{action} {n} item(s) to {dest} ({failed} failed)"
 
-#: contextMenu.py:788
+#: contextMenu.py:849
 msgid "{count} files could not be changed"
 msgstr "{count} files could not be changed"
 
-#: freezeManager.py:460
+#: freezeManager.py:461
 msgid "{count} files could not be made read-only"
 msgstr "{count} files could not be made read-only"
 
-#: freezeManager.py:472
+#: freezeManager.py:473
 msgid "{count} files could not be made writable again"
 msgstr "{count} files could not be made writable again"
 
@@ -2370,11 +2493,11 @@ msgstr "{count} files could not be read"
 msgid "{count} files created"
 msgstr "{count} files created"
 
-#: workspaceManager.py:167
+#: workspaceManager.py:203
 msgid "{count} folders in the list"
 msgstr "{count} folders in the list"
 
-#: freezeManager.py:628
+#: freezeManager.py:629
 msgid "{count} frozen items. {result}"
 msgstr "{count} frozen items. {result}"
 
@@ -2382,39 +2505,31 @@ msgstr "{count} frozen items. {result}"
 msgid "{count} items {size}"
 msgstr "{count} items {size}"
 
-#: folderTools.py:1661
+#: folderTools.py:1665
 msgid "{count} matches"
 msgstr "{count} matches"
 
-#: freezeManager.py:1050
+#: freezeManager.py:1070
 msgid "{count} system locations skipped"
 msgstr "{count} system locations skipped"
 
-#: robocopyManager.py:281
-msgid "{h}h {m}m remaining"
-msgstr "{h}h {m}m remaining"
-
-#: freezeManager.py:673
+#: freezeManager.py:674
 msgid "{label}, not found"
 msgstr "{label}, not found"
 
-#: freezeManager.py:675
+#: freezeManager.py:676
 msgid "{label}, replaced by another item"
 msgstr "{label}, replaced by another item"
 
-#: robocopyManager.py:283
-msgid "{m}m {s}s remaining"
-msgstr "{m}m {s}s remaining"
-
-#: workspaceManager.py:297
+#: workspaceManager.py:333
 msgid "{name} (pinned)"
 msgstr "{name} (pinned)"
 
-#: freezeManager.py:1043
+#: freezeManager.py:1063
 msgid "{name} is a system location and cannot be frozen"
 msgstr "{name} is a system location and cannot be frozen"
 
-#: freezeManager.py:626
+#: freezeManager.py:627
 msgid "{name} is frozen. {result}"
 msgstr "{name} is frozen. {result}"
 
@@ -2434,22 +2549,14 @@ msgstr ""
 msgid "{name}, folder"
 msgstr "{name}, folder"
 
-#: freezeManager.py:669
+#: freezeManager.py:670
 msgid "{name}, {kind}, in {location}"
 msgstr "{name}, {kind}, in {location}"
 
-#: robocopyManager.py:345
-msgid "{pct}% - item {idx}/{total}: {name}"
-msgstr "{pct}% - item {idx}/{total}: {name}"
-
-#: folderTools.py:185
+#: folderTools.py:186
 msgid "{subfolders} subfolders and {files} files"
 msgstr "{subfolders} subfolders and {files} files"
 
-#: contextMenu.py:642
+#: contextMenu.py:673
 msgid "{subfolders} subfolders, {files} files"
 msgstr "{subfolders} subfolders, {files} files"
-
-#: robocopyManager.py:284
-msgid "{s}s remaining"
-msgstr "{s}s remaining"

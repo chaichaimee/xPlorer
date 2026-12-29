@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
-"Project-Id-Version: xPlorer 2026.12.2\n"
+"Project-Id-Version: xPlorer 2027.1.0\n"
 "Report-Msgid-Bugs-To: chaicm75@gmail.com\n"
-"POT-Creation-Date: 2026-11-25 17:14+0700\n"
+"POT-Creation-Date: 2026-12-29 16:18+0700\n"
 "PO-Revision-Date: \n"
 "Last-Translator: chaiBot and Malee Yamazaki\n"
 "Language-Team: Chinese (Simplified)\n"
@@ -12,27 +12,27 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "X-Generator: ChaiBot Addon\n"
 
-#: contextMenu.py:1063
+#: contextMenu.py:1124
 msgid " (partial)"
 msgstr "(部分)"
 
-#: compressionManager.py:511
+#: compressionManager.py:570
 msgid " and {count} more"
 msgstr "以及另外 {count} 项"
 
-#: folderTools.py:249
+#: folderTools.py:250
 msgid "&Apply"
 msgstr "应用(&A)"
 
-#: folderTools.py:250
+#: folderTools.py:251
 msgid "&Cancel"
 msgstr "取消(&C)"
 
-#: freezeManager.py:648
+#: freezeManager.py:649
 msgid "&Close"
 msgstr "关闭(&C)"
 
-#: freezeManager.py:640
+#: freezeManager.py:641
 msgid "&Frozen items:"
 msgstr "已冻结的项目(&F):"
 
@@ -40,7 +40,7 @@ msgstr "已冻结的项目(&F):"
 msgid "&Later"
 msgstr "稍后(&L)"
 
-#: freezeManager.py:646
+#: freezeManager.py:647
 msgid "&Unfreeze selected"
 msgstr "取消冻结所选项(&U)"
 
@@ -65,12 +65,13 @@ msgstr "，UDF 格式"
 msgid ", {count} items skipped"
 msgstr "，已跳过 {count} 项"
 
-#: batchRenameManager.py:257
-#: batchRenameManager.py:425
+#: batchRenameManager.py:278
+#: batchRenameManager.py:446
 msgid "...and {0} more errors"
 msgstr "...以及其他 {0} 个错误"
 
-#: robocopyManager.py:541
+#: robocopyManager.py:388
+#: robocopyManager.py:618
 msgid "...and {n} more"
 msgstr "...以及另外 {n} 项"
 
@@ -78,7 +79,7 @@ msgstr "...以及另外 {n} 项"
 msgid "1 file created"
 msgstr "已创建 1 个文件"
 
-#: compressionManager.py:449
+#: compressionManager.py:506
 msgid "7-Zip is required to extract this file type"
 msgstr "解压此文件类型需要 7-Zip"
 
@@ -90,16 +91,16 @@ msgstr "重复文件扫描已经在运行中"
 msgid "A file with this name already exists"
 msgstr "已存在同名文件"
 
-#: folderTools.py:1116
-#: folderTools.py:1468
+#: folderTools.py:1117
+#: folderTools.py:1469
 msgid "A selection operation is already in progress"
 msgstr "选择操作正在进行中"
 
-#: contextMenu.py:1018
+#: contextMenu.py:1079
 msgid "Accessed: {0}"
 msgstr "访问时间: {0}"
 
-#: freezeManager.py:623
+#: freezeManager.py:624
 msgid "Action canceled"
 msgstr "操作已取消"
 
@@ -107,20 +108,20 @@ msgstr "操作已取消"
 msgid "Action:"
 msgstr "操作："
 
-#: workspaceManager.py:101
-#: workspaceManager.py:202
+#: workspaceManager.py:137
+#: workspaceManager.py:238
 msgid "Add Folder..."
 msgstr "添加文件夹..."
 
-#: workspaceManager.py:202
+#: workspaceManager.py:238
 msgid "Add Path"
 msgstr "添加路径"
 
-#: workspaceManager.py:233
+#: workspaceManager.py:269
 msgid "Add at least one folder to this workspace"
 msgstr "请为此工作区添加至少一个文件夹"
 
-#: workspaceManager.py:73
+#: workspaceManager.py:109
 msgid "Add to workspace:"
 msgstr "添加到工作区："
 
@@ -128,7 +129,7 @@ msgstr "添加到工作区："
 msgid "Added to basket. Total items: {0}"
 msgstr "已加入暂存篮。总计项目数：{0}"
 
-#: workspaceManager.py:240
+#: workspaceManager.py:276
 msgid "Added to existing workspace {name}"
 msgstr "已添加到现有工作区 {name}"
 
@@ -136,24 +137,24 @@ msgstr "已添加到现有工作区 {name}"
 msgid "Added {0}"
 msgstr "已添加 {0}"
 
-#: workspaceManager.py:188
+#: workspaceManager.py:224
 msgid "Added {count} folders"
 msgstr "已添加 {count} 个文件夹"
 
-#: workspaceManager.py:764
-#: workspaceManager.py:771
+#: workspaceManager.py:867
+#: workspaceManager.py:874
 msgid "Added {name}"
 msgstr "已添加 {name}"
 
-#: workspaceManager.py:358
+#: workspaceManager.py:394
 msgid "All workspaces cleared"
 msgstr "已清除所有工作区"
 
-#: workspaceManager.py:766
+#: workspaceManager.py:869
 msgid "Already added: {name}"
 msgstr "已添加：{name}"
 
-#: freezeManager.py:1055
+#: freezeManager.py:1075
 msgid "Already frozen"
 msgstr "已处于冻结状态"
 
@@ -169,7 +170,7 @@ msgstr "名为 {name} 的项目已存在"
 msgid "Applied"
 msgstr "已应用"
 
-#: batchRenameManager.py:96
+#: batchRenameManager.py:97
 #: fileOperations.py:295
 msgid "Apply"
 msgstr "应用"
@@ -188,12 +189,12 @@ msgstr "暂存篮已经是空的"
 msgid "Basket is empty"
 msgstr "暂存篮为空"
 
-#: contextMenu.py:391
+#: contextMenu.py:420
 msgid "Batch Rename Tool"
 msgstr "批量重命名工具"
 
-#: xPlorer_engine.py:959
-#: xPlorer_engine.py:1094
+#: xPlorer_engine.py:956
+#: xPlorer_engine.py:1079
 msgid "Batch rename manager not available"
 msgstr "批量重命名管理器不可用"
 
@@ -201,17 +202,22 @@ msgstr "批量重命名管理器不可用"
 msgid "Browse"
 msgstr "浏览"
 
-#: compressionManager.py:302
+#: compressionManager.py:357
 msgid "Built-in compression failed: {error}"
 msgstr "内置压缩失败：{error}"
 
-#: robocopyManager.py:364
+#: robocopyManager.py:440
 msgid "Calculating total size..."
 msgstr "正在计算总大小..."
 
-#: batchRenameManager.py:98
+#: progressDialog.py:150
+msgid "Calculating..."
+msgstr "正在计算..."
+
+#: batchRenameManager.py:99
 #: fileOperations.py:294
-#: workspaceManager.py:110
+#: progressDialog.py:95
+#: workspaceManager.py:146
 msgid "Cancel"
 msgstr "取消"
 
@@ -223,28 +229,28 @@ msgstr "无法复制文件夹的内容，请仅选择文件"
 msgid "Cannot find unique name for: {name}"
 msgstr "找不到以下项的唯一名称：{name}"
 
-#: xPlorer_engine.py:1431
+#: xPlorer_engine.py:1425
 msgid "Cannot open settings dialog"
 msgstr "无法打开设置对话框"
 
-#: folderTools.py:733
+#: folderTools.py:734
 msgid "Cannot process RTF file: striprtf module not available"
 msgstr "无法处理 RTF 文件：striprtf 模块不可用"
 
-#: contextMenu.py:442
+#: contextMenu.py:471
 msgid "Case Converter for Folders"
 msgstr "文件夹大小写转换器"
 
-#: xPlorer_engine.py:1484
+#: xPlorer_engine.py:1478
 msgid "Case converter not available"
 msgstr "大小写转换器不可用"
 
-#: compressionManager.py:364
+#: compressionManager.py:421
 msgid "Choose extraction method:"
 msgstr "选择提取方法："
 
-#: workspaceManager.py:329
-#: workspaceManager.py:350
+#: workspaceManager.py:365
+#: workspaceManager.py:386
 msgid "Clear All Workspaces"
 msgstr "清除所有工作区"
 
@@ -256,11 +262,11 @@ msgstr "清空暂存篮"
 msgid "Clear History"
 msgstr "清除历史记录"
 
-#: contextMenu.py:231
+#: contextMenu.py:233
 msgid "Clear all (except pinned)"
 msgstr "全部清除（固定项除外）"
 
-#: contextMenu.py:264
+#: contextMenu.py:266
 msgid "Cleared recent locations"
 msgstr "已清除最近位置"
 
@@ -268,11 +274,11 @@ msgstr "已清除最近位置"
 msgid "Cleared {0} from basket"
 msgstr "已从暂存篮中清除 {0}"
 
-#: contextMenu.py:498
+#: contextMenu.py:527
 msgid "Clipboard Operations"
 msgstr "剪贴板操作"
 
-#: xPlorer_engine.py:900
+#: xPlorer_engine.py:901
 msgid "Clipboard Operations: Copy selected names (single tap), copy content (double tap), or copy address bar (triple tap)"
 msgstr "剪贴板操作：单击复制选定名称，双击复制内容，三击复制地址栏"
 
@@ -280,7 +286,7 @@ msgstr "剪贴板操作：单击复制选定名称，双击复制内容，三击
 msgid "Clipboard is empty"
 msgstr "剪贴板为空"
 
-#: xPlorer_engine.py:892
+#: xPlorer_engine.py:897
 msgid "Clipboard manager not available"
 msgstr "剪贴板管理器不可用"
 
@@ -288,18 +294,19 @@ msgstr "剪贴板管理器不可用"
 msgid "Clipboard text is not a valid name"
 msgstr "剪贴板文本不是有效的名称"
 
-#: contextMenu.py:737
+#: contextMenu.py:771
 #: duplicateFinderManager.py:115
 #: fileBasketManager.py:76
 #: fileOperations.py:352
 #: flatViewManager.py:53
 #: operationHistoryManager.py:46
+#: progressDialog.py:288
 #: syncCompareManager.py:59
-#: workspaceManager.py:277
+#: workspaceManager.py:313
 msgid "Close"
 msgstr "关闭"
 
-#: workspaceManager.py:637
+#: workspaceManager.py:674
 msgid "Closed {count} folders from workspace {name}"
 msgstr "已从工作区 {name} 中关闭 {count} 个文件夹"
 
@@ -311,77 +318,79 @@ msgstr "比较文件夹"
 msgid "Comparing..."
 msgstr "正在比较..."
 
-#: robocopyManager.py:525
+#: robocopyManager.py:602
 msgid "Complete"
 msgstr "完成"
 
-#: compressionManager.py:298
+#: compressionManager.py:353
 msgid "Completed"
 msgstr "已完成"
 
-#: contextMenu.py:472
+#: contextMenu.py:501
 msgid "Compress"
 msgstr "压缩"
 
-#: contextMenu.py:467
+#: contextMenu.py:496
 msgid "Compress zip"
 msgstr "压缩为 zip"
 
-#: compressionManager.py:173
-#: compressionManager.py:181
+#: compressionManager.py:109
+#: compressionManager.py:228
+#: compressionManager.py:331
+#: compressionManager.py:346
+msgid "Compressing"
+msgstr "正在压缩"
+
+#: compressionManager.py:227
+#: compressionManager.py:233
 msgid "Compressing files"
 msgstr "正在压缩文件"
 
-#: compressionManager.py:85
-msgid "Compressing..."
-msgstr "正在压缩..."
-
-#: compressionManager.py:277
-#: compressionManager.py:291
-msgid "Compressing: {percent}%"
-msgstr "正在压缩: {percent}%"
-
-#: compressionManager.py:120
-#: compressionManager.py:296
+#: compressionManager.py:171
+#: compressionManager.py:351
 msgid "Compression cancelled"
 msgstr "已取消压缩"
 
-#: compressionManager.py:122
-#: compressionManager.py:299
+#: compressionManager.py:173
+#: compressionManager.py:354
 msgid "Compression completed {name}"
 msgstr "压缩已完成 {name}"
 
-#: xPlorer_engine.py:963
+#: compressionManager.py:210
+msgid "Compression is already running"
+msgstr "压缩已经在运行中"
+
+#: xPlorer_engine.py:960
 msgid "Compression manager not available"
 msgstr "压缩管理器不可用"
 
-#: compressionManager.py:96
-msgid "Compression timed out"
-msgstr "压缩超时"
+#: compressionManager.py:227
+msgid "Compression progress"
+msgstr "压缩进度"
 
-#: contextMenu.py:1022
+#: contextMenu.py:1083
 msgid "Contents: calculating..."
 msgstr "内容: 正在计算..."
 
-#: contextMenu.py:1065
+#: contextMenu.py:1126
 msgid "Contents: {0} files, {1} folders{2}"
 msgstr "内容: {0} 个文件，{1} 个文件夹{2}"
 
-#: xPlorer_engine.py:1027
-#: xPlorer_engine.py:1443
-#: xPlorer_engine.py:1455
+#: xPlorer_engine.py:1016
+#: xPlorer_engine.py:1437
+#: xPlorer_engine.py:1449
 msgid "Context menu manager not available"
 msgstr "上下文菜单管理器不可用"
 
-#: folderTools.py:1976
+#: folderTools.py:1983
 msgid "Conversion already in progress"
 msgstr "转换已经在进行中"
 
-#: folderTools.py:1993
+#: folderTools.py:2000
 msgid "Converting"
 msgstr "正在转换"
 
-#: robocopyManager.py:503
+#: robocopyManager.py:576
 msgid "Copied"
 msgstr "已复制"
 
@@ -401,17 +410,17 @@ msgstr "已从暂存篮复制 {0} 个项目"
 msgid "Copied {count} item names to clipboard"
 msgstr "已将 {count} 个项目名称复制到剪贴板"
 
-#: folderTools.py:1788
+#: folderTools.py:1792
 msgid "Copied {count} items"
 msgstr "已复制 {count} 个项目"
 
-#: xPlorer_engine.py:872
+#: xPlorer_engine.py:874
 msgid "Copied: {path}"
 msgstr "已复制: {path}"
 
 #: fileBasketManager.py:51
 #: fileBasketManager.py:159
-#: folderTools.py:1767
+#: folderTools.py:1771
 msgid "Copy"
 msgstr "复制"
 
@@ -419,15 +428,19 @@ msgstr "复制"
 msgid "Copy Selected to Right"
 msgstr "将所选内容复制到右侧"
 
-#: contextMenu.py:491
+#: contextMenu.py:520
 msgid "Copy address bar"
 msgstr "复制地址栏"
 
-#: contextMenu.py:493
+#: robocopyManager.py:588
+msgid "Copy again"
+msgstr "再次复制"
+
+#: contextMenu.py:522
 msgid "Copy content"
 msgstr "复制内容"
 
-#: contextMenu.py:495
+#: contextMenu.py:524
 msgid "Copy selected file and folder names"
 msgstr "复制所选的文件和文件夹名称"
 
@@ -435,7 +448,19 @@ msgstr "复制所选的文件和文件夹名称"
 msgid "Copy {lines} Lines from {files} files"
 msgstr "从 {files} 个文件中复制 {lines} 行"
 
-#: folderTools.py:1836
+#: robocopyManager.py:419
+msgid "Copying"
+msgstr "正在复制"
+
+#: robocopyManager.py:420
+msgid "Copying files"
+msgstr "正在复制文件"
+
+#: contextMenu.py:814
+msgid "Could not change the administrator setting"
+msgstr "无法更改管理员设置"
+
+#: folderTools.py:1840
 msgid "Could not delete one or more items"
 msgstr "无法删除一个或多个项目"
 
@@ -445,9 +470,9 @@ msgstr "无法下载更新。正在打开发布页面。"
 
 #: clipboardManager.py:53
 #: clipboardManager.py:153
-#: folderTools.py:1795
-#: folderTools.py:1805
-#: xPlorer_engine.py:876
+#: folderTools.py:1799
+#: folderTools.py:1809
+#: xPlorer_engine.py:878
 msgid "Could not open clipboard"
 msgstr "无法打开剪贴板"
 
@@ -455,11 +480,11 @@ msgstr "无法打开剪贴板"
 msgid "Could not open the containing folder"
 msgstr "无法打开包含此项的文件夹"
 
-#: folderTools.py:1739
+#: folderTools.py:1743
 msgid "Could not open the file"
 msgstr "无法打开文件"
 
-#: folderTools.py:1819
+#: folderTools.py:1823
 msgid "Could not open the folder"
 msgstr "无法打开文件夹"
 
@@ -476,39 +501,39 @@ msgstr "无法读取此文件夹"
 msgid "Could not save settings"
 msgstr "无法保存设置"
 
-#: freezeManager.py:699
-#: freezeManager.py:721
-#: freezeManager.py:1052
-#: freezeManager.py:1076
+#: freezeManager.py:719
+#: freezeManager.py:741
+#: freezeManager.py:1072
+#: freezeManager.py:1096
 msgid "Could not save the freezer list"
 msgstr "无法保存冻结列表"
 
-#: xPlorer_engine.py:1219
+#: xPlorer_engine.py:1200
 msgid "Could not start multi-select"
 msgstr "无法开始多选"
 
-#: batchRenameManager.py:85
+#: batchRenameManager.py:86
 msgid "Counter start value:"
 msgstr "计数器起始值："
 
-#: contextMenu.py:375
+#: contextMenu.py:404
 #: createFile.py:17
 msgid "Create File"
 msgstr "创建文件"
 
-#: folderTools.py:203
+#: folderTools.py:204
 msgid "Create Multiple Folders"
 msgstr "创建多个文件夹"
 
-#: contextMenu.py:461
+#: contextMenu.py:490
 msgid "Create Multiple Folders..."
 msgstr "创建多个文件夹..."
 
-#: folderTools.py:232
+#: folderTools.py:233
 msgid "Create main folder and then subfolders"
 msgstr "先创建主文件夹再创建子文件夹"
 
-#: xPlorer_engine.py:1423
+#: xPlorer_engine.py:1417
 msgid "Create new folder and paste clipboard content into rename field"
 msgstr "创建新文件夹并将剪贴板内容粘贴到重命名框中"
 
@@ -520,11 +545,11 @@ msgstr "已创建 ISO {name}"
 msgid "Created {count} file(s) in {path}"
 msgstr "已在 {path} 中创建 {count} 个文件"
 
-#: folderTools.py:399
+#: folderTools.py:400
 msgid "Created {count} of {total} folders..."
 msgstr "正在创建 {count}/{total} 个文件夹..."
 
-#: contextMenu.py:1012
+#: contextMenu.py:1073
 msgid "Created: {0}"
 msgstr "已创建：{0}"
 
@@ -537,11 +562,11 @@ msgstr "正在创建 ISO"
 msgid "Creating ISO: {percent}%"
 msgstr "正在创建 ISO：{percent}%"
 
-#: folderTools.py:386
+#: folderTools.py:387
 msgid "Creating folders in background..."
 msgstr "正在后台创建文件夹..."
 
-#: contextMenu.py:524
+#: contextMenu.py:555
 msgid "Current folder size list"
 msgstr "当前文件夹大小列表"
 
@@ -553,33 +578,33 @@ msgstr "当前文件夹大小列表 - {name}"
 msgid "Current folder size list settings"
 msgstr "当前文件夹大小列表设置"
 
-#: folderTools.py:1768
+#: folderTools.py:1772
 msgid "Cut"
 msgstr "剪切"
 
-#: freezeManager.py:30
+#: freezeManager.py:31
 msgid "Cut canceled"
 msgstr "已取消剪切"
 
-#: folderTools.py:1802
+#: folderTools.py:1806
 msgid "Cut {count} items"
 msgstr "已剪切 {count} 个项目"
 
-#: folderTools.py:1771
-#: folderTools.py:1827
-#: workspaceManager.py:328
+#: folderTools.py:1775
+#: folderTools.py:1831
+#: workspaceManager.py:364
 msgid "Delete"
 msgstr "删除"
 
-#: workspaceManager.py:275
+#: workspaceManager.py:311
 msgid "Delete Workspace"
 msgstr "删除工作区"
 
-#: workspaceManager.py:349
+#: workspaceManager.py:385
 msgid "Delete all saved workspaces? This cannot be undone."
 msgstr "是否删除所有保存的工作区？此操作无法撤消。"
 
-#: freezeManager.py:27
+#: freezeManager.py:28
 msgid "Delete canceled"
 msgstr "已取消删除"
 
@@ -599,11 +624,11 @@ msgstr "显示格式"
 msgid "Downloading {name} {version}"
 msgstr "正在下载 {name} {version}"
 
-#: contextMenu.py:964
+#: contextMenu.py:1025
 msgid "Drive: {0}"
 msgstr "驱动器：{0}"
 
-#: contextMenu.py:411
+#: contextMenu.py:440
 #: duplicateFinderManager.py:79
 msgid "Duplicate Finder"
 msgstr "重复项查找器"
@@ -612,25 +637,25 @@ msgstr "重复项查找器"
 msgid "Duplicate groups:"
 msgstr "重复项组："
 
-#: workspaceManager.py:115
-#: workspaceManager.py:273
+#: workspaceManager.py:151
+#: workspaceManager.py:309
 msgid "Edit Workspace"
 msgstr "编辑工作区"
 
-#: folderTools.py:236
+#: folderTools.py:237
 msgid "Edit individual folder names"
 msgstr "编辑单个文件夹名称"
 
-#: folderTools.py:1246
-#: folderTools.py:1841
+#: folderTools.py:1247
+#: folderTools.py:1845
 msgid "Enter a search term or pattern first"
 msgstr "请先输入搜索词或模式"
 
-#: workspaceManager.py:229
+#: workspaceManager.py:265
 msgid "Enter a workspace name"
 msgstr "输入工作区名称"
 
-#: folderTools.py:195
+#: folderTools.py:196
 msgid "Error calculating folder info"
 msgstr "计算文件夹信息时出错"
 
@@ -638,7 +663,7 @@ msgstr "计算文件夹信息时出错"
 msgid "Error calculating size"
 msgstr "计算大小时出错"
 
-#: compressionManager.py:209
+#: compressionManager.py:261
 msgid "Error compressing files"
 msgstr "压缩文件时出错"
 
@@ -655,7 +680,7 @@ msgstr "将名称复制到剪贴板时出错"
 msgid "Error copying {0}"
 msgstr "复制 {0} 时出错"
 
-#: folderTools.py:777
+#: folderTools.py:778
 msgid "Error creating base folder"
 msgstr "创建基础文件夹时出错"
 
@@ -663,11 +688,11 @@ msgstr "创建基础文件夹时出错"
 msgid "Error creating files"
 msgstr "创建文件时出错"
 
-#: xPlorer_engine.py:1478
+#: xPlorer_engine.py:1472
 msgid "Error creating folders"
 msgstr "创建文件夹时出错"
 
-#: folderTools.py:377
+#: folderTools.py:378
 msgid "Error creating main folder"
 msgstr "创建主文件夹时出错"
 
@@ -675,16 +700,16 @@ msgstr "创建主文件夹时出错"
 msgid "Error creating zip file"
 msgstr "创建 zip 文件时出错"
 
-#: xPlorer_engine.py:1528
+#: xPlorer_engine.py:1522
 msgid "Error during conversion"
 msgstr "转换过程中出错"
 
-#: compressionManager.py:127
+#: compressionManager.py:178
 msgid "Error in compression process: {error}"
 msgstr "压缩过程出错：{error}"
 
-#: folderTools.py:1166
-#: folderTools.py:1169
+#: folderTools.py:1167
+#: folderTools.py:1170
 msgid "Error inverting selection"
 msgstr "反向选择时出错"
 
@@ -704,19 +729,19 @@ msgstr "打开文件夹出错"
 msgid "Error opening rename dialog"
 msgstr "打开重命名对话框时出错"
 
-#: xPlorer_engine.py:1437
+#: xPlorer_engine.py:1431
 msgid "Error opening settings"
 msgstr "打开设置时出错"
 
-#: folderTools.py:867
+#: folderTools.py:868
 msgid "Error processing text file: {}"
 msgstr "处理文本文档时出错：{}"
 
-#: folderTools.py:744
+#: folderTools.py:745
 msgid "Error reading RTF file"
 msgstr "读取 RTF 文件时出错"
 
-#: folderTools.py:871
+#: folderTools.py:872
 msgid "Error reading file encoding"
 msgstr "读取文件编码时出错"
 
@@ -727,7 +752,7 @@ msgstr "读取文件编码时出错"
 msgid "Error renaming file"
 msgstr "重命名文件时出错"
 
-#: batchRenameManager.py:244
+#: batchRenameManager.py:265
 msgid "Error renaming {0} to {1}: {2}"
 msgstr "将 {0} 重命名为 {1} 时出错：{2}"
 
@@ -735,28 +760,28 @@ msgstr "将 {0} 重命名为 {1} 时出错：{2}"
 msgid "Error scanning for duplicates"
 msgstr "扫描重复项时出错"
 
-#: folderTools.py:1200
+#: folderTools.py:1201
 msgid "Error selecting by extension"
 msgstr "按扩展名选择时出错"
 
-#: folderTools.py:1269
+#: folderTools.py:1270
 msgid "Error selecting by search"
 msgstr "按搜索选择时出错"
 
-#: folderTools.py:1512
-#: folderTools.py:1515
+#: folderTools.py:1513
+#: folderTools.py:1516
 msgid "Error selecting items"
 msgstr "选择项目时出错"
 
-#: compressionManager.py:324
+#: compressionManager.py:381
 msgid "Error uncompressing file"
 msgstr "解压文件时出错"
 
-#: batchRenameManager.py:414
+#: batchRenameManager.py:435
 msgid "Error undoing rename for {0}: {1}"
 msgstr "撤销对 {0} 的重命名时出错：{1}"
 
-#: folderTools.py:876
+#: folderTools.py:877
 msgid "Error: {}"
 msgstr "错误：{}"
 
@@ -764,7 +789,7 @@ msgstr "错误：{}"
 msgid "Execute"
 msgstr "执行"
 
-#: xPlorer_engine.py:1559
+#: xPlorer_engine.py:1553
 msgid "Explorer tree dumped to NVDA log"
 msgstr "资源管理器树已转储到 NVDA 日志"
 
@@ -772,73 +797,77 @@ msgstr "资源管理器树已转储到 NVDA 日志"
 msgid "Extension:"
 msgstr "扩展名："
 
-#: compressionManager.py:360
+#: compressionManager.py:417
 msgid "Extract Here"
 msgstr "解压到当前文件夹"
 
-#: compressionManager.py:359
+#: compressionManager.py:416
 msgid "Extract to \"{folder}\\\""
 msgstr "解压到“{folder}\\”"
 
-#: compressionManager.py:365
+#: compressionManager.py:422
 msgid "Extract {name}"
 msgstr "解压 {name}"
 
-#: compressionManager.py:512
+#: compressionManager.py:571
 msgid "Extracted {done} of {total}. Failed: {names}"
 msgstr "已提取 {done}/{total}。失败: {names}"
 
-#: compressionManager.py:456
+#: compressionManager.py:513
 msgid "Extracted {name} to {path}"
 msgstr "已将 {name} 解压到 {path}"
 
-#: compressionManager.py:519
+#: compressionManager.py:578
 msgid "Extracting {count} files..."
 msgstr "正在解压 {count} 个文件..."
 
-#: compressionManager.py:469
+#: compressionManager.py:526
 msgid "Extracting..."
 msgstr "正在解压..."
 
-#: compressionManager.py:452
+#: compressionManager.py:509
 msgid "Extraction completed to {path}"
 msgstr "解压已完成，目标路径：{path}"
 
-#: compressionManager.py:507
+#: compressionManager.py:566
 msgid "Extraction completed: {count} files, each in its own folder"
 msgstr "解压完成：共 {count} 个文件，每个文件已放入其各自的文件夹"
 
-#: compressionManager.py:440
+#: compressionManager.py:497
 msgid "Extraction failed"
 msgstr "解压失败"
 
-#: compressionManager.py:404
 #: compressionManager.py:461
+#: compressionManager.py:518
 msgid "Extraction failed: {error}"
 msgstr "解压失败：{error}"
 
-#: compressionManager.py:482
+#: compressionManager.py:539
 msgid "Extraction is already running"
 msgstr "解压已经在运行中"
 
-#: compressionManager.py:435
+#: compressionManager.py:492
 msgid "Extraction timed out"
 msgstr "解压超时"
 
-#: folderTools.py:1988
+#: robocopyManager.py:385
+msgid "Failed ({n}):"
+msgstr "失败 ({n})："
+
+#: folderTools.py:1995
 msgid "Failed to rename any folders"
 msgstr "重命名所有文件夹失败"
 
-#: compressionManager.py:201
+#: compressionManager.py:253
 msgid "Failed to start compression"
 msgstr "启动压缩失败"
 
-#: freezeManager.py:667
+#: freezeManager.py:668
 msgid "File"
 msgstr "文件"
 
-#: contextMenu.py:383
-#: contextMenu.py:386
+#: contextMenu.py:412
+#: contextMenu.py:415
 msgid "File Basket"
 msgstr "文件篮"
 
@@ -846,15 +875,15 @@ msgstr "文件篮"
 msgid "File Basket Collection"
 msgstr "文件篮集合"
 
-#: xPlorer_engine.py:1105
+#: xPlorer_engine.py:1086
 msgid "File Basket: Add selected item(s) to the file basket (single tap), open the file basket (double tap), or clear the file basket (triple tap)"
 msgstr "文件篮：单击添加所选项到文件篮，双击打开文件篮，三击清空文件篮"
 
-#: batchRenameManager.py:238
+#: batchRenameManager.py:259
 msgid "File already exists: {0}"
 msgstr "文件已存在：{0}"
 
-#: xPlorer_engine.py:1112
+#: xPlorer_engine.py:1093
 msgid "File basket manager not available"
 msgstr "文件篮管理器不可用"
 
@@ -887,13 +916,13 @@ msgstr "文件名 {index}："
 msgid "File name:"
 msgstr "文件名："
 
-#: folderTools.py:1733
+#: folderTools.py:1737
 msgid "File not found"
 msgstr "未找到文件"
 
-#: xPlorer_engine.py:1062
-#: xPlorer_engine.py:1068
-#: xPlorer_engine.py:1089
+#: xPlorer_engine.py:1051
+#: xPlorer_engine.py:1057
+#: xPlorer_engine.py:1074
 msgid "File operations manager not available"
 msgstr "文件操作管理器不可用"
 
@@ -901,7 +930,7 @@ msgstr "文件操作管理器不可用"
 msgid "File renamed to {name}"
 msgstr "文件已重命名为 {name}"
 
-#: contextMenu.py:970
+#: contextMenu.py:1031
 msgid "File system: {0}"
 msgstr "文件系统：{0}"
 
@@ -921,15 +950,15 @@ msgstr "仅文件"
 msgid "Filter (type to narrow the list):"
 msgstr "筛选（键入以缩小列表范围）："
 
-#: batchRenameManager.py:59
+#: batchRenameManager.py:60
 msgid "Find and replace"
 msgstr "查找和替换"
 
-#: robocopyManager.py:490
+#: robocopyManager.py:563
 msgid "Finished {n} of {total}: {name}"
 msgstr "已完成 {n}/{total}：{name}"
 
-#: contextMenu.py:451
+#: contextMenu.py:480
 msgid "Flat View"
 msgstr "平铺视图"
 
@@ -937,50 +966,50 @@ msgstr "平铺视图"
 msgid "Flat View: {0}"
 msgstr "平铺视图：{0}"
 
-#: xPlorer_engine.py:954
+#: xPlorer_engine.py:951
 msgid "Flat view tool not available"
 msgstr "平铺视图工具不可用"
 
-#: folderTools.py:1188
+#: folderTools.py:1189
 msgid "Focus a single file first to select others with the same extension"
 msgstr "请先将焦点对准单个文件，然后才能选择具有相同扩展名的其他文件"
 
 #: flatViewManager.py:46
-#: folderTools.py:302
-#: folderTools.py:342
-#: freezeManager.py:667
+#: folderTools.py:303
+#: folderTools.py:343
+#: freezeManager.py:668
 msgid "Folder"
 msgstr "文件夹"
 
-#: folderTools.py:768
-#: folderTools.py:838
+#: folderTools.py:769
+#: folderTools.py:839
 msgid "Folder '{}' already exists, creating '{}' instead"
 msgstr "文件夹 '{}' 已存在，改用 '{}' 创建"
 
-#: contextMenu.py:407
+#: contextMenu.py:436
 msgid "Folder Sync & Compare"
 msgstr "文件夹同步与比较"
 
-#: xPlorer_engine.py:1459
+#: xPlorer_engine.py:1453
 msgid "Folder creation dialog not available"
 msgstr "文件夹创建对话框不可用"
 
-#: xPlorer_engine.py:1408
+#: xPlorer_engine.py:1406
 msgid "Folder creator helper not available"
 msgstr "文件夹创建辅助程序不可用"
 
-#: contextMenu.py:564
-#: contextMenu.py:634
-#: contextMenu.py:637
-#: contextMenu.py:640
+#: contextMenu.py:595
+#: contextMenu.py:665
+#: contextMenu.py:668
+#: contextMenu.py:671
 msgid "Folder info"
 msgstr "文件夹信息"
 
-#: folderTools.py:217
+#: folderTools.py:218
 msgid "Folder title:"
 msgstr "文件夹标题："
 
-#: contextMenu.py:456
+#: contextMenu.py:485
 msgid "Folder to ISO"
 msgstr "文件夹转 ISO"
 
@@ -988,7 +1017,7 @@ msgstr "文件夹转 ISO"
 msgid "Folders and files"
 msgstr "文件夹和文件"
 
-#: workspaceManager.py:86
+#: workspaceManager.py:122
 msgid "Folders in this workspace:"
 msgstr "此工作区中的文件夹："
 
@@ -1008,62 +1037,62 @@ msgstr "找到 {0} 个重复组"
 msgid "Found {0} duplicate groups, {1} redundant files"
 msgstr "找到 {0} 个重复组，{1} 个冗余文件"
 
-#: contextMenu.py:984
+#: contextMenu.py:1045
 msgid "Free space: {0}"
 msgstr "剩余空间：{0}"
 
-#: freezeManager.py:1059
+#: freezeManager.py:1079
 msgid "Freeze"
 msgstr "冻结"
 
-#: contextMenu.py:423
+#: contextMenu.py:452
 msgid "Freeze Selected"
 msgstr "冻结所选"
 
-#: xPlorer_engine.py:1123
+#: xPlorer_engine.py:1104
 msgid "Freeze manager not available"
 msgstr "冻结管理器不可用"
 
-#: freezeManager.py:1061
+#: freezeManager.py:1081
 msgid "Freeze, {count} items"
 msgstr "已冻结，{count} 个项目"
 
-#: xPlorer_engine.py:1127
+#: xPlorer_engine.py:1108
 msgid "Freeze: freeze selected items (single tap), unfreeze selected items (double tap), or open the Freezer list (triple tap)"
 msgstr "冻结：单击冻结所选项目，双击取消冻结所选项目，或三击打开冻结列表"
 
-#: contextMenu.py:428
-#: freezeManager.py:635
+#: contextMenu.py:457
+#: freezeManager.py:636
 msgid "Freezer"
 msgstr "冻结区"
 
-#: freezeManager.py:680
+#: freezeManager.py:681
 msgid "Freezer - {count} frozen items"
 msgstr "冻结区 - {count} 个已冻结项目"
 
-#: freezeManager.py:832
-#: freezeManager.py:893
+#: freezeManager.py:852
+#: freezeManager.py:913
 msgid "Freezing"
 msgstr "冻结中"
 
-#: freezeManager.py:1086
+#: freezeManager.py:1106
 msgid "Frozen by a parent folder. Unfreeze the parent folder instead"
 msgstr "已被父文件夹冻结。请改为取消冻结父文件夹"
 
-#: batchRenameManager.py:232
-#: batchRenameManager.py:402
+#: batchRenameManager.py:253
+#: batchRenameManager.py:423
 msgid "Frozen item skipped: {0}"
 msgstr "已跳过冻结的项目：{0}"
 
-#: freezeManager.py:642
+#: freezeManager.py:643
 msgid "Frozen items"
 msgstr "冻结的项目"
 
-#: contextMenu.py:827
+#: contextMenu.py:888
 msgid "GB"
 msgstr "GB"
 
-#: contextMenu.py:439
+#: contextMenu.py:468
 msgid "Headline Case"
 msgstr "标题大小写"
 
@@ -1087,7 +1116,7 @@ msgstr "相同"
 msgid "Include subfolder contents in folder sizes"
 msgstr "在文件夹大小中包含子文件夹内容"
 
-#: folderTools.py:1557
+#: folderTools.py:1558
 msgid "Include subfolders (search all levels, like Flat View)"
 msgstr "包含子文件夹（搜索所有层级，类似于扁平视图）"
 
@@ -1099,16 +1128,16 @@ msgstr "在文件夹大小中包含子文件夹的内容（较慢）"
 msgid "Including subfolders"
 msgstr "包含子文件夹"
 
-#: folderTools.py:353
+#: folderTools.py:354
 msgid "Invalid number for folders"
 msgstr "文件夹数量无效"
 
-#: folderTools.py:1642
-#: folderTools.py:1848
+#: folderTools.py:1646
+#: folderTools.py:1855
 msgid "Invalid regular expression: {0}"
 msgstr "无效的正则表达式：{0}"
 
-#: contextMenu.py:479
+#: contextMenu.py:508
 msgid "Invert selection"
 msgstr "反向选择"
 
@@ -1124,7 +1153,7 @@ msgstr "项目"
 msgid "Items in the basket:"
 msgstr "暂存篮中的项目："
 
-#: contextMenu.py:827
+#: contextMenu.py:888
 msgid "KB"
 msgstr "KB"
 
@@ -1156,31 +1185,31 @@ msgstr "左侧：{0}   右侧：{1}"
 msgid "List folders before files"
 msgstr "文件夹排在文件前面"
 
-#: workspaceManager.py:271
+#: workspaceManager.py:307
 msgid "Load Workspace"
 msgstr "加载工作区"
 
-#: workspaceManager.py:670
+#: workspaceManager.py:705
 msgid "Loaded workspace {name}: opened {opened}, already open {reused}"
 msgstr "已加载工作区 {name}：已打开 {opened} 个，已处于打开状态 {reused} 个"
 
-#: contextMenu.py:968
+#: contextMenu.py:1029
 msgid "Local"
 msgstr "本地"
 
-#: contextMenu.py:992
+#: contextMenu.py:1053
 msgid "Location: {0}"
 msgstr "位置：{0}"
 
-#: contextMenu.py:435
+#: contextMenu.py:464
 msgid "Lowercase"
 msgstr "小写"
 
-#: contextMenu.py:827
+#: contextMenu.py:888
 msgid "MB"
 msgstr "MB"
 
-#: contextMenu.py:402
+#: contextMenu.py:431
 msgid "Mark Left Folder (Sync Compare)"
 msgstr "标记左侧文件夹（同步比较）"
 
@@ -1188,11 +1217,11 @@ msgstr "标记左侧文件夹（同步比较）"
 msgid "Marked as left folder: {0}. Navigate to the right folder and run compare again"
 msgstr "已标记为左侧文件夹：{0}。请导航至右侧文件夹并再次运行比较"
 
-#: folderTools.py:1577
+#: folderTools.py:1578
 msgid "Matching items (Enter opens, Ctrl+C/Ctrl+X copy/cut, Ctrl+Space toggles a pick, right-click or Menu key for more):"
 msgstr "匹配项（回车键打开，Ctrl+C/Ctrl+X 复制/剪切，Ctrl+Space 切换勾选，右键或菜单键获取更多）："
 
-#: folderTools.py:350
+#: folderTools.py:351
 msgid "Maximum 100 folders allowed"
 msgstr "最多允许 100 个文件夹"
 
@@ -1205,11 +1234,11 @@ msgstr "镜像复制"
 msgid "Mirror copied {0} items from the basket"
 msgstr "已从暂存篮镜像复制 {0} 个项目"
 
-#: batchRenameManager.py:406
+#: batchRenameManager.py:427
 msgid "Missing file, cannot undo: {0}"
 msgstr "文件丢失，无法撤消：{0}"
 
-#: contextMenu.py:1015
+#: contextMenu.py:1076
 msgid "Modified: {0}"
 msgstr "修改时间：{0}"
 
@@ -1218,23 +1247,27 @@ msgstr "修改时间：{0}"
 msgid "Move"
 msgstr "移动"
 
-#: workspaceManager.py:326
+#: workspaceManager.py:362
 msgid "Move Down"
 msgstr "下移"
 
-#: workspaceManager.py:325
+#: workspaceManager.py:361
 msgid "Move Up"
 msgstr "上移"
 
-#: freezeManager.py:29
+#: robocopyManager.py:588
+msgid "Move again"
+msgstr "再次移动"
+
+#: freezeManager.py:30
 msgid "Move canceled"
 msgstr "已取消移动"
 
-#: folderTools.py:1826
+#: folderTools.py:1830
 msgid "Move {count} item(s) to the Recycle Bin?"
 msgstr "将 {count} 个项目移到回收站？"
 
-#: robocopyManager.py:503
+#: robocopyManager.py:576
 msgid "Moved"
 msgstr "已移动"
 
@@ -1242,15 +1275,23 @@ msgstr "已移动"
 msgid "Moved {0} items from the basket"
 msgstr "已从篮子中移动 {0} 个项目"
 
-#: folderTools.py:1833
+#: folderTools.py:1837
 msgid "Moved {count} item(s) to the Recycle Bin"
 msgstr "已将 {count} 个项目移到回收站"
 
-#: batchRenameManager.py:43
+#: robocopyManager.py:419
+msgid "Moving"
+msgstr "正在移动"
+
+#: robocopyManager.py:420
+msgid "Moving files"
+msgstr "正在移动文件"
+
+#: batchRenameManager.py:44
 msgid "Multi-Rename Tool"
 msgstr "批量重命名工具"
 
-#: contextMenu.py:481
+#: contextMenu.py:510
 msgid "Multi-select"
 msgstr "多选"
 
@@ -1270,11 +1311,11 @@ msgstr "名称，从 A 到 Z"
 msgid "Name, Z to A"
 msgstr "名称，从 Z 到 A"
 
-#: contextMenu.py:991
+#: contextMenu.py:1052
 msgid "Name: {0}"
 msgstr "名称：{0}"
 
-#: contextMenu.py:968
+#: contextMenu.py:1029
 msgid "Network name: {0}"
 msgstr "网络名称：{0}"
 
@@ -1282,14 +1323,14 @@ msgstr "网络名称：{0}"
 msgid "New name is the same as the current name"
 msgstr "新名称与当前名称相同"
 
-#: workspaceManager.py:75
+#: workspaceManager.py:111
 msgid "New workspace"
 msgstr "新工作区"
 
 #: flatViewManager.py:225
 #: syncCompareManager.py:175
 #: syncCompareManager.py:189
-#: xPlorer_engine.py:1463
+#: xPlorer_engine.py:1457
 msgid "No Explorer folder detected"
 msgstr "未检测到资源管理器文件夹"
 
@@ -1298,12 +1339,12 @@ msgstr "未检测到资源管理器文件夹"
 msgid "No access to size data"
 msgstr "无法访问大小数据"
 
-#: folderTools.py:1127
-#: folderTools.py:1479
+#: folderTools.py:1128
+#: folderTools.py:1480
 msgid "No active File Explorer window found"
 msgstr "未找到活动的文件资源管理器窗口"
 
-#: batchRenameManager.py:220
+#: batchRenameManager.py:241
 msgid "No changes to apply"
 msgstr "没有要应用的更改"
 
@@ -1324,7 +1365,7 @@ msgstr "未选择重复组"
 msgid "No files found"
 msgstr "未找到文件"
 
-#: batchRenameManager.py:335
+#: batchRenameManager.py:356
 msgid "No files selected or found in the current folder"
 msgstr "当前文件夹中未选择或未找到文件"
 
@@ -1332,59 +1373,59 @@ msgstr "当前文件夹中未选择或未找到文件"
 msgid "No files were created"
 msgstr "未创建任何文件"
 
-#: workspaceManager.py:221
+#: workspaceManager.py:257
 msgid "No folder selected"
 msgstr "未选中文件夹"
 
-#: folderTools.py:2003
-#: folderTools.py:2009
-#: folderTools.py:2018
-#: folderTools.py:2024
+#: folderTools.py:2010
+#: folderTools.py:2016
+#: folderTools.py:2025
+#: folderTools.py:2031
 msgid "No folders found"
 msgstr "未找到文件夹"
 
-#: xPlorer_engine.py:1488
+#: xPlorer_engine.py:1482
 msgid "No folders selected"
 msgstr "未选择文件夹"
 
-#: xPlorer_engine.py:1502
+#: xPlorer_engine.py:1496
 msgid "No folders selected or current folder not available"
 msgstr "未选择文件夹或当前文件夹不可用"
 
-#: folderTools.py:416
-#: folderTools.py:812
-#: folderTools.py:862
+#: folderTools.py:417
+#: folderTools.py:813
+#: folderTools.py:863
 msgid "No folders were created"
 msgstr "未创建文件夹"
 
 #: fileBasketManager.py:107
 #: flatViewManager.py:176
 #: flatViewManager.py:190
-#: folderTools.py:146
-#: freezeManager.py:691
+#: folderTools.py:147
+#: freezeManager.py:711
 #: syncCompareManager.py:127
 msgid "No item selected"
 msgstr "未选中项"
 
-#: contextMenu.py:899
+#: contextMenu.py:960
 msgid "No item to show properties for"
 msgstr "无可显示属性的项目"
 
-#: folderTools.py:1139
-#: folderTools.py:1491
+#: folderTools.py:1140
+#: folderTools.py:1492
 msgid "No items in folder"
 msgstr "文件夹中没有项目"
 
 #: clipboardManager.py:30
 #: clipboardManager.py:68
-#: compressionManager.py:161
-#: compressionManager.py:330
+#: compressionManager.py:216
+#: compressionManager.py:387
 #: fileBasketManager.py:225
 #: fileOperations.py:1076
 #: fileOperations.py:1418
 #: fileOperations.py:1448
-#: freezeManager.py:1037
-#: freezeManager.py:1068
+#: freezeManager.py:1057
+#: freezeManager.py:1088
 msgid "No items selected"
 msgstr "未选择项目"
 
@@ -1392,7 +1433,7 @@ msgstr "未选择项目"
 msgid "No items to show"
 msgstr "无项目可显示"
 
-#: folderTools.py:1274
+#: folderTools.py:1275
 msgid "No matches found for {term}"
 msgstr "未找到与 {term} 匹配的项"
 
@@ -1401,21 +1442,21 @@ msgstr "未找到与 {term} 匹配的项"
 msgid "No operations recorded yet"
 msgstr "尚未记录任何操作"
 
-#: contextMenu.py:279
+#: contextMenu.py:282
 msgid "No recent locations yet"
 msgstr "暂无最近位置"
 
-#: batchRenameManager.py:378
-#: batchRenameManager.py:391
+#: batchRenameManager.py:399
+#: batchRenameManager.py:412
 msgid "No rename operation to undo"
 msgstr "没有可撤销的重命名操作"
 
-#: folderTools.py:1728
-#: folderTools.py:1764
-#: folderTools.py:1785
-#: folderTools.py:1799
-#: folderTools.py:1812
-#: folderTools.py:1823
+#: folderTools.py:1732
+#: folderTools.py:1768
+#: folderTools.py:1789
+#: folderTools.py:1803
+#: folderTools.py:1816
+#: folderTools.py:1827
 msgid "No result selected"
 msgstr "未选中结果"
 
@@ -1423,25 +1464,25 @@ msgstr "未选中结果"
 msgid "No text files selected"
 msgstr "未选择文本文档"
 
-#: folderTools.py:754
-#: folderTools.py:824
+#: folderTools.py:755
+#: folderTools.py:825
 msgid "No valid folder names found in the file"
 msgstr "文件中未找到有效的文件夹名称"
 
-#: folderTools.py:371
+#: folderTools.py:372
 msgid "No valid folder names provided"
 msgstr "未提供有效的文件夹名称"
 
-#: workspaceManager.py:190
+#: workspaceManager.py:226
 msgid "No valid folder paths found"
 msgstr "未找到有效的文件夹路径"
 
-#: workspaceManager.py:314
+#: workspaceManager.py:350
 msgid "No workspace selected"
 msgstr "未选择工作区"
 
-#: workspaceManager.py:301
-#: workspaceManager.py:310
+#: workspaceManager.py:337
+#: workspaceManager.py:346
 msgid "No workspaces saved yet"
 msgstr "尚未保存工作区"
 
@@ -1449,16 +1490,16 @@ msgstr "尚未保存工作区"
 msgid "None of the copies are directly in the scanned folder"
 msgstr "复制副本均不在扫描文件夹中"
 
-#: workspaceManager.py:675
+#: workspaceManager.py:710
 msgid "None of the folders in workspace {0} could be found"
 msgstr "找不到工作区 {0} 中的任何文件夹"
 
-#: contextMenu.py:233
-#: contextMenu.py:269
+#: contextMenu.py:235
+#: contextMenu.py:271
 msgid "Normal display"
 msgstr "正常显示"
 
-#: folderTools.py:1565
+#: folderTools.py:1566
 msgid "Normal search"
 msgstr "普通搜索"
 
@@ -1466,26 +1507,32 @@ msgstr "普通搜索"
 msgid "Not enough free disk space"
 msgstr "磁盘可用空间不足"
 
-#: xPlorer_engine.py:1533
+#: xPlorer_engine.py:1527
 msgid "Not focused on File Explorer"
 msgstr "未聚焦于文件资源管理器"
 
-#: freezeManager.py:1088
+#: freezeManager.py:1108
 msgid "Not frozen"
 msgstr "未冻结"
 
 #: createFile.py:198
 #: fileOperations.py:1187
 #: fileOperations.py:1366
-#: folderTools.py:700
-#: folderTools.py:1102
-#: folderTools.py:1181
-#: folderTools.py:1214
-#: folderTools.py:1451
-#: xPlorer_engine.py:1138
-#: xPlorer_engine.py:1211
+#: folderTools.py:701
+#: folderTools.py:1103
+#: folderTools.py:1182
+#: folderTools.py:1215
+#: folderTools.py:1452
+#: xPlorer_engine.py:1043
+#: xPlorer_engine.py:1048
+#: xPlorer_engine.py:1119
+#: xPlorer_engine.py:1192
 msgid "Not in File Explorer"
 msgstr "不在文件资源管理器中"
+
+#: robocopyManager.py:362
+msgid "Nothing to copy again"
+msgstr "没有可再次复制的内容"
 
 #: duplicateFinderManager.py:170
 msgid "Nothing to remove in this group"
@@ -1495,11 +1542,11 @@ msgstr "此分组中没有要移除的内容"
 msgid "Number of files to create:"
 msgstr "要创建的文件数量："
 
-#: folderTools.py:347
+#: folderTools.py:348
 msgid "Number of folders must be at least 1"
 msgstr "文件夹数量必须至少为 1"
 
-#: folderTools.py:225
+#: folderTools.py:226
 msgid "Number of folders:"
 msgstr "文件夹数量："
 
@@ -1519,19 +1566,19 @@ msgstr "仅在右侧"
 msgid "Open Containing Folder"
 msgstr "打开所在文件夹"
 
-#: contextMenu.py:418
+#: contextMenu.py:447
 msgid "Open Freezer"
 msgstr "打开冻结器"
 
-#: folderTools.py:1769
+#: folderTools.py:1773
 msgid "Open to path"
 msgstr "打开到路径"
 
-#: xPlorer_engine.py:1037
+#: xPlorer_engine.py:1026
 msgid "Open xPlorer context menu (single tap), Recent Locations (double tap), or Current folder size list (triple tap)"
 msgstr "打开 xPlorer 上下文菜单（单击）、最近位置（双击）或当前文件夹大小列表（三击）"
 
-#: contextMenu.py:533
+#: contextMenu.py:564
 #: operationHistoryManager.py:26
 msgid "Operation History"
 msgstr "操作历史记录"
@@ -1540,19 +1587,19 @@ msgstr "操作历史记录"
 msgid "Operation history cleared"
 msgstr "操作历史记录已清除"
 
-#: workspaceManager.py:95
+#: workspaceManager.py:131
 msgid "Or paste/type folder paths here, one per line:"
 msgstr "或者在此处粘贴/输入文件夹路径，每行一个："
 
-#: batchRenameManager.py:409
+#: batchRenameManager.py:430
 msgid "Original name is taken, cannot undo: {0}"
 msgstr "原名称已被占用，无法撤消：{0}"
 
-#: freezeManager.py:32
+#: freezeManager.py:33
 msgid "Overwrite canceled"
 msgstr "已取消覆盖"
 
-#: freezeManager.py:31
+#: freezeManager.py:32
 msgid "Paste canceled"
 msgstr "已取消粘贴"
 
@@ -1560,23 +1607,37 @@ msgstr "已取消粘贴"
 msgid "Path not found: {0}"
 msgstr "未找到路径：{0}"
 
-#: folderTools.py:1572
+#: folderTools.py:1573
 msgid "Pattern / search text (meaning depends on the mode above):"
 msgstr "模式/搜索文本（含义取决于上方模式）："
 
-#: contextMenu.py:230
+#: progressDialog.py:88
+#: progressDialog.py:242
+msgid "Pause"
+msgstr "暂停"
+
+#: progressDialog.py:231
+msgid "Pause is not available right now"
+msgstr "当前无法暂停"
+
+#: progressDialog.py:237
+#: progressDialog.py:238
+msgid "Paused"
+msgstr "已暂停"
+
+#: contextMenu.py:232
 msgid "Pin"
 msgstr "固定"
 
-#: workspaceManager.py:323
+#: workspaceManager.py:359
 msgid "Pin to Top"
 msgstr "置顶"
 
-#: contextMenu.py:259
+#: contextMenu.py:261
 msgid "Pinned"
 msgstr "已固定"
 
-#: workspaceManager.py:341
+#: workspaceManager.py:377
 msgid "Pinned to top: {0}"
 msgstr "已置顶：{0}"
 
@@ -1584,11 +1645,11 @@ msgstr "已置顶：{0}"
 msgid "Please choose a valid destination folder"
 msgstr "请选择有效的目标文件夹"
 
-#: folderTools.py:713
+#: folderTools.py:714
 msgid "Please select a .txt or .rtf file"
 msgstr "请选择 .txt 或 .rtf 文件"
 
-#: compressionManager.py:335
+#: compressionManager.py:392
 msgid "Please select a compressed file"
 msgstr "请选择压缩文件"
 
@@ -1612,45 +1673,57 @@ msgstr "请仅选择一个文件夹"
 msgid "Please select only one item"
 msgstr "请仅选择一个项目"
 
-#: folderTools.py:706
+#: folderTools.py:707
 msgid "Please select only one text file"
 msgstr "请仅选择一个文本文件"
 
-#: batchRenameManager.py:90
+#: batchRenameManager.py:91
 msgid "Preview of new file names:"
 msgstr "新文件名预览："
 
-#: folderTools.py:1148
-#: folderTools.py:1495
+#: batchRenameManager.py:190
+msgid "Preview stopped: the regular expression is too slow"
+msgstr "预览已停止：正则表达式运行速度太慢"
+
+#: folderTools.py:1149
+#: folderTools.py:1496
 msgid "Processing {count} items in background..."
 msgstr "正在后台处理 {count} 个项目..."
 
-#: contextMenu.py:555
-#: contextMenu.py:929
+#: progressDialog.py:221
+msgid "Progress: {percent}%"
+msgstr "进度：{percent}%"
+
+#: progressDialog.py:157
+msgid "Progress: {value}"
+msgstr "进度：{value}"
+
+#: contextMenu.py:586
+#: contextMenu.py:990
 msgid "Properties"
 msgstr "属性"
 
-#: xPlorer_engine.py:1449
+#: xPlorer_engine.py:1443
 msgid "Properties menu not available"
 msgstr "属性菜单不可用"
 
-#: contextMenu.py:750
+#: contextMenu.py:784
 msgid "Read-only"
 msgstr "只读"
 
-#: contextMenu.py:750
+#: contextMenu.py:784
 msgid "Read-only (frozen, managed by the Freezer)"
 msgstr "只读（已冻结，由冻结器管理）"
 
-#: contextMenu.py:790
+#: contextMenu.py:851
 msgid "Read-only turned off"
 msgstr "只读已关闭"
 
-#: contextMenu.py:790
+#: contextMenu.py:851
 msgid "Read-only turned on"
 msgstr "只读已开启"
 
-#: contextMenu.py:530
+#: contextMenu.py:561
 msgid "Recent Locations"
 msgstr "最近位置"
 
@@ -1658,16 +1731,22 @@ msgstr "最近位置"
 msgid "Recent operations (most recent first):"
 msgstr "最近操作（最近的在前）："
 
-#: folderTools.py:1565
+#: folderTools.py:1566
 msgid "Regex"
 msgstr "正则表达式"
+
+#: batchRenameManager.py:184
+#: folderTools.py:1641
+#: folderTools.py:1850
+msgid "Regular expression rejected: too long or too complex"
+msgstr "正则表达式被拒绝：过长或过于复杂"
 
 #: syncCompareManager.py:52
 msgid "Relative Path"
 msgstr "相对路径"
 
 #: fileBasketManager.py:72
-#: workspaceManager.py:103
+#: workspaceManager.py:139
 msgid "Remove Selected"
 msgstr "移除所选"
 
@@ -1675,19 +1754,19 @@ msgstr "移除所选"
 msgid "Removed {0} duplicate copies of {1}"
 msgstr "已移除 {1} 的 {0} 个重复副本"
 
-#: freezeManager.py:28
+#: freezeManager.py:29
 msgid "Rename canceled"
 msgstr "已取消重命名"
 
-#: batchRenameManager.py:54
+#: batchRenameManager.py:55
 msgid "Rename mode:"
 msgstr "重命名模式："
 
-#: contextMenu.py:502
+#: contextMenu.py:531
 msgid "Rename selected file"
 msgstr "重命名选定的文件"
 
-#: xPlorer_engine.py:1079
+#: xPlorer_engine.py:1064
 msgid "Rename selected file (single tap), rename using clipboard text (double tap), or undo the last batch rename operation (triple tap)"
 msgstr "重命名选定的文件（单击），使用剪贴板文本重命名（双击），或撤消上一次批量重命名操作（三击）"
 
@@ -1699,7 +1778,7 @@ msgstr "已重命名 1 个文件"
 msgid "Renamed to {name}"
 msgstr "已重命名为 {name}"
 
-#: batchRenameManager.py:251
+#: batchRenameManager.py:272
 msgid "Renamed {0} files"
 msgstr "已重命名 {0} 个文件"
 
@@ -1707,7 +1786,7 @@ msgstr "已重命名 {0} 个文件"
 msgid "Renamed {old} to {new}"
 msgstr "已将 {old} 重命名为 {new}"
 
-#: batchRenameManager.py:72
+#: batchRenameManager.py:73
 msgid "Replace with:"
 msgstr "替换为："
 
@@ -1715,57 +1794,81 @@ msgstr "替换为："
 msgid "Rescan"
 msgstr "重新扫描"
 
-#: contextMenu.py:234
-#: contextMenu.py:269
+#: progressDialog.py:236
+msgid "Resume"
+msgstr "恢复"
+
+#: progressDialog.py:244
+msgid "Resumed"
+msgstr "已恢复"
+
+#: contextMenu.py:236
+#: contextMenu.py:271
 msgid "Reversed display"
 msgstr "反向显示"
 
-#: batchRenameManager.py:418
+#: batchRenameManager.py:439
 msgid "Reverted {0} file names"
 msgstr "已还原 {0} 个文件名"
 
-#: contextMenu.py:515
+#: contextMenu.py:546
 # keep-identical
 msgid "Robocopy"
 msgstr "Robocopy"
 
-#: robocopyManager.py:499
+#: robocopyManager.py:572
 msgid "Robocopy cancelled"
 msgstr "已取消 Robocopy"
 
-#: robocopyManager.py:528
+#: robocopyManager.py:605
 msgid "Robocopy complete. {n} item(s) copied"
 msgstr "Robocopy 完成。已复制 {n} 个项目"
 
-#: robocopyManager.py:514
-msgid "Robocopy finished. {ok} succeeded, {failed} failed"
-msgstr "Robocopy 已结束。成功 {ok} 个，失败 {failed} 个"
+#: robocopyManager.py:584
+msgid "Robocopy finished. {n} item(s) could not be transferred"
+msgstr "Robocopy 已完成。有 {n} 个项目未能传输"
 
-#: xPlorer_engine.py:988
+#: xPlorer_engine.py:981
 msgid "Robocopy manager not available"
 msgstr "机器人复制管理器不可用"
 
-#: robocopyManager.py:546
+#: robocopyManager.py:623
 msgid "Robocopy: Items That Could Not Be Copied"
 msgstr "Robocopy：无法复制的项目"
 
-#: xPlorer_engine.py:996
+#: xPlorer_engine.py:985
 msgid "Robocopy: single tap copy, double tap paste, triple tap move"
 msgstr "Robocopy：单击复制，双击粘贴，三击移动"
 
-#: contextMenu.py:404
+#: contextMenu.py:433
 msgid "Run Compare (Sync Compare)"
 msgstr "运行比较（同步比较）"
 
-#: workspaceManager.py:108
+#: contextMenu.py:816
+msgid "Run as administrator turned off"
+msgstr "以管理员身份运行已关闭"
+
+#: contextMenu.py:816
+msgid "Run as administrator turned on"
+msgstr "以管理员身份运行已开启"
+
+#: contextMenu.py:797
+msgid "Run this program as an administrator"
+msgstr "以管理员身份运行此程序"
+
+#: contextMenu.py:799
+msgid "Run this program as an administrator (set for all users)"
+msgstr "以管理员身份运行此程序（对所有用户生效）"
+
+#: workspaceManager.py:144
 msgid "Save"
 msgstr "保存"
 
-#: contextMenu.py:336
+#: contextMenu.py:339
 msgid "Save Current as Workspace..."
 msgstr "将当前保存为工作区..."
 
-#: workspaceManager.py:51
+#: workspaceManager.py:87
 msgid "Save Workspace"
 msgstr "保存工作区"
 
@@ -1773,19 +1876,19 @@ msgstr "保存工作区"
 msgid "Save Zip File As"
 msgstr "将压缩文件另存为"
 
-#: workspaceManager.py:263
+#: workspaceManager.py:299
 msgid "Saved workspaces (right-click or press the Menu key for pin/reorder/clear options):"
 msgstr "已保存的工作区（右键点击或按菜单键以进行固定/重新排序/清除操作）："
 
-#: contextMenu.py:558
-#: contextMenu.py:608
-#: contextMenu.py:616
-#: contextMenu.py:622
-#: contextMenu.py:627
+#: contextMenu.py:589
+#: contextMenu.py:639
+#: contextMenu.py:647
+#: contextMenu.py:653
+#: contextMenu.py:658
 msgid "Say size"
 msgstr "朗读大小"
 
-#: xPlorer_engine.py:971
+#: xPlorer_engine.py:964
 msgid "Say size (single tap), compress zip (double tap), unzip (triple tap), or folder to ISO (quadruple tap)"
 msgstr "朗读大小（单击）、压缩为 Zip（双击）、解压（三击）或文件夹转 ISO（四击）"
 
@@ -1801,7 +1904,7 @@ msgstr "正在扫描，请稍候"
 msgid "Scanning..."
 msgstr "正在扫描..."
 
-#: folderTools.py:1563
+#: folderTools.py:1564
 msgid "Search mode:"
 msgstr "搜索模式："
 
@@ -1809,7 +1912,7 @@ msgstr "搜索模式："
 msgid "Select Destination Directory"
 msgstr "选择目标目录"
 
-#: workspaceManager.py:192
+#: workspaceManager.py:228
 msgid "Select Folder to Add"
 msgstr "选择要添加的文件夹"
 
@@ -1817,24 +1920,24 @@ msgstr "选择要添加的文件夹"
 msgid "Select a folder, or open one in Explorer, to scan for duplicates"
 msgstr "选择一个文件夹，或在资源管理器中打开一个文件夹以扫描重复项"
 
-#: contextMenu.py:477
+#: contextMenu.py:506
 msgid "Select by Extension"
 msgstr "按扩展名选择"
 
-#: contextMenu.py:483
-#: folderTools.py:1541
+#: contextMenu.py:512
+#: folderTools.py:1542
 msgid "Select by Search"
 msgstr "按搜索选择"
 
-#: xPlorer_engine.py:939
+#: xPlorer_engine.py:936
 msgid "Select by Search: Opens Select by Search (single tap), Flat View (double tap), or Batch Rename Tool (triple tap)"
 msgstr "按搜索选择：打开“按搜索选择”（单击）、“平铺视图”（双击）或“批量重命名工具”（三击）"
 
-#: folderTools.py:718
+#: folderTools.py:719
 msgid "Selected file does not exist"
 msgstr "选中的文件不存在"
 
-#: folderTools.py:152
+#: folderTools.py:153
 msgid "Selected item is not a folder"
 msgstr "选中的项目不是文件夹"
 
@@ -1846,36 +1949,36 @@ msgstr "选中的项目已不存在"
 msgid "Selected items are already in the basket"
 msgstr "选中的项目已在篮子中"
 
-#: folderTools.py:1160
+#: folderTools.py:1161
 msgid "Selected {count} items"
 msgstr "已选择 {count} 个项目"
 
-#: folderTools.py:1263
+#: folderTools.py:1264
 msgid "Selected {count} items matching {term}"
 msgstr "已选择 {count} 个匹配 {term} 的项目"
 
-#: folderTools.py:1197
+#: folderTools.py:1198
 msgid "Selected {count} items {ext}"
 msgstr "已选择 {count} 个项目 {ext}"
 
-#: folderTools.py:1277
+#: folderTools.py:1278
 msgid "Selected {count} top-level items containing matches for {term}"
 msgstr "已选择 {count} 个包含 {term} 匹配项的顶级项目"
 
-#: contextMenu.py:486
+#: contextMenu.py:515
 msgid "Selection"
 msgstr "选择"
 
-#: folderTools.py:1163
+#: folderTools.py:1164
 msgid "Selection inverted"
 msgstr "已反向选择"
 
-#: xPlorer_engine.py:915
-#: xPlorer_engine.py:947
+#: xPlorer_engine.py:916
+#: xPlorer_engine.py:944
 msgid "Selection manager not available"
 msgstr "选择管理器不可用"
 
-#: xPlorer_engine.py:923
+#: xPlorer_engine.py:920
 msgid "Selection: Select by extension (single tap), invert selection (double tap), or multi-select (triple tap)"
 msgstr "选择：按扩展名选择（单击）、反向选择（双击）或多选（三击）"
 
@@ -1887,7 +1990,7 @@ msgstr "设置..."
 msgid "Show"
 msgstr "显示"
 
-#: workspaceManager.py:91
+#: workspaceManager.py:127
 msgid "Show paths"
 msgstr "显示路径"
 
@@ -1907,15 +2010,15 @@ msgstr "大小，从大到小"
 msgid "Size, smallest to largest"
 msgstr "大小，从小到大"
 
-#: contextMenu.py:1006
+#: contextMenu.py:1067
 msgid "Size: calculating..."
 msgstr "大小：正在计算..."
 
-#: contextMenu.py:1008
+#: contextMenu.py:1069
 msgid "Size: {0}"
 msgstr "大小：{0}"
 
-#: contextMenu.py:1064
+#: contextMenu.py:1125
 msgid "Size: {0}{1}"
 msgstr "大小：{0}{1}"
 
@@ -1931,8 +2034,8 @@ msgstr "某些文件将使用默认名称"
 msgid "Sort order"
 msgstr "排序方式"
 
-#: compressionManager.py:174
 #: fileOperations.py:1293
+#: progressDialog.py:56
 msgid "Starting..."
 msgstr "正在启动..."
 
@@ -1940,40 +2043,44 @@ msgstr "正在启动..."
 msgid "Status"
 msgstr "状态"
 
-#: folderTools.py:2026
+#: progressDialog.py:156
+msgid "Status: {value}"
+msgstr "状态: {value}"
+
+#: folderTools.py:2033
 msgid "Successfully converted {count} folders to headline case"
 msgstr "已成功将 {count} 个文件夹转换为首字母大写"
 
-#: folderTools.py:2011
+#: folderTools.py:2018
 msgid "Successfully converted {count} folders to lowercase"
 msgstr "已成功将 {count} 个文件夹转换为小写"
 
-#: folderTools.py:2020
+#: folderTools.py:2027
 msgid "Successfully converted {count} folders to title case"
 msgstr "已成功将 {count} 个文件夹转换为标题大小写"
 
-#: folderTools.py:2005
+#: folderTools.py:2012
 msgid "Successfully converted {count} folders to uppercase"
 msgstr "已成功将 {count} 个文件夹转换为大写"
 
-#: folderTools.py:412
+#: folderTools.py:413
 msgid "Successfully created 1 folder"
 msgstr "成功创建了 1 个文件夹"
 
-#: folderTools.py:410
+#: folderTools.py:411
 msgid "Successfully created main folder only"
 msgstr "仅成功创建了主文件夹"
 
-#: folderTools.py:414
+#: folderTools.py:415
 msgid "Successfully created {count} of {total} folders"
 msgstr "已成功创建 {total} 个中的 {count} 个文件夹"
 
-#: folderTools.py:808
-#: folderTools.py:858
+#: folderTools.py:809
+#: folderTools.py:859
 msgid "Successfully created {} folders in '{}'"
 msgstr "已在 '{}' 中成功创建 {} 个文件夹"
 
-#: batchRenameManager.py:248
+#: batchRenameManager.py:269
 msgid "Successfully renamed {0} files"
 msgstr "已成功重命名 {0} 个文件"
 
@@ -1981,31 +2088,31 @@ msgstr "已成功重命名 {0} 个文件"
 msgid "Successfully {0} {1} items."
 msgstr "已成功{0}{1}项。"
 
-#: contextMenu.py:827
+#: contextMenu.py:888
 msgid "TB"
 msgstr "太字节"
 
-#: contextMenu.py:446
+#: contextMenu.py:475
 msgid "TXT to Folder"
 msgstr "TXT 转文件夹"
 
-#: batchRenameManager.py:60
+#: batchRenameManager.py:61
 msgid "Tag pattern ([C] counter, [D] date, [N] name, [E] extension)"
 msgstr "标签模式（[C] 计数器，[D] 日期，[N] 名称，[E] 扩展名）"
 
-#: batchRenameManager.py:80
+#: batchRenameManager.py:81
 msgid "Tag pattern (e.g. [N]_[C].[E]):"
 msgstr "标签模式（例如 [N]_[C].[E]）："
 
-#: batchRenameManager.py:67
+#: batchRenameManager.py:68
 msgid "Text to find:"
 msgstr "要查找的文本："
 
-#: folderTools.py:1193
+#: folderTools.py:1194
 msgid "The focused item has no file extension"
 msgstr "当前聚焦的项目没有文件扩展名"
 
-#: robocopyManager.py:542
+#: robocopyManager.py:619
 msgid ""
 "The following {n} item(s) could not be copied:\n"
 "\n"
@@ -2015,7 +2122,7 @@ msgstr ""
 "\n"
 "{items}"
 
-#: freezeManager.py:1119
+#: freezeManager.py:1139
 msgid "The freezer is empty"
 msgstr "冻结列表为空"
 
@@ -2031,11 +2138,19 @@ msgstr "此文件夹无法转换为 ISO"
 msgid "This folder no longer exists: {0}"
 msgstr "此文件夹已不存在：{0}"
 
-#: contextMenu.py:437
+#: progressDialog.py:158
+msgid "Time elapsed: {value}"
+msgstr "已用时间：{value}"
+
+#: progressDialog.py:159
+msgid "Time remaining: {value}"
+msgstr "剩余时间：{value}"
+
+#: contextMenu.py:466
 msgid "Title Case"
 msgstr "词首字母大写"
 
-#: contextMenu.py:846
+#: contextMenu.py:907
 msgid "Today"
 msgstr "今天"
 
@@ -2043,7 +2158,7 @@ msgstr "今天"
 msgid "Top level only"
 msgstr "仅顶层"
 
-#: contextMenu.py:986
+#: contextMenu.py:1047
 msgid "Total capacity: {0}"
 msgstr "总容量：{0}"
 
@@ -2051,134 +2166,138 @@ msgstr "总容量：{0}"
 msgid "Total file size is too large to copy content"
 msgstr "文件总大小过大，无法复制内容"
 
+#: robocopyManager.py:428
+msgid "Transfer progress"
+msgstr "传输进度"
+
 #: createFile.py:215
 msgid "Unable to get current directory after multiple attempts"
 msgstr "多次尝试后仍无法获取当前目录"
 
 #: fileOperations.py:1373
-#: xPlorer_engine.py:878
+#: xPlorer_engine.py:880
 msgid "Unable to get current path"
 msgstr "无法获取当前路径"
 
-#: folderTools.py:1132
-#: folderTools.py:1484
+#: folderTools.py:1133
+#: folderTools.py:1485
 msgid "Unable to get folder view"
 msgstr "无法获取文件夹视图"
 
-#: batchRenameManager.py:386
+#: batchRenameManager.py:407
 msgid "Unable to read the last rename operation"
 msgstr "无法读取上一次重命名操作"
 
-#: batchRenameManager.py:419
+#: batchRenameManager.py:440
 msgid "Undid rename of {0} files"
 msgstr "已撤销对 {0} 个文件的重命名"
 
-#: batchRenameManager.py:103
-#: contextMenu.py:396
+#: batchRenameManager.py:104
+#: contextMenu.py:425
 msgid "Undo Last Rename"
 msgstr "撤销上一次重命名"
 
-#: freezeManager.py:729
-#: freezeManager.py:1081
+#: freezeManager.py:749
+#: freezeManager.py:1101
 msgid "Unfreeze"
 msgstr "解冻"
 
-#: freezeManager.py:647
+#: freezeManager.py:648
 msgid "Unfreeze &all"
 msgstr "解冻全部(&A)"
 
-#: contextMenu.py:425
+#: contextMenu.py:454
 msgid "Unfreeze Selected"
 msgstr "解冻所选"
 
-#: freezeManager.py:711
+#: freezeManager.py:731
 msgid "Unfreeze all"
 msgstr "解冻全部"
 
-#: freezeManager.py:730
+#: freezeManager.py:750
 msgid "Unfreeze all files and folders"
 msgstr "解冻所有文件和文件夹"
 
-#: freezeManager.py:710
+#: freezeManager.py:730
 msgid "Unfreeze all {count} items?"
 msgstr "解除冻结所有 {count} 个项目？"
 
-#: freezeManager.py:723
+#: freezeManager.py:743
 msgid "Unfreeze all, {count} items"
 msgstr "解除冻结所有，{count} 个项目"
 
-#: freezeManager.py:701
-#: freezeManager.py:1083
+#: freezeManager.py:721
+#: freezeManager.py:1103
 msgid "Unfreeze, {count} items"
 msgstr "解除冻结，{count} 个项目"
 
-#: contextMenu.py:230
+#: contextMenu.py:232
 msgid "Unpin"
 msgstr "取消固定"
 
-#: workspaceManager.py:323
+#: workspaceManager.py:359
 msgid "Unpin from Top"
 msgstr "取消置顶"
 
-#: contextMenu.py:259
+#: contextMenu.py:261
 msgid "Unpinned"
 msgstr "已取消固定"
 
-#: workspaceManager.py:341
+#: workspaceManager.py:377
 msgid "Unpinned: {0}"
 msgstr "已取消置顶：{0}"
 
-#: contextMenu.py:433
+#: contextMenu.py:462
 msgid "Uppercase"
 msgstr "大写"
 
-#: batchRenameManager.py:77
+#: batchRenameManager.py:78
 msgid "Use regular expressions (regex)"
 msgstr "使用正则表达式 (regex)"
 
-#: contextMenu.py:985
+#: contextMenu.py:1046
 msgid "Used space: {0}"
 msgstr "已用空间：{0}"
 
-#: folderTools.py:1565
+#: folderTools.py:1566
 msgid "Wildcard"
 msgstr "通配符"
 
-#: contextMenu.py:520
-#: workspaceManager.py:255
+#: contextMenu.py:551
+#: workspaceManager.py:291
 msgid "Workspace Manager"
 msgstr "工作区管理器"
 
-#: workspaceManager.py:395
+#: workspaceManager.py:431
 msgid "Workspace deleted: {0}"
 msgstr "已删除工作区：{0}"
 
-#: workspaceManager.py:210
-#: xPlorer_engine.py:1147
+#: workspaceManager.py:246
+#: xPlorer_engine.py:1128
 msgid "Workspace manager not available"
 msgstr "工作区管理器不可用"
 
-#: workspaceManager.py:81
+#: workspaceManager.py:117
 msgid "Workspace name:"
 msgstr "工作区名称："
 
-#: workspaceManager.py:545
+#: workspaceManager.py:581
 msgid "Workspace not found: {0}"
 msgstr "未找到工作区：{0}"
 
-#: workspaceManager.py:736
+#: workspaceManager.py:839
 msgid "Workspace saved: {0}"
 msgstr "已保存工作区：{0}"
 
-#: workspaceManager.py:384
+#: workspaceManager.py:420
 msgid "Workspace updated: {0}"
 msgstr "已更新工作区：{0}"
 
-#: xPlorer_engine.py:1155
+#: xPlorer_engine.py:1136
 msgid "Workspace: Open menu (single tap), add selected folder or save current as workspace (double tap), or edit saved workspaces (triple tap)"
 msgstr "工作区：打开菜单（单击），添加所选文件夹或将当前项另存为工作区（双击），或者编辑已保存的工作区（三击）"
 
-#: contextMenu.py:848
+#: contextMenu.py:909
 msgid "Yesterday"
 msgstr "昨天"
 
@@ -2191,11 +2310,11 @@ msgstr "压缩包"
 msgid "Zipped {0} items from the basket"
 msgstr "已从暂存篮中压缩 {0} 个项目"
 
-#: contextMenu.py:827
+#: contextMenu.py:888
 msgid "bytes"
 msgstr "字节"
 
-#: compressionManager.py:124
+#: compressionManager.py:175
 msgid "compression failed"
 msgstr "压缩失败"
 
@@ -2203,15 +2322,15 @@ msgstr "压缩失败"
 msgid "copied"
 msgstr "已复制"
 
-#: contextMenu.py:508
+#: contextMenu.py:537
 msgid "copy"
 msgstr "复制"
 
-#: robocopyManager.py:276
-msgid "estimating time remaining"
-msgstr "正在估算剩余时间"
+#: contextMenu.py:543
+msgid "copy again"
+msgstr "再次复制"
 
-#: contextMenu.py:855
+#: contextMenu.py:916
 msgid "less than a minute ago"
 msgstr "一分钟前"
 
@@ -2223,7 +2342,7 @@ msgstr "已最大化"
 msgid "mirror copied"
 msgstr "镜像复制"
 
-#: contextMenu.py:510
+#: contextMenu.py:539
 msgid "move"
 msgstr "移动"
 
@@ -2243,24 +2362,24 @@ msgstr "新文件_{index}"
 msgid "no access"
 msgstr "无访问权限"
 
-#: folderTools.py:1723
+#: folderTools.py:1727
 msgid "not select {name}"
 msgstr "未选择 {name}"
 
-#: contextMenu.py:512
+#: contextMenu.py:541
 msgid "paste"
 msgstr "粘贴"
 
-#: folderTools.py:1723
+#: folderTools.py:1727
 msgid "select {name}"
 msgstr "选择 {name}"
 
-#: contextMenu.py:469
+#: contextMenu.py:498
 msgid "unCompress zip"
 msgstr "解压 zip"
 
-#: contextMenu.py:91
-#: contextMenu.py:105
+#: contextMenu.py:93
+#: contextMenu.py:107
 msgid "unavailable"
 msgstr "不可用"
 
@@ -2269,21 +2388,21 @@ msgid "unknown date"
 msgstr "未知日期"
 
 #: xPlorer_engine.py:313
-#: xPlorer_engine.py:901
-#: xPlorer_engine.py:924
-#: xPlorer_engine.py:940
-#: xPlorer_engine.py:972
-#: xPlorer_engine.py:997
-#: xPlorer_engine.py:1038
-#: xPlorer_engine.py:1080
-#: xPlorer_engine.py:1106
-#: xPlorer_engine.py:1128
-#: xPlorer_engine.py:1156
-#: xPlorer_engine.py:1424
+#: xPlorer_engine.py:902
+#: xPlorer_engine.py:921
+#: xPlorer_engine.py:937
+#: xPlorer_engine.py:965
+#: xPlorer_engine.py:986
+#: xPlorer_engine.py:1027
+#: xPlorer_engine.py:1065
+#: xPlorer_engine.py:1087
+#: xPlorer_engine.py:1109
+#: xPlorer_engine.py:1137
+#: xPlorer_engine.py:1418
 msgid "xPlorer"
 msgstr "xPlorer"
 
-#: contextMenu.py:537
+#: contextMenu.py:568
 msgid "xPlorer Settings"
 msgstr "xPlorer 设置"
 
@@ -2291,7 +2410,7 @@ msgstr "xPlorer 设置"
 msgid "zipped"
 msgstr "已压缩"
 
-#: contextMenu.py:285
+#: contextMenu.py:288
 msgid "{0} (pinned)"
 msgstr "{0}（已固定）"
 
@@ -2322,11 +2441,11 @@ msgstr "找到 {0} 个文件"
 msgid "{0} folders"
 msgstr "{0} 个文件夹"
 
-#: contextMenu.py:865
+#: contextMenu.py:926
 msgid "{0} hour ago"
 msgstr "{0} 小时前"
 
-#: contextMenu.py:866
+#: contextMenu.py:927
 msgid "{0} hours ago"
 msgstr "{0} 小时前"
 
@@ -2335,31 +2454,35 @@ msgstr "{0} 小时前"
 msgid "{0} matches found"
 msgstr "找到 {0} 个匹配项"
 
-#: contextMenu.py:859
+#: contextMenu.py:920
 msgid "{0} minute ago"
 msgstr "{0} 分钟前"
 
-#: contextMenu.py:860
+#: contextMenu.py:921
 msgid "{0} minutes ago"
 msgstr "{0} 分钟前"
 
-#: robocopyManager.py:530
+#: robocopyManager.py:409
+msgid "{action} {idx} of {total}: {name}"
+msgstr "{action} {idx}/{total}：{name}"
+
+#: robocopyManager.py:607
 msgid "{action} {n} item(s) to {dest}"
 msgstr "正在将 {n} 个项目 {action} 到 {dest}"
 
-#: robocopyManager.py:518
+#: robocopyManager.py:593
 msgid "{action} {n} item(s) to {dest} ({failed} failed)"
 msgstr "正在将 {n} 个项目 {action} 到 {dest}（{failed} 个失败）"
 
-#: contextMenu.py:788
+#: contextMenu.py:849
 msgid "{count} files could not be changed"
 msgstr "无法更改 {count} 个文件"
 
-#: freezeManager.py:460
+#: freezeManager.py:461
 msgid "{count} files could not be made read-only"
 msgstr "有 {count} 个文件无法设为只读"
 
-#: freezeManager.py:472
+#: freezeManager.py:473
 msgid "{count} files could not be made writable again"
 msgstr "有 {count} 个文件无法恢复为可写"
 
@@ -2371,11 +2494,11 @@ msgstr "有 {count} 个文件无法读取"
 msgid "{count} files created"
 msgstr "已创建 {count} 个文件"
 
-#: workspaceManager.py:167
+#: workspaceManager.py:203
 msgid "{count} folders in the list"
 msgstr "列表中有 {count} 个文件夹"
 
-#: freezeManager.py:628
+#: freezeManager.py:629
 msgid "{count} frozen items. {result}"
 msgstr "{count} 个冻结项目。{result}"
 
@@ -2383,39 +2506,31 @@ msgstr "{count} 个冻结项目。{result}"
 msgid "{count} items {size}"
 msgstr "{count} 个项目，大小为 {size}"
 
-#: folderTools.py:1661
+#: folderTools.py:1665
 msgid "{count} matches"
 msgstr "{count} 个匹配项"
 
-#: freezeManager.py:1050
+#: freezeManager.py:1070
 msgid "{count} system locations skipped"
 msgstr "已跳过 {count} 个系统位置"
 
-#: robocopyManager.py:281
-msgid "{h}h {m}m remaining"
-msgstr "剩余 {h}小时 {m}分钟"
-
-#: freezeManager.py:673
+#: freezeManager.py:674
 msgid "{label}, not found"
 msgstr "未找到 {label}"
 
-#: freezeManager.py:675
+#: freezeManager.py:676
 msgid "{label}, replaced by another item"
 msgstr "{label} 已被其他项替换"
 
-#: robocopyManager.py:283
-msgid "{m}m {s}s remaining"
-msgstr "剩余 {m}分钟 {s}秒"
-
-#: workspaceManager.py:297
+#: workspaceManager.py:333
 msgid "{name} (pinned)"
 msgstr "{name} (已固定)"
 
-#: freezeManager.py:1043
+#: freezeManager.py:1063
 msgid "{name} is a system location and cannot be frozen"
 msgstr "{name} 是系统位置，无法冻结"
 
-#: freezeManager.py:626
+#: freezeManager.py:627
 msgid "{name} is frozen. {result}"
 msgstr "{name} 已冻结。{result}"
 
@@ -2435,22 +2550,14 @@ msgstr ""
 msgid "{name}, folder"
 msgstr "{name}，文件夹"
 
-#: freezeManager.py:669
+#: freezeManager.py:670
 msgid "{name}, {kind}, in {location}"
 msgstr "{name}，{kind}，位于 {location}"
 
-#: robocopyManager.py:345
-msgid "{pct}% - item {idx}/{total}: {name}"
-msgstr "{pct}% - 项目 {idx}/{total}：{name}"
-
-#: folderTools.py:185
+#: folderTools.py:186
 msgid "{subfolders} subfolders and {files} files"
 msgstr "{subfolders} 个子文件夹和 {files} 个文件"
 
-#: contextMenu.py:642
+#: contextMenu.py:673
 msgid "{subfolders} subfolders, {files} files"
 msgstr "{subfolders} 个子文件夹，{files} 个文件"
-
-#: robocopyManager.py:284
-msgid "{s}s remaining"
-msgstr "剩余 {s}秒"

@@ -5,6 +5,7 @@ import json
 import fnmatch
 from logHandler import log
 from . import freezeManager
+from . import regexGuard
 import threading
 import wx
 import ui
@@ -1636,6 +1637,9 @@ class SearchSelectionDialog(wx.Dialog):
 			return
 		mode = self._getSelectedMode()
 		if mode == SEARCH_MODE_REGEX:
+			if regexGuard.isRiskyPattern(rawTerm):
+				self.results_list.Set([_("Regular expression rejected: too long or too complex")])
+				return
 			try:
 				re.compile(rawTerm)
 			except re.error as e:
@@ -1842,6 +1846,9 @@ class SearchSelectionDialog(wx.Dialog):
 			return
 		mode = self._getSelectedMode()
 		if mode == SEARCH_MODE_REGEX:
+			if regexGuard.isRiskyPattern(rawTerm):
+				ui.message(_("Regular expression rejected: too long or too complex"))
+				return
 			try:
 				re.compile(rawTerm)
 			except re.error as e:

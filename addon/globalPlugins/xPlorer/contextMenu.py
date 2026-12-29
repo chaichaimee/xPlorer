@@ -18,6 +18,8 @@ from logHandler import log
 import addonHandler
 from comtypes import COMError
 from . import freezeManager
+from . import compatSettings
+from .explorerWindow import forceForegroundWindow
 
 addonHandler.initTranslation()
 
@@ -272,6 +274,7 @@ class ContextMenuDialog(wx.Dialog):
 class ContextMenuManager:
 	def __init__(self, plugin):
 		self.plugin = plugin
+		self._workspaceMenuDialog = None
 
 	def _buildRecentLocationsSubmenu(self):
 		entries = self.plugin.recentLocations.getRecentLocations()
@@ -337,9 +340,33 @@ class ContextMenuManager:
 			'action': lambda: core.callLater(0, self.plugin._executeWithSilence, self.plugin.workspaceManager.showSaveDialog)})
 		return submenu
 
+	def _focusOpenWorkspaceMenu(self):
+		dialog = self._workspaceMenuDialog
+		if not dialog:
+			return False
+		try:
+			if dialog.IsIconized():
+				dialog.Iconize(False)
+			dialog.Raise()
+			forceForegroundWindow(dialog.GetHandle())
+			dialog.listbox.SetFocus()
+			selection = dialog.listbox.GetSelection()
+			label = dialog.listbox.GetString(selection) if selection != wx.NOT_FOUND else dialog._first_item_label
+		except (RuntimeError, OSError) as e:
+			log.debug(f"xPlorer: previously opened workspace menu is gone: {e}")
+			self._workspaceMenuDialog = None
+			return False
+		speech.cancelSpeech()
+		if label:
+			ui.message(label)
+		return True
+
 	def showWorkspaceMenu(self):
 		last_focus = api.getFocusObject()
 		def show_menu():
+			if self._focusOpenWorkspaceMenu():
+				log.debug("xPlorer: workspace menu already open, brought it to the front instead of opening another")
+				return
 			try:
 				if not last_focus:
 					log.debug("xPlorer: showWorkspaceMenu aborted - no focus object captured before the deferred wx.CallAfter ran")
@@ -350,10 +377,12 @@ class ContextMenuManager:
 				menu_data = self._buildWorkspaceSubmenu()
 				try:
 					dlg = ContextMenuDialog(gui.mainFrame, menu_data)
+					self._workspaceMenuDialog = dlg
 					dlg.ShowModal()
 				except Exception as e:
 					log.error(f"Error displaying workspace menu dialog: {e}")
 				finally:
+					self._workspaceMenuDialog = None
 					try:
 						dlg.Destroy()
 					except (RuntimeError, AttributeError, UnboundLocalError):
@@ -511,6 +540,8 @@ class ContextMenuManager:
 					'action': lambda: core.callLater(0, self.plugin._executeWithSilence, self.plugin.robocopy.move)},
 				{'label': _("paste"), 'enabled': True,
 					'action': lambda: core.callLater(0, self.plugin._executeWithSilence, self.plugin.robocopy.paste)},
+				{'label': _("copy again"), 'enabled': True,
+					'action': lambda: core.callLater(0, self.plugin._executeWithSilence, self.plugin.robocopy.retryFailed)},
 			]
 			menu_data.append({'label': _("Robocopy"), 'enabled': True, 'submenu': robocopy_submenu})
 
@@ -718,6 +749,7 @@ class PropertiesDialog(wx.Dialog):
 		self.lines = list(lines)
 		self._path = path
 		self._readOnlyBox = None
+		self._runAsAdminBox = None
 		self._init_ui()
 
 	def _init_ui(self):
@@ -732,6 +764,8 @@ class PropertiesDialog(wx.Dialog):
 
 		if self._path:
 			self._initReadOnlyBox(s_helper)
+			if compatSettings.isExecutable(self._path):
+				self._initRunAsAdminBox(s_helper)
 
 		btn_sizer = wx.StdDialogButtonSizer()
 		close_btn = wx.Button(self, wx.ID_CANCEL, label=_("Close"))
@@ -753,6 +787,33 @@ class PropertiesDialog(wx.Dialog):
 		sizerHelper.addItem(self._readOnlyBox)
 		self._readOnlyBox.Bind(wx.EVT_CHECKBOX, self._onReadOnlyToggled)
 		threading.Thread(target=self._loadReadOnlyState, args=(isFrozen,), daemon=True).start()
+
+	def _initRunAsAdminBox(self, sizerHelper):
+		try:
+			enabledForUser, enabledForAll = compatSettings.runAsAdminState(self._path)
+		except OSError as e:
+			log.debug(f"xPlorer: could not read the run as administrator setting: {e}")
+			return
+		label = _("Run this program as an administrator")
+		if enabledForAll:
+			label = _("Run this program as an administrator (set for all users)")
+		self._runAsAdminBox = wx.CheckBox(self, label=label)
+		self._runAsAdminBox.SetValue(enabledForUser or enabledForAll)
+		self._runAsAdminBox.Enable(not enabledForAll)
+		sizerHelper.addItem(self._runAsAdminBox)
+		self._runAsAdminBox.Bind(wx.EVT_CHECKBOX, self._onRunAsAdminToggled)
+
+	def _onRunAsAdminToggled(self, event):
+		box = self._runAsAdminBox
+		enabled = box.GetValue()
+		try:
+			compatSettings.setRunAsAdmin(self._path, enabled)
+		except OSError as e:
+			log.debug(f"xPlorer: could not change the run as administrator setting: {e}")
+			box.SetValue(not enabled)
+			ui.message(_("Could not change the administrator setting"))
+			return
+		ui.message(_("Run as administrator turned on") if enabled else _("Run as administrator turned off"))
 
 	def _loadReadOnlyState(self, isFrozen):
 		state = freezeManager.readOnlyState(self._path)

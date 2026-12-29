@@ -3,6 +3,7 @@
 import os
 import json
 import threading
+import time
 import ctypes
 import comtypes.client
 from comtypes import COMError
@@ -12,10 +13,11 @@ import gui
 import gui.guiHelper
 import ui
 import core
+import watchdog
 import addonHandler
 from logHandler import log
 from .folderTools import CONFIG_DIR
-from .explorerWindow import launchExplorer
+from .explorerWindow import launchExplorer, bringWindowToFront, forceForegroundWindow
 
 addonHandler.initTranslation()
 
@@ -35,6 +37,40 @@ def _normalizePastedFolderPath(rawLine):
 	if not text:
 		return ""
 	return os.path.normpath(text)
+
+
+_WORKSPACE_FRONT_WAIT_SECONDS = 8.0
+_WORKSPACE_FRONT_POLL_SECONDS = 0.4
+_HIBERNATE_STEP_SECONDS = 0.25
+_HIBERNATE_MAX_SECONDS = 10.0
+
+
+def _hibernateWhileNvdaRecovering(maxSeconds=_HIBERNATE_MAX_SECONDS):
+	# NVDA's watchdog sets this flag while the core thread is frozen. The
+	# scan only adds Explorer COM traffic during that window, so it waits
+	# for recovery instead and does not spend its polling deadline on it.
+	waitedSeconds = 0.0
+	while getattr(watchdog, "isAttemptingRecovery", False) and waitedSeconds < maxSeconds:
+		time.sleep(_HIBERNATE_STEP_SECONDS)
+		waitedSeconds += _HIBERNATE_STEP_SECONDS
+	if waitedSeconds:
+		log.debug(f"xPlorer: workspace scan hibernated for {waitedSeconds:.2f}s while NVDA recovered from a freeze")
+	return waitedSeconds
+
+
+def _raiseExistingDialog(dialog):
+	if not dialog:
+		return False
+	try:
+		if dialog.IsIconized():
+			dialog.Iconize(False)
+		dialog.Raise()
+		forceForegroundWindow(dialog.GetHandle())
+		dialog.SetFocus()
+	except (RuntimeError, OSError) as e:
+		log.debug(f"xPlorer: previously opened workspace dialog is gone: {e}")
+		return False
+	return True
 
 
 def _containsPath(pathList, candidatePath):
@@ -613,6 +649,7 @@ class WorkspaceManager:
 		except OSError:
 			pass
 		try:
+			_hibernateWhileNvdaRecovering()
 			shellApp = comtypes.client.CreateObject("Shell.Application")
 
 			# Toggle: if the windows this workspace opened last time are
@@ -639,9 +676,10 @@ class WorkspaceManager:
 				# None of them are still open - fall through to a normal load.
 				self._lastLoadedWorkspaceWindows.pop(name, None)
 
-			openFolderPaths, _liveHwnds = self._enumerateOpenExplorerFolders(shellApp)
+			openFolderPaths, hwndsBeforeLoad = self._enumerateOpenExplorerFolders(shellApp)
 
 			openedHwnds = []
+			launchedTargets = set()
 			openedCount = 0
 			reusedCount = 0
 			for path in paths:
@@ -653,13 +691,10 @@ class WorkspaceManager:
 				if existingHwnd:
 					reusedCount += 1
 					openedHwnds.append(existingHwnd)
-					try:
-						ctypes.windll.user32.SetForegroundWindow(existingHwnd)
-					except OSError as e:
-						log.debug(f"xPlorer: could not foreground already-open workspace folder {path}: {e}")
 					continue
 				try:
 					launchExplorer([path])
+					launchedTargets.add(normalizedPath)
 					openedCount += 1
 				except OSError as e:
 					log.error(f"Error opening workspace folder {path}: {e}")
@@ -676,12 +711,14 @@ class WorkspaceManager:
 
 			# explorer.exe hands off to an existing host process
 			# asynchronously, so freshly spawned windows' real hwnds aren't
-			# known yet - captured shortly after instead, for next time's
-			# close-toggle to be able to find them.
+			# known yet - they are waited for, then every workspace folder is
+			# brought to the front and remembered for the close-toggle.
 			core.callLater(
-				1500,
+				600 if openedCount else 0,
 				lambda: threading.Thread(
-					target=self._captureWorkspaceWindowHwnds, args=(name, paths, openedHwnds), daemon=True
+					target=self._captureWorkspaceWindowHwnds,
+					args=(name, paths, openedHwnds, hwndsBeforeLoad, launchedTargets),
+					daemon=True,
 				).start()
 			)
 		except COMError as e:
@@ -695,28 +732,92 @@ class WorkspaceManager:
 			except OSError:
 				pass
 
-	def _captureWorkspaceWindowHwnds(self, name, paths, alreadyKnownHwnds):
+	def _scanWorkspaceTargetWindows(self, shellApp, orderedTargets):
+		hwndsByTarget = {}
+		try:
+			for window in shellApp.Windows():
+				try:
+					hwnd = window.HWND
+				except (COMError, AttributeError, OSError):
+					continue
+				folderPath = self._getWindowFolderPath(window)
+				if not folderPath:
+					continue
+				normalizedPath = os.path.normcase(os.path.normpath(folderPath))
+				if normalizedPath in orderedTargets:
+					hwndsByTarget.setdefault(normalizedPath, []).append(hwnd)
+		except COMError as e:
+			log.debug(f"xPlorer: workspace window scan failed: {e}")
+		return hwndsByTarget
+
+	def _workspaceWindowsReady(self, orderedTargets, hwndsByTarget, hwndsBeforeLoad, launchedTargets):
+		for target in orderedTargets:
+			foundHwnds = hwndsByTarget.get(target, [])
+			if target in launchedTargets:
+				foundHwnds = [h for h in foundHwnds if h not in hwndsBeforeLoad]
+			if not foundHwnds:
+				return False
+		return True
+
+	def _raiseWorkspaceWindows(self, frontOrder):
+		# The last window raised ends up on top, so raise in reverse to
+		# leave the first folder of the workspace frontmost and focused.
+		for hwnd in reversed(frontOrder):
+			try:
+				bringWindowToFront(hwnd)
+			except OSError as e:
+				log.debug(f"xPlorer: could not raise workspace window {hwnd}: {e}")
+		if frontOrder:
+			forceForegroundWindow(frontOrder[0])
+
+	def _captureWorkspaceWindowHwnds(self, name, paths, alreadyKnownHwnds, hwndsBeforeLoad, launchedTargets):
 		try:
 			comtypes.CoInitialize()
 		except OSError:
 			pass
 		try:
-			normalizedTargets = {os.path.normcase(os.path.normpath(p)) for p in paths if os.path.isdir(p)}
-			hwnds = list(alreadyKnownHwnds)
+			orderedTargets = []
+			for path in paths:
+				if not os.path.isdir(path):
+					continue
+				normalizedPath = os.path.normcase(os.path.normpath(path))
+				if normalizedPath not in orderedTargets:
+					orderedTargets.append(normalizedPath)
+			if not orderedTargets:
+				return
 			try:
 				shellApp = comtypes.client.CreateObject("Shell.Application")
-				for window in shellApp.Windows():
-					try:
-						hwnd = window.HWND
-					except (COMError, AttributeError, OSError):
-						continue
-					folderPath = self._getWindowFolderPath(window)
-					if folderPath and hwnd not in hwnds and os.path.normcase(os.path.normpath(folderPath)) in normalizedTargets:
-						hwnds.append(hwnd)
-			except COMError as e:
+			except (COMError, OSError) as e:
 				log.debug(f"xPlorer: could not capture workspace window handles for {name}: {e}")
+				return
+			deadline = time.time() + _WORKSPACE_FRONT_WAIT_SECONDS
+			while True:
+				deadline += _hibernateWhileNvdaRecovering()
+				hwndsByTarget = self._scanWorkspaceTargetWindows(shellApp, orderedTargets)
+				if self._workspaceWindowsReady(orderedTargets, hwndsByTarget, hwndsBeforeLoad, launchedTargets):
+					break
+				if time.time() >= deadline:
+					log.debug(f"xPlorer: workspace '{name}' - not every folder window appeared in time, raising the ones found")
+					break
+				time.sleep(_WORKSPACE_FRONT_POLL_SECONDS)
+
+			hwnds = list(alreadyKnownHwnds)
+			frontOrder = []
+			for target in orderedTargets:
+				targetHwnds = hwndsByTarget.get(target, [])
+				if target in launchedTargets:
+					targetHwnds = [h for h in targetHwnds if h not in hwndsBeforeLoad]
+				for hwnd in targetHwnds:
+					if hwnd not in hwnds:
+						hwnds.append(hwnd)
+					if hwnd not in frontOrder:
+						frontOrder.append(hwnd)
 			log.debug(f"xPlorer: workspace '{name}' - captured hwnds for close-toggle: {hwnds}")
 			self._lastLoadedWorkspaceWindows[name] = hwnds
+
+			self._raiseWorkspaceWindows(frontOrder)
+		except Exception as e:
+			log.error(f"Error bringing workspace {name} to the front: {e}")
 		finally:
 			try:
 				comtypes.CoUninitialize()
@@ -725,6 +826,8 @@ class WorkspaceManager:
 
 	def _runSaveEditDialog(self, initialPaths):
 		def do_show():
+			if _raiseExistingDialog(self._activeSaveDialog):
+				return
 			dialog = WorkspaceEditDialog(gui.mainFrame, initialPaths, workspaceManager=self, allowExistingTarget=True)
 			self._activeSaveDialog = dialog
 			gui.mainFrame.prePopup()
@@ -775,6 +878,8 @@ class WorkspaceManager:
 
 	def showWorkspaceList(self):
 		def do_show():
+			if _raiseExistingDialog(self.dialog):
+				return
 			self.dialog = WorkspaceListDialog(gui.mainFrame, self)
 			gui.mainFrame.prePopup()
 			try:

@@ -79,6 +79,9 @@ _user32Private.IsWindowEnabled.argtypes = [ctypes.wintypes.HWND]
 
 _GA_ROOT = 2
 _COMMAND_BAR_FOCUS_ROLES = (Role.BUTTON, Role.SPLITBUTTON, Role.MENUBUTTON)
+_NAV_WATCH_DELAY_MS = 900
+_NAV_RESCUE_VERIFY_MS = 700
+_NAV_RESCUE_COOLDOWN_SECONDS = 10.0
 
 
 def _findItemsViewHwnd(frameHwnd):
@@ -216,7 +219,7 @@ class xPlorerSettingsPanel(SettingsPanel):
 				self, label="Announce item position, same as the NVDA Object Presentation setting"
 			))
 			self.reportItemPosition.SetValue(self._initialPositionSetting)
-		self.recoverExplorerFocus = sHelper.addItem(wx.CheckBox(self, label="Move focus into the file list when Explorer is activated with focus stuck on the window frame"))
+		self.recoverExplorerFocus = sHelper.addItem(wx.CheckBox(self, label="Move focus into the file list when Explorer focus gets stuck (on the window frame or a column header)"))
 		self.recoverExplorerFocus.SetValue(conf.get("recoverExplorerFocus", True))
 		self.sayFileExplorer = sHelper.addItem(wx.CheckBox(self, label="Suppress announcement of '- File Explorer' in window titles"))
 		self.sayFileExplorer.SetValue(conf["sayFileExplorer"])
@@ -362,6 +365,9 @@ class ExplorerManager:
 		self._seenExplorerFrames = set()
 		self._lastExplorerFocusWasListItem = False
 		self._listHadFocusBeforeForeground = False
+		self._focusEventCounter = 0
+		self._navWatchTask = None
+		self._lastNavRescueTime = 0.0
 		self._reportedTopLevelKeys = set()
 
 		self._config_cache = None
@@ -779,6 +785,7 @@ class ExplorerManager:
 			pass
 
 	def event_gainFocus(self, obj, nextHandler):
+		self._focusEventCounter += 1
 		if not getattr(self, "_explorer_focused", False):
 			return nextHandler()
 
@@ -1053,6 +1060,99 @@ class ExplorerManager:
 			log.debug(f"xPlorer: moved focus from Explorer frame {frameHwnd} to items view {itemsViewHwnd}")
 		except (ComTypesCOMError, CtypesCOMError, AttributeError) as e:
 			log.debug(f"xPlorer: could not move focus to items view {itemsViewHwnd}: {e}")
+
+	def beginNavigationWatch(self):
+		# Tab and F6 always move Explorer's focus. When one is pressed and no
+		# focus event follows, Explorer is stuck; check once the key had time
+		# to take effect.
+		if not self._explorer_focused or self.contextMenuActive or self.suppressAllAnnouncements:
+			return
+		if not self.getConfig().get("recoverExplorerFocus", True):
+			return
+		if self._navWatchTask:
+			self._navWatchTask.Stop()
+		self._navWatchTask = core.callLater(
+			_NAV_WATCH_DELAY_MS, self._checkNavigationWatch, self._foregroundGeneration, self._focusEventCounter
+		)
+
+	def _checkNavigationWatch(self, generation, focusCount):
+		self._navWatchTask = None
+		if generation != self._foregroundGeneration or focusCount != self._focusEventCounter:
+			return
+		try:
+			if not self._explorer_focused or self.contextMenuActive or self.suppressAllAnnouncements:
+				return
+			foregroundHwnd = ctypes.windll.user32.GetForegroundWindow()
+			if not foregroundHwnd or not _user32Private.IsWindowEnabled(foregroundHwnd):
+				return
+			if not _isExplorerWindowResponsive(foregroundHwnd) or self._isForeignDialogOpen():
+				return
+			focusObj = api.getFocusObject()
+			if not focusObj or not self._isStuckFocusTarget(foregroundHwnd, focusObj):
+				return
+			now = time.time()
+			if now - self._lastNavRescueTime < _NAV_RESCUE_COOLDOWN_SECONDS:
+				return
+			self._lastNavRescueTime = now
+			log.debug(
+				f"xPlorer: Tab/F6 produced no focus change for {_NAV_WATCH_DELAY_MS}ms, frame={foregroundHwnd} "
+				f"focusRole={focusObj.role} focusClass={focusObj.windowClassName}; moving focus into the file list"
+			)
+			if self._focusFileList(foregroundHwnd):
+				core.callLater(
+					_NAV_RESCUE_VERIFY_MS, self._verifyNavigationRescue, generation, self._focusEventCounter
+				)
+		except (ComTypesCOMError, CtypesCOMError, AttributeError, RuntimeError, OSError) as e:
+			log.debug(f"xPlorer: navigation watch check failed: {e}")
+
+	def _isStuckFocusTarget(self, frameHwnd, focusObj):
+		# Only the two states seen when Explorer stops answering Tab/F6: focus on
+		# the frame itself, or on a column header button inside the items view.
+		focusHwnd = getattr(focusObj, "windowHandle", None)
+		if not focusHwnd:
+			return False
+		if focusHwnd == frameHwnd and focusObj.windowClassName == "CabinetWClass":
+			return True
+		if focusObj.role != Role.SPLITBUTTON:
+			return False
+		itemsViewHwnd = _findItemsViewHwnd(frameHwnd)
+		if not itemsViewHwnd:
+			return False
+		return focusHwnd == itemsViewHwnd or bool(_user32Private.IsChild(itemsViewHwnd, focusHwnd))
+
+	def _focusFileList(self, frameHwnd):
+		itemsViewHwnd = _findItemsViewHwnd(frameHwnd)
+		uiaHandler = UIAHandler.handler
+		if not itemsViewHwnd or uiaHandler is None:
+			log.debug("xPlorer: navigation rescue found no items view to focus")
+			return False
+		try:
+			client = uiaHandler.clientObject
+			root = client.ElementFromHandle(itemsViewHwnd)
+			target = root.FindFirst(
+				UIAHandler.TreeScope_Descendants,
+				client.CreatePropertyCondition(UIAHandler.UIA_SelectionItemIsSelectedPropertyId, True),
+			)
+			if not target:
+				target = root.FindFirst(
+					UIAHandler.TreeScope_Descendants,
+					client.CreatePropertyCondition(
+						UIAHandler.UIA_ControlTypePropertyId, UIAHandler.UIA_ListItemControlTypeId
+					),
+				)
+			(target or root).SetFocus()
+			return True
+		except (ComTypesCOMError, CtypesCOMError, AttributeError) as e:
+			log.debug(f"xPlorer: navigation rescue could not focus the file list: {e}")
+			return False
+
+	def _verifyNavigationRescue(self, generation, focusCount):
+		if generation != self._foregroundGeneration:
+			return
+		if focusCount != self._focusEventCounter:
+			log.debug("xPlorer: navigation rescue moved focus")
+		else:
+			log.debugWarning("xPlorer: navigation rescue did not move focus; Explorer still ignores focus changes")
 
 	def _clearForegroundTransition(self):
 		self._foregroundTransition = False

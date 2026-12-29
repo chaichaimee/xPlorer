@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
-"Project-Id-Version: xPlorer 2026.12.2\n"
+"Project-Id-Version: xPlorer 2027.1.0\n"
 "Report-Msgid-Bugs-To: chaicm75@gmail.com\n"
-"POT-Creation-Date: 2026-11-25 17:14+0700\n"
+"POT-Creation-Date: 2026-12-29 16:18+0700\n"
 "PO-Revision-Date: \n"
 "Last-Translator: chaiBot and Malee Yamazaki\n"
 "Language-Team: Hindi\n"
@@ -12,27 +12,27 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "X-Generator: ChaiBot Addon\n"
 
-#: contextMenu.py:1063
+#: contextMenu.py:1124
 msgid " (partial)"
 msgstr "(आंशिक)"
 
-#: compressionManager.py:511
+#: compressionManager.py:570
 msgid " and {count} more"
 msgstr "और {count} अधिक"
 
-#: folderTools.py:249
+#: folderTools.py:250
 msgid "&Apply"
 msgstr "लागू करें(&A)"
 
-#: folderTools.py:250
+#: folderTools.py:251
 msgid "&Cancel"
 msgstr "&रद्द करें"
 
-#: freezeManager.py:648
+#: freezeManager.py:649
 msgid "&Close"
 msgstr "&बंद करें"
 
-#: freezeManager.py:640
+#: freezeManager.py:641
 msgid "&Frozen items:"
 msgstr "फ़्रोजन आइटम(&F):"
 
@@ -40,7 +40,7 @@ msgstr "फ़्रोजन आइटम(&F):"
 msgid "&Later"
 msgstr "बाद में (&L)"
 
-#: freezeManager.py:646
+#: freezeManager.py:647
 msgid "&Unfreeze selected"
 msgstr "चयनित अनफ़्रोज़ करें(&U)"
 
@@ -65,12 +65,13 @@ msgstr ", UDF प्रारूप"
 msgid ", {count} items skipped"
 msgstr ", {count} आइटम छोड़े गए"
 
-#: batchRenameManager.py:257
-#: batchRenameManager.py:425
+#: batchRenameManager.py:278
+#: batchRenameManager.py:446
 msgid "...and {0} more errors"
 msgstr "...और {0} अधिक त्रुटियाँ"
 
-#: robocopyManager.py:541
+#: robocopyManager.py:388
+#: robocopyManager.py:618
 msgid "...and {n} more"
 msgstr "...और {n} अधिक"
 
@@ -78,7 +79,7 @@ msgstr "...और {n} अधिक"
 msgid "1 file created"
 msgstr "1 फ़ाइल बनाई गई"
 
-#: compressionManager.py:449
+#: compressionManager.py:506
 msgid "7-Zip is required to extract this file type"
 msgstr "इस फ़ाइल प्रकार को निकालने के लिए 7-Zip आवश्यक है"
 
@@ -90,16 +91,16 @@ msgstr "एक डुप्लिकेट स्कैन पहले से �
 msgid "A file with this name already exists"
 msgstr "इस नाम की एक फ़ाइल पहले से मौजूद है"
 
-#: folderTools.py:1116
-#: folderTools.py:1468
+#: folderTools.py:1117
+#: folderTools.py:1469
 msgid "A selection operation is already in progress"
 msgstr "चयन संचालन पहले से प्रगति पर है"
 
-#: contextMenu.py:1018
+#: contextMenu.py:1079
 msgid "Accessed: {0}"
 msgstr "एक्सेस किया गया: {0}"
 
-#: freezeManager.py:623
+#: freezeManager.py:624
 msgid "Action canceled"
 msgstr "कार्रवाई रद्द कर दी गई"
 
@@ -107,20 +108,20 @@ msgstr "कार्रवाई रद्द कर दी गई"
 msgid "Action:"
 msgstr "कार्रवाई:"
 
-#: workspaceManager.py:101
-#: workspaceManager.py:202
+#: workspaceManager.py:137
+#: workspaceManager.py:238
 msgid "Add Folder..."
 msgstr "फ़ोल्डर जोड़ें..."
 
-#: workspaceManager.py:202
+#: workspaceManager.py:238
 msgid "Add Path"
 msgstr "पथ जोड़ें"
 
-#: workspaceManager.py:233
+#: workspaceManager.py:269
 msgid "Add at least one folder to this workspace"
 msgstr "इस वर्कस्पेस में कम से कम एक फ़ोल्डर जोड़ें"
 
-#: workspaceManager.py:73
+#: workspaceManager.py:109
 msgid "Add to workspace:"
 msgstr "वर्कस्पेस में जोड़ें:"
 
@@ -128,7 +129,7 @@ msgstr "वर्कस्पेस में जोड़ें:"
 msgid "Added to basket. Total items: {0}"
 msgstr "बास्केट में जोड़ा गया। कुल आइटम: {0}"
 
-#: workspaceManager.py:240
+#: workspaceManager.py:276
 msgid "Added to existing workspace {name}"
 msgstr "मौजूदा वर्कस्पेस {name} में जोड़ा गया"
 
@@ -136,24 +137,24 @@ msgstr "मौजूदा वर्कस्पेस {name} में जो�
 msgid "Added {0}"
 msgstr "{0} जोड़ा गया"
 
-#: workspaceManager.py:188
+#: workspaceManager.py:224
 msgid "Added {count} folders"
 msgstr "{count} फ़ोल्डर जोड़े गए"
 
-#: workspaceManager.py:764
-#: workspaceManager.py:771
+#: workspaceManager.py:867
+#: workspaceManager.py:874
 msgid "Added {name}"
 msgstr "{name} जोड़ा गया"
 
-#: workspaceManager.py:358
+#: workspaceManager.py:394
 msgid "All workspaces cleared"
 msgstr "सभी वर्कस्पेस साफ़ किए गए"
 
-#: workspaceManager.py:766
+#: workspaceManager.py:869
 msgid "Already added: {name}"
 msgstr "पहले से जोड़ा गया: {name}"
 
-#: freezeManager.py:1055
+#: freezeManager.py:1075
 msgid "Already frozen"
 msgstr "पहले से फ़्रोजन है"
 
@@ -169,7 +170,7 @@ msgstr "{name} नाम का एक आइटम पहले से मौ�
 msgid "Applied"
 msgstr "लागू किया गया"
 
-#: batchRenameManager.py:96
+#: batchRenameManager.py:97
 #: fileOperations.py:295
 msgid "Apply"
 msgstr "लागू करें"
@@ -188,12 +189,12 @@ msgstr "बास्केट पहले से खाली है"
 msgid "Basket is empty"
 msgstr "बास्केट खाली है"
 
-#: contextMenu.py:391
+#: contextMenu.py:420
 msgid "Batch Rename Tool"
 msgstr "बैच रीनेम टूल"
 
-#: xPlorer_engine.py:959
-#: xPlorer_engine.py:1094
+#: xPlorer_engine.py:956
+#: xPlorer_engine.py:1079
 msgid "Batch rename manager not available"
 msgstr "बैच रीनेम मैनेजर उपलब्ध नहीं है"
 
@@ -201,17 +202,22 @@ msgstr "बैच रीनेम मैनेजर उपलब्ध नह�
 msgid "Browse"
 msgstr "ब्राउज़ करें"
 
-#: compressionManager.py:302
+#: compressionManager.py:357
 msgid "Built-in compression failed: {error}"
 msgstr "बिल्ट-इन कंप्रेशन विफल रहा: {error}"
 
-#: robocopyManager.py:364
+#: robocopyManager.py:440
 msgid "Calculating total size..."
 msgstr "कुल आकार की गणना की जा रही है..."
 
-#: batchRenameManager.py:98
+#: progressDialog.py:150
+msgid "Calculating..."
+msgstr "गणना की जा रही है..."
+
+#: batchRenameManager.py:99
 #: fileOperations.py:294
-#: workspaceManager.py:110
+#: progressDialog.py:95
+#: workspaceManager.py:146
 msgid "Cancel"
 msgstr "रद्द करें"
 
@@ -223,28 +229,28 @@ msgstr "फ़ोल्डर की सामग्री कॉपी नह�
 msgid "Cannot find unique name for: {name}"
 msgstr "इसके लिए विशिष्ट नाम नहीं मिल सका: {name}"
 
-#: xPlorer_engine.py:1431
+#: xPlorer_engine.py:1425
 msgid "Cannot open settings dialog"
 msgstr "सेटिंग्स संवाद खोला नहीं जा सकता"
 
-#: folderTools.py:733
+#: folderTools.py:734
 msgid "Cannot process RTF file: striprtf module not available"
 msgstr "RTF फ़ाइल संसाधित नहीं की जा सकती: striprtf मॉड्यूल उपलब्ध नहीं है"
 
-#: contextMenu.py:442
+#: contextMenu.py:471
 msgid "Case Converter for Folders"
 msgstr "फ़ोल्डर के लिए केस कन्वर्टर"
 
-#: xPlorer_engine.py:1484
+#: xPlorer_engine.py:1478
 msgid "Case converter not available"
 msgstr "केस कन्वर्टर उपलब्ध नहीं है"
 
-#: compressionManager.py:364
+#: compressionManager.py:421
 msgid "Choose extraction method:"
 msgstr "निष्कर्षण विधि चुनें:"
 
-#: workspaceManager.py:329
-#: workspaceManager.py:350
+#: workspaceManager.py:365
+#: workspaceManager.py:386
 msgid "Clear All Workspaces"
 msgstr "सभी कार्यक्षेत्र साफ़ करें"
 
@@ -256,11 +262,11 @@ msgstr "बास्केट साफ़ करें"
 msgid "Clear History"
 msgstr "इतिहास साफ़ करें"
 
-#: contextMenu.py:231
+#: contextMenu.py:233
 msgid "Clear all (except pinned)"
 msgstr "सभी साफ़ करें (पिन किए गए को छोड़कर)"
 
-#: contextMenu.py:264
+#: contextMenu.py:266
 msgid "Cleared recent locations"
 msgstr "हाल के स्थान साफ़ किए गए"
 
@@ -268,11 +274,11 @@ msgstr "हाल के स्थान साफ़ किए गए"
 msgid "Cleared {0} from basket"
 msgstr "बास्केट से {0} साफ़ किया गया"
 
-#: contextMenu.py:498
+#: contextMenu.py:527
 msgid "Clipboard Operations"
 msgstr "क्लिपबोर्ड संचालन"
 
-#: xPlorer_engine.py:900
+#: xPlorer_engine.py:901
 msgid "Clipboard Operations: Copy selected names (single tap), copy content (double tap), or copy address bar (triple tap)"
 msgstr "क्लिपबोर्ड संचालन: चयनित नाम कॉपी करें (एक बार टैप करें), सामग्री कॉपी करें (दो बार टैप करें), या पता बार कॉपी करें (तीन बार टैप करें)"
 
@@ -280,7 +286,7 @@ msgstr "क्लिपबोर्ड संचालन: चयनित न�
 msgid "Clipboard is empty"
 msgstr "क्लिपबोर्ड खाली है"
 
-#: xPlorer_engine.py:892
+#: xPlorer_engine.py:897
 msgid "Clipboard manager not available"
 msgstr "क्लिपबोर्ड मैनेजर उपलब्ध नहीं है"
 
@@ -288,18 +294,19 @@ msgstr "क्लिपबोर्ड मैनेजर उपलब्ध न
 msgid "Clipboard text is not a valid name"
 msgstr "क्लिपबोर्ड का पाठ एक मान्य नाम नहीं है"
 
-#: contextMenu.py:737
+#: contextMenu.py:771
 #: duplicateFinderManager.py:115
 #: fileBasketManager.py:76
 #: fileOperations.py:352
 #: flatViewManager.py:53
 #: operationHistoryManager.py:46
+#: progressDialog.py:288
 #: syncCompareManager.py:59
-#: workspaceManager.py:277
+#: workspaceManager.py:313
 msgid "Close"
 msgstr "बंद करें"
 
-#: workspaceManager.py:637
+#: workspaceManager.py:674
 msgid "Closed {count} folders from workspace {name}"
 msgstr "कार्यक्षेत्र {name} से {count} फ़ोल्डर बंद किए गए"
 
@@ -311,77 +318,79 @@ msgstr "फ़ोल्डर तुलना करें"
 msgid "Comparing..."
 msgstr "तुलना की जा रही है..."
 
-#: robocopyManager.py:525
+#: robocopyManager.py:602
 msgid "Complete"
 msgstr "पूर्ण"
 
-#: compressionManager.py:298
+#: compressionManager.py:353
 msgid "Completed"
 msgstr "पूर्ण हुआ"
 
-#: contextMenu.py:472
+#: contextMenu.py:501
 msgid "Compress"
 msgstr "संपीड़ित करें"
 
-#: contextMenu.py:467
+#: contextMenu.py:496
 msgid "Compress zip"
 msgstr "ज़िप संपीड़ित करें"
 
-#: compressionManager.py:173
-#: compressionManager.py:181
+#: compressionManager.py:109
+#: compressionManager.py:228
+#: compressionManager.py:331
+#: compressionManager.py:346
+msgid "Compressing"
+msgstr "संपीड़ित किया जा रहा है"
+
+#: compressionManager.py:227
+#: compressionManager.py:233
 msgid "Compressing files"
 msgstr "फ़ाइलें संपीड़ित हो रही हैं"
 
-#: compressionManager.py:85
-msgid "Compressing..."
-msgstr "संपीड़ित किया जा रहा है..."
-
-#: compressionManager.py:277
-#: compressionManager.py:291
-msgid "Compressing: {percent}%"
-msgstr "संपीड़न: {percent}%"
-
-#: compressionManager.py:120
-#: compressionManager.py:296
+#: compressionManager.py:171
+#: compressionManager.py:351
 msgid "Compression cancelled"
 msgstr "संपीड़न रद्द कर दिया गया"
 
-#: compressionManager.py:122
-#: compressionManager.py:299
+#: compressionManager.py:173
+#: compressionManager.py:354
 msgid "Compression completed {name}"
 msgstr "संपीड़न पूरा हुआ {name}"
 
-#: xPlorer_engine.py:963
+#: compressionManager.py:210
+msgid "Compression is already running"
+msgstr "संपीड़न पहले से चल रहा है"
+
+#: xPlorer_engine.py:960
 msgid "Compression manager not available"
 msgstr "संपीड़न प्रबंधक उपलब्ध नहीं है"
 
-#: compressionManager.py:96
-msgid "Compression timed out"
-msgstr "संपीड़न का समय समाप्त हो गया"
+#: compressionManager.py:227
+msgid "Compression progress"
+msgstr "संपीड़न प्रगति"
 
-#: contextMenu.py:1022
+#: contextMenu.py:1083
 msgid "Contents: calculating..."
 msgstr "सामग्री: गणना की जा रही है..."
 
-#: contextMenu.py:1065
+#: contextMenu.py:1126
 msgid "Contents: {0} files, {1} folders{2}"
 msgstr "सामग्री: {0} फ़ाइलें, {1} फ़ोल्डर{2}"
 
-#: xPlorer_engine.py:1027
-#: xPlorer_engine.py:1443
-#: xPlorer_engine.py:1455
+#: xPlorer_engine.py:1016
+#: xPlorer_engine.py:1437
+#: xPlorer_engine.py:1449
 msgid "Context menu manager not available"
 msgstr "संदर्भ मेनू प्रबंधक उपलब्ध नहीं है"
 
-#: folderTools.py:1976
+#: folderTools.py:1983
 msgid "Conversion already in progress"
 msgstr "रूपांतरण पहले से प्रगति में है"
 
-#: folderTools.py:1993
+#: folderTools.py:2000
 msgid "Converting"
 msgstr "कनवर्ट किया जा रहा है"
 
-#: robocopyManager.py:503
+#: robocopyManager.py:576
 msgid "Copied"
 msgstr "कॉपी किया गया"
 
@@ -401,17 +410,17 @@ msgstr "बास्केट से {0} आइटम कॉपी किए ग
 msgid "Copied {count} item names to clipboard"
 msgstr "क्लिपबोर्ड पर {count} आइटमों के नाम कॉपी किए गए"
 
-#: folderTools.py:1788
+#: folderTools.py:1792
 msgid "Copied {count} items"
 msgstr "{count} आइटम कॉपी किए गए"
 
-#: xPlorer_engine.py:872
+#: xPlorer_engine.py:874
 msgid "Copied: {path}"
 msgstr "कॉपी किया गया: {path}"
 
 #: fileBasketManager.py:51
 #: fileBasketManager.py:159
-#: folderTools.py:1767
+#: folderTools.py:1771
 msgid "Copy"
 msgstr "कॉपी करें"
 
@@ -419,15 +428,19 @@ msgstr "कॉपी करें"
 msgid "Copy Selected to Right"
 msgstr "चयनित को दाईं ओर कॉपी करें"
 
-#: contextMenu.py:491
+#: contextMenu.py:520
 msgid "Copy address bar"
 msgstr "पता बार कॉपी करें"
 
-#: contextMenu.py:493
+#: robocopyManager.py:588
+msgid "Copy again"
+msgstr "दोबारा कॉपी करें"
+
+#: contextMenu.py:522
 msgid "Copy content"
 msgstr "सामग्री कॉपी करें"
 
-#: contextMenu.py:495
+#: contextMenu.py:524
 msgid "Copy selected file and folder names"
 msgstr "चयनित फ़ाइल और फ़ोल्डर के नाम कॉपी करें"
 
@@ -435,7 +448,19 @@ msgstr "चयनित फ़ाइल और फ़ोल्डर के न�
 msgid "Copy {lines} Lines from {files} files"
 msgstr "{files} फ़ाइलों से {lines} लाइनें कॉपी करें"
 
-#: folderTools.py:1836
+#: robocopyManager.py:419
+msgid "Copying"
+msgstr "कॉपी हो रहा है"
+
+#: robocopyManager.py:420
+msgid "Copying files"
+msgstr "फ़ाइलें कॉपी की जा रही हैं"
+
+#: contextMenu.py:814
+msgid "Could not change the administrator setting"
+msgstr "प्रशासक सेटिंग नहीं बदली जा सकी"
+
+#: folderTools.py:1840
 msgid "Could not delete one or more items"
 msgstr "एक या अधिक आइटम हटा नहीं सका"
 
@@ -445,9 +470,9 @@ msgstr "अपडेट डाउनलोड नहीं हो सका। �
 
 #: clipboardManager.py:53
 #: clipboardManager.py:153
-#: folderTools.py:1795
-#: folderTools.py:1805
-#: xPlorer_engine.py:876
+#: folderTools.py:1799
+#: folderTools.py:1809
+#: xPlorer_engine.py:878
 msgid "Could not open clipboard"
 msgstr "क्लिपबोर्ड नहीं खोला जा सका"
 
@@ -455,11 +480,11 @@ msgstr "क्लिपबोर्ड नहीं खोला जा सक�
 msgid "Could not open the containing folder"
 msgstr "समाहित करने वाला फ़ोल्डर नहीं खोला जा सका"
 
-#: folderTools.py:1739
+#: folderTools.py:1743
 msgid "Could not open the file"
 msgstr "फ़ाइल नहीं खोली जा सका"
 
-#: folderTools.py:1819
+#: folderTools.py:1823
 msgid "Could not open the folder"
 msgstr "फ़ोल्डर नहीं खोला जा सका"
 
@@ -476,39 +501,39 @@ msgstr "यह फ़ोल्डर पढ़ा नहीं जा सका"
 msgid "Could not save settings"
 msgstr "सेटिंग्स सहेजी नहीं जा सकीं"
 
-#: freezeManager.py:699
-#: freezeManager.py:721
-#: freezeManager.py:1052
-#: freezeManager.py:1076
+#: freezeManager.py:719
+#: freezeManager.py:741
+#: freezeManager.py:1072
+#: freezeManager.py:1096
 msgid "Could not save the freezer list"
 msgstr "फ़्रीज़र सूची सहेजी नहीं जा सकी"
 
-#: xPlorer_engine.py:1219
+#: xPlorer_engine.py:1200
 msgid "Could not start multi-select"
 msgstr "बहु-चयन शुरू नहीं किया जा सका"
 
-#: batchRenameManager.py:85
+#: batchRenameManager.py:86
 msgid "Counter start value:"
 msgstr "काउंटर आरंभ मान:"
 
-#: contextMenu.py:375
+#: contextMenu.py:404
 #: createFile.py:17
 msgid "Create File"
 msgstr "फ़ाइल बनाएँ"
 
-#: folderTools.py:203
+#: folderTools.py:204
 msgid "Create Multiple Folders"
 msgstr "एकाधिक फ़ोल्डर बनाएँ"
 
-#: contextMenu.py:461
+#: contextMenu.py:490
 msgid "Create Multiple Folders..."
 msgstr "एकाधिक फ़ोल्डर बनाएँ..."
 
-#: folderTools.py:232
+#: folderTools.py:233
 msgid "Create main folder and then subfolders"
 msgstr "मुख्य फ़ोल्डर और फिर उपफ़ोल्डर बनाएँ"
 
-#: xPlorer_engine.py:1423
+#: xPlorer_engine.py:1417
 msgid "Create new folder and paste clipboard content into rename field"
 msgstr "नया फ़ोल्डर बनाएँ और रीनेम फ़ील्ड में क्लिपबोर्ड सामग्री पेस्ट करें"
 
@@ -520,11 +545,11 @@ msgstr "ISO {name} बनाया गया"
 msgid "Created {count} file(s) in {path}"
 msgstr "{path} में {count} फ़ाइलें बनाई गईं"
 
-#: folderTools.py:399
+#: folderTools.py:400
 msgid "Created {count} of {total} folders..."
 msgstr "{count} / {total} फ़ोल्डर बनाए गए..."
 
-#: contextMenu.py:1012
+#: contextMenu.py:1073
 msgid "Created: {0}"
 msgstr "बनाया गया: {0}"
 
@@ -537,11 +562,11 @@ msgstr "ISO बना रहा है"
 msgid "Creating ISO: {percent}%"
 msgstr "ISO बना रहा है: {percent}%"
 
-#: folderTools.py:386
+#: folderTools.py:387
 msgid "Creating folders in background..."
 msgstr "पृष्ठभूमि में फ़ोल्डर बनाए जा रहे हैं..."
 
-#: contextMenu.py:524
+#: contextMenu.py:555
 msgid "Current folder size list"
 msgstr "वर्तमान फ़ोल्डर का आकार सूची"
 
@@ -553,33 +578,33 @@ msgstr "वर्तमान फ़ोल्डर का आकार सू�
 msgid "Current folder size list settings"
 msgstr "वर्तमान फ़ोल्डर आकार सूची सेटिंग्स"
 
-#: folderTools.py:1768
+#: folderTools.py:1772
 msgid "Cut"
 msgstr "कट करें"
 
-#: freezeManager.py:30
+#: freezeManager.py:31
 msgid "Cut canceled"
 msgstr "काटना रद्द किया गया"
 
-#: folderTools.py:1802
+#: folderTools.py:1806
 msgid "Cut {count} items"
 msgstr "{count} आइटम काटे गए"
 
-#: folderTools.py:1771
-#: folderTools.py:1827
-#: workspaceManager.py:328
+#: folderTools.py:1775
+#: folderTools.py:1831
+#: workspaceManager.py:364
 msgid "Delete"
 msgstr "हटाएं"
 
-#: workspaceManager.py:275
+#: workspaceManager.py:311
 msgid "Delete Workspace"
 msgstr "कार्यक्षेत्र हटाएँ"
 
-#: workspaceManager.py:349
+#: workspaceManager.py:385
 msgid "Delete all saved workspaces? This cannot be undone."
 msgstr "क्या आप सहेजे गए सभी कार्यक्षेत्र हटाना चाहते हैं? इसे पूर्ववत नहीं किया जा सकता।"
 
-#: freezeManager.py:27
+#: freezeManager.py:28
 msgid "Delete canceled"
 msgstr "हटाना रद्द किया गया"
 
@@ -599,11 +624,11 @@ msgstr "प्रदर्शन प्रारूप"
 msgid "Downloading {name} {version}"
 msgstr "{name} {version} डाउनलोड किया जा रहा है"
 
-#: contextMenu.py:964
+#: contextMenu.py:1025
 msgid "Drive: {0}"
 msgstr "ड्राइव: {0}"
 
-#: contextMenu.py:411
+#: contextMenu.py:440
 #: duplicateFinderManager.py:79
 msgid "Duplicate Finder"
 msgstr "डुप्लिकेट खोजक"
@@ -612,25 +637,25 @@ msgstr "डुप्लिकेट खोजक"
 msgid "Duplicate groups:"
 msgstr "डुप्लिकेट समूह:"
 
-#: workspaceManager.py:115
-#: workspaceManager.py:273
+#: workspaceManager.py:151
+#: workspaceManager.py:309
 msgid "Edit Workspace"
 msgstr "कार्यक्षेत्र संपादित करें"
 
-#: folderTools.py:236
+#: folderTools.py:237
 msgid "Edit individual folder names"
 msgstr "व्यक्तिगत फ़ोल्डर नाम संपादित करें"
 
-#: folderTools.py:1246
-#: folderTools.py:1841
+#: folderTools.py:1247
+#: folderTools.py:1845
 msgid "Enter a search term or pattern first"
 msgstr "पहले खोज शब्द या पैटर्न दर्ज करें"
 
-#: workspaceManager.py:229
+#: workspaceManager.py:265
 msgid "Enter a workspace name"
 msgstr "कार्यक्षेत्र का नाम दर्ज करें"
 
-#: folderTools.py:195
+#: folderTools.py:196
 msgid "Error calculating folder info"
 msgstr "फ़ोल्डर की जानकारी की गणना करने में त्रुटि"
 
@@ -638,7 +663,7 @@ msgstr "फ़ोल्डर की जानकारी की गणना �
 msgid "Error calculating size"
 msgstr "आकार की गणना करने में त्रुटि"
 
-#: compressionManager.py:209
+#: compressionManager.py:261
 msgid "Error compressing files"
 msgstr "फ़ाइलों को संपीड़ित करने में त्रुटि"
 
@@ -655,7 +680,7 @@ msgstr "क्लिपबोर्ड पर नाम कॉपी करन�
 msgid "Error copying {0}"
 msgstr "{0} को कॉपी करने में त्रुटि"
 
-#: folderTools.py:777
+#: folderTools.py:778
 msgid "Error creating base folder"
 msgstr "बेस फ़ोल्डर बनाने में त्रुटि"
 
@@ -663,11 +688,11 @@ msgstr "बेस फ़ोल्डर बनाने में त्रु�
 msgid "Error creating files"
 msgstr "फ़ाइलें बनाने में त्रुटि"
 
-#: xPlorer_engine.py:1478
+#: xPlorer_engine.py:1472
 msgid "Error creating folders"
 msgstr "फ़ोल्डर बनाने में त्रुटि"
 
-#: folderTools.py:377
+#: folderTools.py:378
 msgid "Error creating main folder"
 msgstr "मुख्य फ़ोल्डर बनाने में त्रुटि"
 
@@ -675,16 +700,16 @@ msgstr "मुख्य फ़ोल्डर बनाने में त्�
 msgid "Error creating zip file"
 msgstr "ज़िप फ़ाइल बनाने में त्रुटि"
 
-#: xPlorer_engine.py:1528
+#: xPlorer_engine.py:1522
 msgid "Error during conversion"
 msgstr "रूपांतरण के दौरान त्रुटि"
 
-#: compressionManager.py:127
+#: compressionManager.py:178
 msgid "Error in compression process: {error}"
 msgstr "संपीड़न प्रक्रिया में त्रुटि: {error}"
 
-#: folderTools.py:1166
-#: folderTools.py:1169
+#: folderTools.py:1167
+#: folderTools.py:1170
 msgid "Error inverting selection"
 msgstr "चयन उलटने में त्रुटि"
 
@@ -704,19 +729,19 @@ msgstr "फ़ोल्डर खोलने में त्रुटि"
 msgid "Error opening rename dialog"
 msgstr "नाम बदलें संवाद खोलने में त्रुटि"
 
-#: xPlorer_engine.py:1437
+#: xPlorer_engine.py:1431
 msgid "Error opening settings"
 msgstr "सेटिंग्स खोलने में त्रुटि"
 
-#: folderTools.py:867
+#: folderTools.py:868
 msgid "Error processing text file: {}"
 msgstr "पाठ फ़ाइल प्रोसेस करने में त्रुटि: {}"
 
-#: folderTools.py:744
+#: folderTools.py:745
 msgid "Error reading RTF file"
 msgstr "आरटीएफ (RTF) फ़ाइल पढ़ने में त्रुटि"
 
-#: folderTools.py:871
+#: folderTools.py:872
 msgid "Error reading file encoding"
 msgstr "फ़ाइल एन्कोडिंग पढ़ने में त्रुटि"
 
@@ -727,7 +752,7 @@ msgstr "फ़ाइल एन्कोडिंग पढ़ने में �
 msgid "Error renaming file"
 msgstr "फ़ाइल का नाम बदलने में त्रुटि"
 
-#: batchRenameManager.py:244
+#: batchRenameManager.py:265
 msgid "Error renaming {0} to {1}: {2}"
 msgstr "{0} का नाम बदलकर {1} करने में त्रुटि: {2}"
 
@@ -735,28 +760,28 @@ msgstr "{0} का नाम बदलकर {1} करने में त्�
 msgid "Error scanning for duplicates"
 msgstr "डुप्लिकेट खोजने में त्रुटि"
 
-#: folderTools.py:1200
+#: folderTools.py:1201
 msgid "Error selecting by extension"
 msgstr "एक्सटेंशन द्वारा चयन करने में त्रुटि"
 
-#: folderTools.py:1269
+#: folderTools.py:1270
 msgid "Error selecting by search"
 msgstr "खोज द्वारा चयन करने में त्रुटि"
 
-#: folderTools.py:1512
-#: folderTools.py:1515
+#: folderTools.py:1513
+#: folderTools.py:1516
 msgid "Error selecting items"
 msgstr "आइटम चुनने में त्रुटि"
 
-#: compressionManager.py:324
+#: compressionManager.py:381
 msgid "Error uncompressing file"
 msgstr "फ़ाइल अनकंप्रेस करने में त्रुटि"
 
-#: batchRenameManager.py:414
+#: batchRenameManager.py:435
 msgid "Error undoing rename for {0}: {1}"
 msgstr "{0} के लिए नाम बदलने की क्रिया पूर्ववत करने में त्रुटि: {1}"
 
-#: folderTools.py:876
+#: folderTools.py:877
 msgid "Error: {}"
 msgstr "त्रुटि: {}"
 
@@ -764,7 +789,7 @@ msgstr "त्रुटि: {}"
 msgid "Execute"
 msgstr "निष्पादित करें"
 
-#: xPlorer_engine.py:1559
+#: xPlorer_engine.py:1553
 msgid "Explorer tree dumped to NVDA log"
 msgstr "एक्सप्लोरर ट्री एनवीडीए (NVDA) लॉग में डंप कर दिया गया"
 
@@ -772,73 +797,77 @@ msgstr "एक्सप्लोरर ट्री एनवीडीए (NVDA)
 msgid "Extension:"
 msgstr "एक्सटेंशन:"
 
-#: compressionManager.py:360
+#: compressionManager.py:417
 msgid "Extract Here"
 msgstr "यहाँ एक्सट्रैक्ट करें"
 
-#: compressionManager.py:359
+#: compressionManager.py:416
 msgid "Extract to \"{folder}\\\""
 msgstr "\"{folder}\\\" में एक्सट्रैक्ट करें"
 
-#: compressionManager.py:365
+#: compressionManager.py:422
 msgid "Extract {name}"
 msgstr "{name} एक्सट्रैक्ट करें"
 
-#: compressionManager.py:512
+#: compressionManager.py:571
 msgid "Extracted {done} of {total}. Failed: {names}"
 msgstr "{total} में से {done} एक्सट्रैक्ट किए गए। विफल: {names}"
 
-#: compressionManager.py:456
+#: compressionManager.py:513
 msgid "Extracted {name} to {path}"
 msgstr "{name} को {path} में एक्सट्रैक्ट किया गया"
 
-#: compressionManager.py:519
+#: compressionManager.py:578
 msgid "Extracting {count} files..."
 msgstr "{count} फ़ाइलें निकाली जा रही हैं..."
 
-#: compressionManager.py:469
+#: compressionManager.py:526
 msgid "Extracting..."
 msgstr "निकाला जा रहा है..."
 
-#: compressionManager.py:452
+#: compressionManager.py:509
 msgid "Extraction completed to {path}"
 msgstr "निष्कर्षण {path} पर पूरा हुआ"
 
-#: compressionManager.py:507
+#: compressionManager.py:566
 msgid "Extraction completed: {count} files, each in its own folder"
 msgstr "निष्कर्षण पूरा हुआ: {count} फ़ाइलें, प्रत्येक अपने फ़ोल्डर में"
 
-#: compressionManager.py:440
+#: compressionManager.py:497
 msgid "Extraction failed"
 msgstr "निष्कर्षण विफल रहा"
 
-#: compressionManager.py:404
 #: compressionManager.py:461
+#: compressionManager.py:518
 msgid "Extraction failed: {error}"
 msgstr "निष्कर्षण विफल: {error}"
 
-#: compressionManager.py:482
+#: compressionManager.py:539
 msgid "Extraction is already running"
 msgstr "निष्कर्षण पहले से चल रहा है"
 
-#: compressionManager.py:435
+#: compressionManager.py:492
 msgid "Extraction timed out"
 msgstr "निष्कर्षण का समय समाप्त हो गया"
 
-#: folderTools.py:1988
+#: robocopyManager.py:385
+msgid "Failed ({n}):"
+msgstr "विफल ({n}):"
+
+#: folderTools.py:1995
 msgid "Failed to rename any folders"
 msgstr "किसी भी फ़ोल्डर का नाम बदलने में विफल"
 
-#: compressionManager.py:201
+#: compressionManager.py:253
 msgid "Failed to start compression"
 msgstr "संपीड़न शुरू करने में विफल"
 
-#: freezeManager.py:667
+#: freezeManager.py:668
 msgid "File"
 msgstr "फ़ाइल"
 
-#: contextMenu.py:383
-#: contextMenu.py:386
+#: contextMenu.py:412
+#: contextMenu.py:415
 msgid "File Basket"
 msgstr "फ़ाइल बास्केट"
 
@@ -846,15 +875,15 @@ msgstr "फ़ाइल बास्केट"
 msgid "File Basket Collection"
 msgstr "फ़ाइल बास्केट संग्रह"
 
-#: xPlorer_engine.py:1105
+#: xPlorer_engine.py:1086
 msgid "File Basket: Add selected item(s) to the file basket (single tap), open the file basket (double tap), or clear the file basket (triple tap)"
 msgstr "फ़ाइल बास्केट: चयनित आइटम को फ़ाइल बास्केट में जोड़ें (एक बार टैप करें), फ़ाइल बास्केट खोलें (दो बार टैप करें), या फ़ाइल बास्केट साफ़ करें (तीन बार टैप करें)"
 
-#: batchRenameManager.py:238
+#: batchRenameManager.py:259
 msgid "File already exists: {0}"
 msgstr "फ़ाइल पहले से मौजूद है: {0}"
 
-#: xPlorer_engine.py:1112
+#: xPlorer_engine.py:1093
 msgid "File basket manager not available"
 msgstr "फ़ाइल बास्केट मैनेजर उपलब्ध नहीं है"
 
@@ -887,13 +916,13 @@ msgstr "फ़ाइल का नाम {index}:"
 msgid "File name:"
 msgstr "फ़ाइल का नाम:"
 
-#: folderTools.py:1733
+#: folderTools.py:1737
 msgid "File not found"
 msgstr "फ़ाइल नहीं मिली"
 
-#: xPlorer_engine.py:1062
-#: xPlorer_engine.py:1068
-#: xPlorer_engine.py:1089
+#: xPlorer_engine.py:1051
+#: xPlorer_engine.py:1057
+#: xPlorer_engine.py:1074
 msgid "File operations manager not available"
 msgstr "फ़ाइल संचालन प्रबंधक उपलब्ध नहीं है"
 
@@ -901,7 +930,7 @@ msgstr "फ़ाइल संचालन प्रबंधक उपलब्
 msgid "File renamed to {name}"
 msgstr "फ़ाइल का नाम बदलकर {name} कर दिया गया है"
 
-#: contextMenu.py:970
+#: contextMenu.py:1031
 msgid "File system: {0}"
 msgstr "फ़ाइल सिस्टम: {0}"
 
@@ -921,15 +950,15 @@ msgstr "केवल फ़ाइलें"
 msgid "Filter (type to narrow the list):"
 msgstr "फ़िल्टर (सूची को छोटा करने के लिए टाइप करें):"
 
-#: batchRenameManager.py:59
+#: batchRenameManager.py:60
 msgid "Find and replace"
 msgstr "खोजें और बदलें"
 
-#: robocopyManager.py:490
+#: robocopyManager.py:563
 msgid "Finished {n} of {total}: {name}"
 msgstr "{total} में से {n} समाप्त: {name}"
 
-#: contextMenu.py:451
+#: contextMenu.py:480
 msgid "Flat View"
 msgstr "फ़्लैट व्यू"
 
@@ -937,50 +966,50 @@ msgstr "फ़्लैट व्यू"
 msgid "Flat View: {0}"
 msgstr "फ़्लैट व्यू: {0}"
 
-#: xPlorer_engine.py:954
+#: xPlorer_engine.py:951
 msgid "Flat view tool not available"
 msgstr "फ़्लैट व्यू टूल उपलब्ध नहीं है"
 
-#: folderTools.py:1188
+#: folderTools.py:1189
 msgid "Focus a single file first to select others with the same extension"
 msgstr "समान एक्सटेंशन वाली अन्य फ़ाइलों को चुनने के लिए पहले किसी एक फ़ाइल पर फ़ोकस करें"
 
 #: flatViewManager.py:46
-#: folderTools.py:302
-#: folderTools.py:342
-#: freezeManager.py:667
+#: folderTools.py:303
+#: folderTools.py:343
+#: freezeManager.py:668
 msgid "Folder"
 msgstr "फ़ोल्डर"
 
-#: folderTools.py:768
-#: folderTools.py:838
+#: folderTools.py:769
+#: folderTools.py:839
 msgid "Folder '{}' already exists, creating '{}' instead"
 msgstr "फ़ोल्डर '{}' पहले से मौजूद है, इसके बजाय '{}' बनाया जा रहा है"
 
-#: contextMenu.py:407
+#: contextMenu.py:436
 msgid "Folder Sync & Compare"
 msgstr "फ़ोल्डर सिंक और तुलना"
 
-#: xPlorer_engine.py:1459
+#: xPlorer_engine.py:1453
 msgid "Folder creation dialog not available"
 msgstr "फ़ोल्डर निर्माण संवाद उपलब्ध नहीं है"
 
-#: xPlorer_engine.py:1408
+#: xPlorer_engine.py:1406
 msgid "Folder creator helper not available"
 msgstr "फ़ोल्डर निर्माता सहायक उपलब्ध नहीं है"
 
-#: contextMenu.py:564
-#: contextMenu.py:634
-#: contextMenu.py:637
-#: contextMenu.py:640
+#: contextMenu.py:595
+#: contextMenu.py:665
+#: contextMenu.py:668
+#: contextMenu.py:671
 msgid "Folder info"
 msgstr "फ़ोल्डर की जानकारी"
 
-#: folderTools.py:217
+#: folderTools.py:218
 msgid "Folder title:"
 msgstr "फ़ोल्डर शीर्षक:"
 
-#: contextMenu.py:456
+#: contextMenu.py:485
 msgid "Folder to ISO"
 msgstr "फ़ोल्डर से आईएसओ"
 
@@ -988,7 +1017,7 @@ msgstr "फ़ोल्डर से आईएसओ"
 msgid "Folders and files"
 msgstr "फ़ोल्डर और फ़ाइलें"
 
-#: workspaceManager.py:86
+#: workspaceManager.py:122
 msgid "Folders in this workspace:"
 msgstr "इस कार्यक्षेत्र में फ़ोल्डर:"
 
@@ -1008,62 +1037,62 @@ msgstr "{0} डुप्लीकेट समूह मिले"
 msgid "Found {0} duplicate groups, {1} redundant files"
 msgstr "{0} डुप्लीकेट समूह, {1} अतिरिक्त फ़ाइलें मिलीं"
 
-#: contextMenu.py:984
+#: contextMenu.py:1045
 msgid "Free space: {0}"
 msgstr "खाली स्थान: {0}"
 
-#: freezeManager.py:1059
+#: freezeManager.py:1079
 msgid "Freeze"
 msgstr "फ़्रीज़ करें"
 
-#: contextMenu.py:423
+#: contextMenu.py:452
 msgid "Freeze Selected"
 msgstr "चयनित फ़्रीज़ करें"
 
-#: xPlorer_engine.py:1123
+#: xPlorer_engine.py:1104
 msgid "Freeze manager not available"
 msgstr "फ़्रीज़ प्रबंधक उपलब्ध नहीं है"
 
-#: freezeManager.py:1061
+#: freezeManager.py:1081
 msgid "Freeze, {count} items"
 msgstr "फ़्रीज़, {count} आइटम"
 
-#: xPlorer_engine.py:1127
+#: xPlorer_engine.py:1108
 msgid "Freeze: freeze selected items (single tap), unfreeze selected items (double tap), or open the Freezer list (triple tap)"
 msgstr "फ़्रीज़: चयनित आइटम फ़्रीज़ करें (एक बार टैप करें), चयनित आइटम अनफ़्रीज़ करें (दो बार टैप करें), या फ़्रीज़र सूची खोलें (तीन बार टैप करें)"
 
-#: contextMenu.py:428
-#: freezeManager.py:635
+#: contextMenu.py:457
+#: freezeManager.py:636
 msgid "Freezer"
 msgstr "फ़्रीज़र"
 
-#: freezeManager.py:680
+#: freezeManager.py:681
 msgid "Freezer - {count} frozen items"
 msgstr "फ़्रीज़र - {count} फ़्रीज़ किए गए आइटम"
 
-#: freezeManager.py:832
-#: freezeManager.py:893
+#: freezeManager.py:852
+#: freezeManager.py:913
 msgid "Freezing"
 msgstr "फ़्रीज़ किया जा रहा है"
 
-#: freezeManager.py:1086
+#: freezeManager.py:1106
 msgid "Frozen by a parent folder. Unfreeze the parent folder instead"
 msgstr "मूल फ़ोल्डर द्वारा फ़्रीज़ किया गया है। इसके बजाय मूल फ़ोल्डर को अनफ़्रीज़ करें"
 
-#: batchRenameManager.py:232
-#: batchRenameManager.py:402
+#: batchRenameManager.py:253
+#: batchRenameManager.py:423
 msgid "Frozen item skipped: {0}"
 msgstr "फ़्रोज़न आइटम छोड़ दिया गया: {0}"
 
-#: freezeManager.py:642
+#: freezeManager.py:643
 msgid "Frozen items"
 msgstr "फ़्रोज़न आइटम"
 
-#: contextMenu.py:827
+#: contextMenu.py:888
 msgid "GB"
 msgstr "जीबी"
 
-#: contextMenu.py:439
+#: contextMenu.py:468
 msgid "Headline Case"
 msgstr "हेडलाइन केस"
 
@@ -1087,7 +1116,7 @@ msgstr "समरूप"
 msgid "Include subfolder contents in folder sizes"
 msgstr "फ़ोल्डर आकारों में उपफ़ोल्डर की सामग्री शामिल करें"
 
-#: folderTools.py:1557
+#: folderTools.py:1558
 msgid "Include subfolders (search all levels, like Flat View)"
 msgstr "उपफ़ोल्डर शामिल करें (सभी स्तरों पर खोजें, फ़्लैट व्यू की तरह)"
 
@@ -1099,16 +1128,16 @@ msgstr "फ़ोल्डर आकारों में उपफ़ोल्
 msgid "Including subfolders"
 msgstr "उपफ़ोल्डर शामिल किए जा रहे हैं"
 
-#: folderTools.py:353
+#: folderTools.py:354
 msgid "Invalid number for folders"
 msgstr "फ़ोल्डर के लिए अमान्य संख्या"
 
-#: folderTools.py:1642
-#: folderTools.py:1848
+#: folderTools.py:1646
+#: folderTools.py:1855
 msgid "Invalid regular expression: {0}"
 msgstr "अमान्य रेगुलर एक्सप्रेशन: {0}"
 
-#: contextMenu.py:479
+#: contextMenu.py:508
 msgid "Invert selection"
 msgstr "चयन उलटा करें"
 
@@ -1124,7 +1153,7 @@ msgstr "आइटम"
 msgid "Items in the basket:"
 msgstr "बास्केट में आइटम:"
 
-#: contextMenu.py:827
+#: contextMenu.py:888
 msgid "KB"
 msgstr "केबी"
 
@@ -1156,31 +1185,31 @@ msgstr "बायाँ: {0}   दायाँ: {1}"
 msgid "List folders before files"
 msgstr "फ़ाइलों से पहले फ़ोल्डर सूचीबद्ध करें"
 
-#: workspaceManager.py:271
+#: workspaceManager.py:307
 msgid "Load Workspace"
 msgstr "कार्यक्षेत्र लोड करें"
 
-#: workspaceManager.py:670
+#: workspaceManager.py:705
 msgid "Loaded workspace {name}: opened {opened}, already open {reused}"
 msgstr "कार्यक्षेत्र {name} लोड किया गया: {opened} खोले गए, {reused} पहले से खुले हैं"
 
-#: contextMenu.py:968
+#: contextMenu.py:1029
 msgid "Local"
 msgstr "स्थानीय"
 
-#: contextMenu.py:992
+#: contextMenu.py:1053
 msgid "Location: {0}"
 msgstr "स्थान: {0}"
 
-#: contextMenu.py:435
+#: contextMenu.py:464
 msgid "Lowercase"
 msgstr "लोअरकेस"
 
-#: contextMenu.py:827
+#: contextMenu.py:888
 msgid "MB"
 msgstr "एमबी"
 
-#: contextMenu.py:402
+#: contextMenu.py:431
 msgid "Mark Left Folder (Sync Compare)"
 msgstr "बायाँ फ़ोल्डर चिह्नित करें (सिंक तुलना)"
 
@@ -1188,11 +1217,11 @@ msgstr "बायाँ फ़ोल्डर चिह्नित करें
 msgid "Marked as left folder: {0}. Navigate to the right folder and run compare again"
 msgstr "बायाँ फ़ोल्डर के रूप में चिह्नित: {0}। दाहिने फ़ोल्डर पर जाएँ और तुलना दोबारा चलाएँ"
 
-#: folderTools.py:1577
+#: folderTools.py:1578
 msgid "Matching items (Enter opens, Ctrl+C/Ctrl+X copy/cut, Ctrl+Space toggles a pick, right-click or Menu key for more):"
 msgstr "मिलान करने वाली आइटम (Enter खोलता है, Ctrl+C/Ctrl+X कॉपी/कट करता है, Ctrl+Space पिक टॉगल करता है, अधिक के लिए राइट-क्लिक या Menu कुंजी):"
 
-#: folderTools.py:350
+#: folderTools.py:351
 msgid "Maximum 100 folders allowed"
 msgstr "अधिकतम 100 फ़ोल्डर की अनुमति है"
 
@@ -1205,11 +1234,11 @@ msgstr "मिरर कॉपी"
 msgid "Mirror copied {0} items from the basket"
 msgstr "बास्केट से {0} आइटम मिरर कॉपी की गईं"
 
-#: batchRenameManager.py:406
+#: batchRenameManager.py:427
 msgid "Missing file, cannot undo: {0}"
 msgstr "गुम फ़ाइल, पूर्ववत नहीं किया जा सकता: {0}"
 
-#: contextMenu.py:1015
+#: contextMenu.py:1076
 msgid "Modified: {0}"
 msgstr "संशोधित: {0}"
 
@@ -1218,23 +1247,27 @@ msgstr "संशोधित: {0}"
 msgid "Move"
 msgstr "ले जाएं"
 
-#: workspaceManager.py:326
+#: workspaceManager.py:362
 msgid "Move Down"
 msgstr "नीचे ले जाएं"
 
-#: workspaceManager.py:325
+#: workspaceManager.py:361
 msgid "Move Up"
 msgstr "ऊपर ले जाएं"
 
-#: freezeManager.py:29
+#: robocopyManager.py:588
+msgid "Move again"
+msgstr "दोबारा ले जाएं"
+
+#: freezeManager.py:30
 msgid "Move canceled"
 msgstr "ले जाना रद्द किया गया"
 
-#: folderTools.py:1826
+#: folderTools.py:1830
 msgid "Move {count} item(s) to the Recycle Bin?"
 msgstr "क्या {count} आइटम को रीसायकल बिन में ले जाना है?"
 
-#: robocopyManager.py:503
+#: robocopyManager.py:576
 msgid "Moved"
 msgstr "ले जाया गया"
 
@@ -1242,15 +1275,23 @@ msgstr "ले जाया गया"
 msgid "Moved {0} items from the basket"
 msgstr "बास्केट से {0} आइटम ले जाए गए"
 
-#: folderTools.py:1833
+#: folderTools.py:1837
 msgid "Moved {count} item(s) to the Recycle Bin"
 msgstr "{count} आइटम रीसायकल बिन में ले जाया गया"
 
-#: batchRenameManager.py:43
+#: robocopyManager.py:419
+msgid "Moving"
+msgstr "ले जाया जा रहा है"
+
+#: robocopyManager.py:420
+msgid "Moving files"
+msgstr "फ़ाइलें ले जाई जा रही हैं"
+
+#: batchRenameManager.py:44
 msgid "Multi-Rename Tool"
 msgstr "मल्टी-रीनेम टूल"
 
-#: contextMenu.py:481
+#: contextMenu.py:510
 msgid "Multi-select"
 msgstr "बहु-चयन"
 
@@ -1270,11 +1311,11 @@ msgstr "नाम, A से Z"
 msgid "Name, Z to A"
 msgstr "नाम, Z से A"
 
-#: contextMenu.py:991
+#: contextMenu.py:1052
 msgid "Name: {0}"
 msgstr "नाम: {0}"
 
-#: contextMenu.py:968
+#: contextMenu.py:1029
 msgid "Network name: {0}"
 msgstr "नेटवर्क का नाम: {0}"
 
@@ -1282,14 +1323,14 @@ msgstr "नेटवर्क का नाम: {0}"
 msgid "New name is the same as the current name"
 msgstr "नया नाम वर्तमान नाम के समान है"
 
-#: workspaceManager.py:75
+#: workspaceManager.py:111
 msgid "New workspace"
 msgstr "नया कार्यक्षेत्र"
 
 #: flatViewManager.py:225
 #: syncCompareManager.py:175
 #: syncCompareManager.py:189
-#: xPlorer_engine.py:1463
+#: xPlorer_engine.py:1457
 msgid "No Explorer folder detected"
 msgstr "कोई एक्सप्लोरर फ़ोल्डर नहीं मिला"
 
@@ -1298,12 +1339,12 @@ msgstr "कोई एक्सप्लोरर फ़ोल्डर नही
 msgid "No access to size data"
 msgstr "साइज़ डेटा तक पहुंच नहीं है"
 
-#: folderTools.py:1127
-#: folderTools.py:1479
+#: folderTools.py:1128
+#: folderTools.py:1480
 msgid "No active File Explorer window found"
 msgstr "कोई सक्रिय फ़ाइल एक्सप्लोरर विंडो नहीं मिली"
 
-#: batchRenameManager.py:220
+#: batchRenameManager.py:241
 msgid "No changes to apply"
 msgstr "लागू करने के लिए कोई बदलाव नहीं"
 
@@ -1324,7 +1365,7 @@ msgstr "कोई डुप्लीकेट समूह नहीं चु�
 msgid "No files found"
 msgstr "कोई फ़ाइल नहीं मिली"
 
-#: batchRenameManager.py:335
+#: batchRenameManager.py:356
 msgid "No files selected or found in the current folder"
 msgstr "वर्तमान फ़ोल्डर में कोई फ़ाइल चयनित या नहीं मिली"
 
@@ -1332,59 +1373,59 @@ msgstr "वर्तमान फ़ोल्डर में कोई फ़�
 msgid "No files were created"
 msgstr "कोई फ़ाइल नहीं बनाई गई"
 
-#: workspaceManager.py:221
+#: workspaceManager.py:257
 msgid "No folder selected"
 msgstr "कोई फ़ोल्डर चयनित नहीं है"
 
-#: folderTools.py:2003
-#: folderTools.py:2009
-#: folderTools.py:2018
-#: folderTools.py:2024
+#: folderTools.py:2010
+#: folderTools.py:2016
+#: folderTools.py:2025
+#: folderTools.py:2031
 msgid "No folders found"
 msgstr "कोई फ़ोल्डर नहीं मिला"
 
-#: xPlorer_engine.py:1488
+#: xPlorer_engine.py:1482
 msgid "No folders selected"
 msgstr "कोई फ़ोल्डर चयनित नहीं है"
 
-#: xPlorer_engine.py:1502
+#: xPlorer_engine.py:1496
 msgid "No folders selected or current folder not available"
 msgstr "कोई फ़ोल्डर चयनित नहीं है या वर्तमान फ़ोल्डर उपलब्ध नहीं है"
 
-#: folderTools.py:416
-#: folderTools.py:812
-#: folderTools.py:862
+#: folderTools.py:417
+#: folderTools.py:813
+#: folderTools.py:863
 msgid "No folders were created"
 msgstr "कोई फ़ोल्डर नहीं बनाया गया"
 
 #: fileBasketManager.py:107
 #: flatViewManager.py:176
 #: flatViewManager.py:190
-#: folderTools.py:146
-#: freezeManager.py:691
+#: folderTools.py:147
+#: freezeManager.py:711
 #: syncCompareManager.py:127
 msgid "No item selected"
 msgstr "कोई आइटम चयनित नहीं है"
 
-#: contextMenu.py:899
+#: contextMenu.py:960
 msgid "No item to show properties for"
 msgstr "गुण दिखाने के लिए कोई आइटम नहीं है"
 
-#: folderTools.py:1139
-#: folderTools.py:1491
+#: folderTools.py:1140
+#: folderTools.py:1492
 msgid "No items in folder"
 msgstr "फ़ोल्डर में कोई आइटम नहीं है"
 
 #: clipboardManager.py:30
 #: clipboardManager.py:68
-#: compressionManager.py:161
-#: compressionManager.py:330
+#: compressionManager.py:216
+#: compressionManager.py:387
 #: fileBasketManager.py:225
 #: fileOperations.py:1076
 #: fileOperations.py:1418
 #: fileOperations.py:1448
-#: freezeManager.py:1037
-#: freezeManager.py:1068
+#: freezeManager.py:1057
+#: freezeManager.py:1088
 msgid "No items selected"
 msgstr "कोई आइटम चयनित नहीं"
 
@@ -1392,7 +1433,7 @@ msgstr "कोई आइटम चयनित नहीं"
 msgid "No items to show"
 msgstr "दिखाने के लिए कोई आइटम नहीं है"
 
-#: folderTools.py:1274
+#: folderTools.py:1275
 msgid "No matches found for {term}"
 msgstr "{term} के लिए कोई परिणाम नहीं मिला"
 
@@ -1401,21 +1442,21 @@ msgstr "{term} के लिए कोई परिणाम नहीं मि
 msgid "No operations recorded yet"
 msgstr "अभी तक कोई ऑपरेशन रिकॉर्ड नहीं किया गया है"
 
-#: contextMenu.py:279
+#: contextMenu.py:282
 msgid "No recent locations yet"
 msgstr "अभी तक कोई हालिया स्थान नहीं है"
 
-#: batchRenameManager.py:378
-#: batchRenameManager.py:391
+#: batchRenameManager.py:399
+#: batchRenameManager.py:412
 msgid "No rename operation to undo"
 msgstr "पूर्ववत करने के लिए कोई नाम बदलने का ऑपरेशन नहीं है"
 
-#: folderTools.py:1728
-#: folderTools.py:1764
-#: folderTools.py:1785
-#: folderTools.py:1799
-#: folderTools.py:1812
-#: folderTools.py:1823
+#: folderTools.py:1732
+#: folderTools.py:1768
+#: folderTools.py:1789
+#: folderTools.py:1803
+#: folderTools.py:1816
+#: folderTools.py:1827
 msgid "No result selected"
 msgstr "कोई परिणाम चयनित नहीं है"
 
@@ -1423,25 +1464,25 @@ msgstr "कोई परिणाम चयनित नहीं है"
 msgid "No text files selected"
 msgstr "कोई टेक्स्ट फ़ाइल चयनित नहीं है"
 
-#: folderTools.py:754
-#: folderTools.py:824
+#: folderTools.py:755
+#: folderTools.py:825
 msgid "No valid folder names found in the file"
 msgstr "फ़ाइल में कोई मान्य फ़ोल्डर नाम नहीं मिला"
 
-#: folderTools.py:371
+#: folderTools.py:372
 msgid "No valid folder names provided"
 msgstr "कोई मान्य फ़ोल्डर नाम प्रदान नहीं किया गया"
 
-#: workspaceManager.py:190
+#: workspaceManager.py:226
 msgid "No valid folder paths found"
 msgstr "कोई मान्य फ़ोल्डर पथ नहीं मिला"
 
-#: workspaceManager.py:314
+#: workspaceManager.py:350
 msgid "No workspace selected"
 msgstr "कोई कार्यक्षेत्र चयनित नहीं है"
 
-#: workspaceManager.py:301
-#: workspaceManager.py:310
+#: workspaceManager.py:337
+#: workspaceManager.py:346
 msgid "No workspaces saved yet"
 msgstr "अभी तक कोई कार्यक्षेत्र सहेजा नहीं गया है"
 
@@ -1449,16 +1490,16 @@ msgstr "अभी तक कोई कार्यक्षेत्र सह�
 msgid "None of the copies are directly in the scanned folder"
 msgstr "कोई भी प्रतिलिपि सीधे स्कैन किए गए फ़ोल्डर में नहीं है"
 
-#: workspaceManager.py:675
+#: workspaceManager.py:710
 msgid "None of the folders in workspace {0} could be found"
 msgstr "कार्यक्षेत्र {0} में से कोई भी फ़ोल्डर नहीं मिल सका"
 
-#: contextMenu.py:233
-#: contextMenu.py:269
+#: contextMenu.py:235
+#: contextMenu.py:271
 msgid "Normal display"
 msgstr "सामान्य प्रदर्शन"
 
-#: folderTools.py:1565
+#: folderTools.py:1566
 msgid "Normal search"
 msgstr "सामान्य खोज"
 
@@ -1466,26 +1507,32 @@ msgstr "सामान्य खोज"
 msgid "Not enough free disk space"
 msgstr "पर्याप्त खाली डिस्क स्थान नहीं है"
 
-#: xPlorer_engine.py:1533
+#: xPlorer_engine.py:1527
 msgid "Not focused on File Explorer"
 msgstr "फ़ाइल एक्सप्लोरर पर फोकस नहीं है"
 
-#: freezeManager.py:1088
+#: freezeManager.py:1108
 msgid "Not frozen"
 msgstr "फ़्रीज़ नहीं है"
 
 #: createFile.py:198
 #: fileOperations.py:1187
 #: fileOperations.py:1366
-#: folderTools.py:700
-#: folderTools.py:1102
-#: folderTools.py:1181
-#: folderTools.py:1214
-#: folderTools.py:1451
-#: xPlorer_engine.py:1138
-#: xPlorer_engine.py:1211
+#: folderTools.py:701
+#: folderTools.py:1103
+#: folderTools.py:1182
+#: folderTools.py:1215
+#: folderTools.py:1452
+#: xPlorer_engine.py:1043
+#: xPlorer_engine.py:1048
+#: xPlorer_engine.py:1119
+#: xPlorer_engine.py:1192
 msgid "Not in File Explorer"
 msgstr "फ़ाइल एक्सप्लोरर में नहीं है"
+
+#: robocopyManager.py:362
+msgid "Nothing to copy again"
+msgstr "दोबारा कॉपी करने के लिए कुछ नहीं है"
 
 #: duplicateFinderManager.py:170
 msgid "Nothing to remove in this group"
@@ -1495,11 +1542,11 @@ msgstr "इस समूह में हटाने के लिए कुछ
 msgid "Number of files to create:"
 msgstr "बनाई जाने वाली फ़ाइलों की संख्या:"
 
-#: folderTools.py:347
+#: folderTools.py:348
 msgid "Number of folders must be at least 1"
 msgstr "फ़ोल्डरों की संख्या कम से कम 1 होनी चाहिए"
 
-#: folderTools.py:225
+#: folderTools.py:226
 msgid "Number of folders:"
 msgstr "फ़ोल्डरों की संख्या:"
 
@@ -1519,19 +1566,19 @@ msgstr "केवल दाएं में"
 msgid "Open Containing Folder"
 msgstr "निहित फ़ोल्डर खोलें"
 
-#: contextMenu.py:418
+#: contextMenu.py:447
 msgid "Open Freezer"
 msgstr "फ़्रीज़र खोलें"
 
-#: folderTools.py:1769
+#: folderTools.py:1773
 msgid "Open to path"
 msgstr "पथ पर खोलें"
 
-#: xPlorer_engine.py:1037
+#: xPlorer_engine.py:1026
 msgid "Open xPlorer context menu (single tap), Recent Locations (double tap), or Current folder size list (triple tap)"
 msgstr "xPlorer संदर्भ मेनू (एक बार टैप करें), हाल के स्थान (दो बार टैप करें), या वर्तमान फ़ोल्डर आकार सूची (तीन बार टैप करें)"
 
-#: contextMenu.py:533
+#: contextMenu.py:564
 #: operationHistoryManager.py:26
 msgid "Operation History"
 msgstr "ऑपरेशन इतिहास"
@@ -1540,19 +1587,19 @@ msgstr "ऑपरेशन इतिहास"
 msgid "Operation history cleared"
 msgstr "ऑपरेशन इतिहास साफ़ कर दिया गया"
 
-#: workspaceManager.py:95
+#: workspaceManager.py:131
 msgid "Or paste/type folder paths here, one per line:"
 msgstr "या फ़ोल्डर पथ यहां पेस्ट/टाइप करें, प्रति पंक्ति एक:"
 
-#: batchRenameManager.py:409
+#: batchRenameManager.py:430
 msgid "Original name is taken, cannot undo: {0}"
 msgstr "मूल नाम लिया गया है, पूर्ववत नहीं किया जा सकता: {0}"
 
-#: freezeManager.py:32
+#: freezeManager.py:33
 msgid "Overwrite canceled"
 msgstr "ओवरराइट करना रद्द कर दिया गया"
 
-#: freezeManager.py:31
+#: freezeManager.py:32
 msgid "Paste canceled"
 msgstr "पेस्ट रद्द किया गया"
 
@@ -1560,23 +1607,37 @@ msgstr "पेस्ट रद्द किया गया"
 msgid "Path not found: {0}"
 msgstr "पथ नहीं मिला: {0}"
 
-#: folderTools.py:1572
+#: folderTools.py:1573
 msgid "Pattern / search text (meaning depends on the mode above):"
 msgstr "पैटर्न / खोज पाठ (अर्थ उपर्युक्त मोड पर निर्भर करता है):"
 
-#: contextMenu.py:230
+#: progressDialog.py:88
+#: progressDialog.py:242
+msgid "Pause"
+msgstr "रोकें"
+
+#: progressDialog.py:231
+msgid "Pause is not available right now"
+msgstr "रोक अभी उपलब्ध नहीं है"
+
+#: progressDialog.py:237
+#: progressDialog.py:238
+msgid "Paused"
+msgstr "रुका हुआ"
+
+#: contextMenu.py:232
 msgid "Pin"
 msgstr "पिन करें"
 
-#: workspaceManager.py:323
+#: workspaceManager.py:359
 msgid "Pin to Top"
 msgstr "सबसे ऊपर पिन करें"
 
-#: contextMenu.py:259
+#: contextMenu.py:261
 msgid "Pinned"
 msgstr "पिन किया गया"
 
-#: workspaceManager.py:341
+#: workspaceManager.py:377
 msgid "Pinned to top: {0}"
 msgstr "सबसे ऊपर पिन किया गया: {0}"
 
@@ -1584,11 +1645,11 @@ msgstr "सबसे ऊपर पिन किया गया: {0}"
 msgid "Please choose a valid destination folder"
 msgstr "कृपया एक मान्य गंतव्य फ़ोल्डर चुनें"
 
-#: folderTools.py:713
+#: folderTools.py:714
 msgid "Please select a .txt or .rtf file"
 msgstr "कृपया कोई .txt या .rtf फ़ाइल चुनें"
 
-#: compressionManager.py:335
+#: compressionManager.py:392
 msgid "Please select a compressed file"
 msgstr "कृपया कोई संपीड़ित फ़ाइल चुनें"
 
@@ -1612,45 +1673,57 @@ msgstr "कृपया केवल एक फ़ोल्डर चुने�
 msgid "Please select only one item"
 msgstr "कृपया केवल एक आइटम चुनें"
 
-#: folderTools.py:706
+#: folderTools.py:707
 msgid "Please select only one text file"
 msgstr "कृपया केवल एक टेक्स्ट फ़ाइल चुनें"
 
-#: batchRenameManager.py:90
+#: batchRenameManager.py:91
 msgid "Preview of new file names:"
 msgstr "नई फ़ाइल नामों का पूर्वावलोकन:"
 
-#: folderTools.py:1148
-#: folderTools.py:1495
+#: batchRenameManager.py:190
+msgid "Preview stopped: the regular expression is too slow"
+msgstr "पूर्वावलोकन रोका गया: रेगुलर एक्सप्रेस  बहुत धीमी है"
+
+#: folderTools.py:1149
+#: folderTools.py:1496
 msgid "Processing {count} items in background..."
 msgstr "पृष्ठभूमि में {count} आइटम संसाधित किए जा रहे हैं..."
 
-#: contextMenu.py:555
-#: contextMenu.py:929
+#: progressDialog.py:221
+msgid "Progress: {percent}%"
+msgstr "प्रगति: {percent}%"
+
+#: progressDialog.py:157
+msgid "Progress: {value}"
+msgstr "प्रगति: {value}"
+
+#: contextMenu.py:586
+#: contextMenu.py:990
 msgid "Properties"
 msgstr "गुण"
 
-#: xPlorer_engine.py:1449
+#: xPlorer_engine.py:1443
 msgid "Properties menu not available"
 msgstr "गुण मेनू उपलब्ध नहीं है"
 
-#: contextMenu.py:750
+#: contextMenu.py:784
 msgid "Read-only"
 msgstr "केवल-पठनीय"
 
-#: contextMenu.py:750
+#: contextMenu.py:784
 msgid "Read-only (frozen, managed by the Freezer)"
 msgstr "केवल-पठनीय (फ़्रोज़न, फ़्रीज़र द्वारा प्रबंधित)"
 
-#: contextMenu.py:790
+#: contextMenu.py:851
 msgid "Read-only turned off"
 msgstr "केवल-पठनीय बंद कर दिया गया"
 
-#: contextMenu.py:790
+#: contextMenu.py:851
 msgid "Read-only turned on"
 msgstr "केवल-पठनीय चालू कर दिया गया"
 
-#: contextMenu.py:530
+#: contextMenu.py:561
 msgid "Recent Locations"
 msgstr "हाल के स्थान"
 
@@ -1658,16 +1731,22 @@ msgstr "हाल के स्थान"
 msgid "Recent operations (most recent first):"
 msgstr "हाल के ऑपरेशन (सबसे हाल का पहले):"
 
-#: folderTools.py:1565
+#: folderTools.py:1566
 msgid "Regex"
 msgstr "रेगेक्स"
+
+#: batchRenameManager.py:184
+#: folderTools.py:1641
+#: folderTools.py:1850
+msgid "Regular expression rejected: too long or too complex"
+msgstr "रेगुलर एक्सप्रेशन अस्वीकार कर दिया गया: बहुत लंबा या बहुत जटिल"
 
 #: syncCompareManager.py:52
 msgid "Relative Path"
 msgstr "सापेक्ष पथ"
 
 #: fileBasketManager.py:72
-#: workspaceManager.py:103
+#: workspaceManager.py:139
 msgid "Remove Selected"
 msgstr "चयनित हटाएं"
 
@@ -1675,19 +1754,19 @@ msgstr "चयनित हटाएं"
 msgid "Removed {0} duplicate copies of {1}"
 msgstr "{1} की {0} डुप्लीकेट प्रतियां हटाई गईं"
 
-#: freezeManager.py:28
+#: freezeManager.py:29
 msgid "Rename canceled"
 msgstr "नाम बदलना रद्द किया गया"
 
-#: batchRenameManager.py:54
+#: batchRenameManager.py:55
 msgid "Rename mode:"
 msgstr "नाम बदलने का मोड:"
 
-#: contextMenu.py:502
+#: contextMenu.py:531
 msgid "Rename selected file"
 msgstr "चयनित फ़ाइल का नाम बदलें"
 
-#: xPlorer_engine.py:1079
+#: xPlorer_engine.py:1064
 msgid "Rename selected file (single tap), rename using clipboard text (double tap), or undo the last batch rename operation (triple tap)"
 msgstr "चयनित फ़ाइल का नाम बदलें (एक बार टैप करें), क्लिपबोर्ड के पाठ का उपयोग करके नाम बदलें (दो बार टैप करें), या अंतिम बैच नाम बदलने के ऑपरेशन को पूर्ववत करें (तीन बार टैप करें)"
 
@@ -1699,7 +1778,7 @@ msgstr "1 फ़ाइल का नाम बदला गया"
 msgid "Renamed to {name}"
 msgstr "{name} नाम दिया गया"
 
-#: batchRenameManager.py:251
+#: batchRenameManager.py:272
 msgid "Renamed {0} files"
 msgstr "{0} फ़ाइलों के नाम बदले गए"
 
@@ -1707,7 +1786,7 @@ msgstr "{0} फ़ाइलों के नाम बदले गए"
 msgid "Renamed {old} to {new}"
 msgstr "{old} का नाम बदलकर {new} किया गया"
 
-#: batchRenameManager.py:72
+#: batchRenameManager.py:73
 msgid "Replace with:"
 msgstr "इससे बदलें:"
 
@@ -1715,56 +1794,80 @@ msgstr "इससे बदलें:"
 msgid "Rescan"
 msgstr "पुनः स्कैन करें"
 
-#: contextMenu.py:234
-#: contextMenu.py:269
+#: progressDialog.py:236
+msgid "Resume"
+msgstr "फिर से शुरू करें"
+
+#: progressDialog.py:244
+msgid "Resumed"
+msgstr "फिर से शुरू किया गया"
+
+#: contextMenu.py:236
+#: contextMenu.py:271
 msgid "Reversed display"
 msgstr "उलट प्रदर्शन"
 
-#: batchRenameManager.py:418
+#: batchRenameManager.py:439
 msgid "Reverted {0} file names"
 msgstr "{0} फ़ाइल नाम पूर्ववत किए गए"
 
-#: contextMenu.py:515
+#: contextMenu.py:546
 msgid "Robocopy"
 msgstr "रोबोकॉपी"
 
-#: robocopyManager.py:499
+#: robocopyManager.py:572
 msgid "Robocopy cancelled"
 msgstr "रोबोकॉपी रद्द कर दिया गया"
 
-#: robocopyManager.py:528
+#: robocopyManager.py:605
 msgid "Robocopy complete. {n} item(s) copied"
 msgstr "रोबोकॉपी पूर्ण। {n} आइटम कॉपी किए गए"
 
-#: robocopyManager.py:514
-msgid "Robocopy finished. {ok} succeeded, {failed} failed"
-msgstr "रोबोकॉपी समाप्त। {ok} सफल, {failed} विफल"
+#: robocopyManager.py:584
+msgid "Robocopy finished. {n} item(s) could not be transferred"
+msgstr "रोबोकॉपी समाप्त। {n} आइटम स्थानांतरित नहीं किए जा सके"
 
-#: xPlorer_engine.py:988
+#: xPlorer_engine.py:981
 msgid "Robocopy manager not available"
 msgstr "रोबोकॉपी मैनेजर उपलब्ध नहीं है"
 
-#: robocopyManager.py:546
+#: robocopyManager.py:623
 msgid "Robocopy: Items That Could Not Be Copied"
 msgstr "रोबोकॉपी: वे आइटम जिन्हें कॉपी नहीं किया जा सका"
 
-#: xPlorer_engine.py:996
+#: xPlorer_engine.py:985
 msgid "Robocopy: single tap copy, double tap paste, triple tap move"
 msgstr "रोबोकॉपी: सिंगल टैप कॉपी, डबल टैप पेस्ट, ट्रिपल टैप मूव"
 
-#: contextMenu.py:404
+#: contextMenu.py:433
 msgid "Run Compare (Sync Compare)"
 msgstr "रन कम्पेयर (सिंक कम्पेयर)"
 
-#: workspaceManager.py:108
+#: contextMenu.py:816
+msgid "Run as administrator turned off"
+msgstr "प्रशासक के रूप में चलाएं बंद कर दिया गया"
+
+#: contextMenu.py:816
+msgid "Run as administrator turned on"
+msgstr "प्रशासक के रूप में चलाएं चालू कर दिया गया"
+
+#: contextMenu.py:797
+msgid "Run this program as an administrator"
+msgstr "इस प्रोग्राम को प्रशासक के रूप में चलाएं"
+
+#: contextMenu.py:799
+msgid "Run this program as an administrator (set for all users)"
+msgstr "इस प्रोग्राम को प्रशासक के रूप में चलाएं (सभी उपयोगकर्ताओं के लिए सेट करें)"
+
+#: workspaceManager.py:144
 msgid "Save"
 msgstr "सहेजें"
 
-#: contextMenu.py:336
+#: contextMenu.py:339
 msgid "Save Current as Workspace..."
 msgstr "वर्तमान को वर्कस्पेस के रूप में सहेजें..."
 
-#: workspaceManager.py:51
+#: workspaceManager.py:87
 msgid "Save Workspace"
 msgstr "वर्कस्पेस सहेजें"
 
@@ -1772,19 +1875,19 @@ msgstr "वर्कस्पेस सहेजें"
 msgid "Save Zip File As"
 msgstr "जिप फ़ाइल इस रूप में सहेजें"
 
-#: workspaceManager.py:263
+#: workspaceManager.py:299
 msgid "Saved workspaces (right-click or press the Menu key for pin/reorder/clear options):"
 msgstr "सहेजे गए वर्कस्पेस (पिन/रीऑर्डर/क्लियर विकल्पों के लिए राइट-क्लिक करें या मेनू कुंजी दबाएं):"
 
-#: contextMenu.py:558
-#: contextMenu.py:608
-#: contextMenu.py:616
-#: contextMenu.py:622
-#: contextMenu.py:627
+#: contextMenu.py:589
+#: contextMenu.py:639
+#: contextMenu.py:647
+#: contextMenu.py:653
+#: contextMenu.py:658
 msgid "Say size"
 msgstr "आकार बोलें"
 
-#: xPlorer_engine.py:971
+#: xPlorer_engine.py:964
 msgid "Say size (single tap), compress zip (double tap), unzip (triple tap), or folder to ISO (quadruple tap)"
 msgstr "आकार बोलें (सिंगल टैप), जिप संपीड़ित करें (डबल टैप), अनजिप करें (ट्रिपल टैप), या फ़ोल्डर को ISO में बदलें (क्वाड्रापल टैप)"
 
@@ -1800,7 +1903,7 @@ msgstr "स्कैन किया जा रहा है, कृपया �
 msgid "Scanning..."
 msgstr "स्कैन किया जा रहा है..."
 
-#: folderTools.py:1563
+#: folderTools.py:1564
 msgid "Search mode:"
 msgstr "खोज मोड:"
 
@@ -1808,7 +1911,7 @@ msgstr "खोज मोड:"
 msgid "Select Destination Directory"
 msgstr "गंतव्य निर्देशिका चुनें"
 
-#: workspaceManager.py:192
+#: workspaceManager.py:228
 msgid "Select Folder to Add"
 msgstr "जोड़ने के लिए फ़ोल्डर चुनें"
 
@@ -1816,24 +1919,24 @@ msgstr "जोड़ने के लिए फ़ोल्डर चुने�
 msgid "Select a folder, or open one in Explorer, to scan for duplicates"
 msgstr "डुप्लीकेट के लिए स्कैन करने हेतु कोई फ़ोल्डर चुनें, या एक्सप्लोरर में एक खोलें"
 
-#: contextMenu.py:477
+#: contextMenu.py:506
 msgid "Select by Extension"
 msgstr "एक्सटेंशन द्वारा चुनें"
 
-#: contextMenu.py:483
-#: folderTools.py:1541
+#: contextMenu.py:512
+#: folderTools.py:1542
 msgid "Select by Search"
 msgstr "खोज द्वारा चुनें"
 
-#: xPlorer_engine.py:939
+#: xPlorer_engine.py:936
 msgid "Select by Search: Opens Select by Search (single tap), Flat View (double tap), or Batch Rename Tool (triple tap)"
 msgstr "खोज द्वारा चुनें: खोज द्वारा चुनें (सिंगल टैप), फ़्लैट व्यू (डबल टैप), या बैच रीनेम टूल (ट्रिपल टैप) खोलता है"
 
-#: folderTools.py:718
+#: folderTools.py:719
 msgid "Selected file does not exist"
 msgstr "चयनित फ़ाइल मौजूद नहीं है"
 
-#: folderTools.py:152
+#: folderTools.py:153
 msgid "Selected item is not a folder"
 msgstr "चयनित आइटम कोई फ़ोल्डर नहीं है"
 
@@ -1845,36 +1948,36 @@ msgstr "चयनित आइटम अब मौजूद नहीं है"
 msgid "Selected items are already in the basket"
 msgstr "चयनित आइटम पहले से ही बास्केट में हैं"
 
-#: folderTools.py:1160
+#: folderTools.py:1161
 msgid "Selected {count} items"
 msgstr "{count} आइटम चयनित"
 
-#: folderTools.py:1263
+#: folderTools.py:1264
 msgid "Selected {count} items matching {term}"
 msgstr "{term} से मेल खाने वाले {count} आइटम चयनित"
 
-#: folderTools.py:1197
+#: folderTools.py:1198
 msgid "Selected {count} items {ext}"
 msgstr "{count} आइटम चयनित {ext}"
 
-#: folderTools.py:1277
+#: folderTools.py:1278
 msgid "Selected {count} top-level items containing matches for {term}"
 msgstr "{term} के लिए मिलान वाले {count} शीर्ष-स्तरीय आइटम चयनित"
 
-#: contextMenu.py:486
+#: contextMenu.py:515
 msgid "Selection"
 msgstr "चयन"
 
-#: folderTools.py:1163
+#: folderTools.py:1164
 msgid "Selection inverted"
 msgstr "चयन उलट दिया गया"
 
-#: xPlorer_engine.py:915
-#: xPlorer_engine.py:947
+#: xPlorer_engine.py:916
+#: xPlorer_engine.py:944
 msgid "Selection manager not available"
 msgstr "चयन प्रबंधक उपलब्ध नहीं है"
 
-#: xPlorer_engine.py:923
+#: xPlorer_engine.py:920
 msgid "Selection: Select by extension (single tap), invert selection (double tap), or multi-select (triple tap)"
 msgstr "चयन: एक्सटेंशन द्वारा चुनें (एक बार टैप करें), चयन उलटें (दो बार टैप करें), या बहु-चयन (तीन बार टैप करें)"
 
@@ -1886,7 +1989,7 @@ msgstr "सेटिंग्स..."
 msgid "Show"
 msgstr "दिखाएँ"
 
-#: workspaceManager.py:91
+#: workspaceManager.py:127
 msgid "Show paths"
 msgstr "पथ दिखाएं"
 
@@ -1906,15 +2009,15 @@ msgstr "आकार, सबसे बड़े से सबसे छोटे
 msgid "Size, smallest to largest"
 msgstr "आकार, सबसे छोटे से सबसे बड़े"
 
-#: contextMenu.py:1006
+#: contextMenu.py:1067
 msgid "Size: calculating..."
 msgstr "आकार: गणना की जा रही है..."
 
-#: contextMenu.py:1008
+#: contextMenu.py:1069
 msgid "Size: {0}"
 msgstr "आकार: {0}"
 
-#: contextMenu.py:1064
+#: contextMenu.py:1125
 msgid "Size: {0}{1}"
 msgstr "आकार: {0}{1}"
 
@@ -1930,8 +2033,8 @@ msgstr "कुछ फ़ाइलें डिफ़ॉल्ट नामों
 msgid "Sort order"
 msgstr "क्रमबद्ध करने का क्रम"
 
-#: compressionManager.py:174
 #: fileOperations.py:1293
+#: progressDialog.py:56
 msgid "Starting..."
 msgstr "शुरू हो रहा है..."
 
@@ -1939,40 +2042,44 @@ msgstr "शुरू हो रहा है..."
 msgid "Status"
 msgstr "स्थिति"
 
-#: folderTools.py:2026
+#: progressDialog.py:156
+msgid "Status: {value}"
+msgstr "स्थिति: {value}"
+
+#: folderTools.py:2033
 msgid "Successfully converted {count} folders to headline case"
 msgstr "{count} फ़ोल्डरों को सफलतापूर्वक शीर्षक केस में बदला गया"
 
-#: folderTools.py:2011
+#: folderTools.py:2018
 msgid "Successfully converted {count} folders to lowercase"
 msgstr "{count} फ़ोल्डरों को सफलतापूर्वक लोअरकेस में बदला गया"
 
-#: folderTools.py:2020
+#: folderTools.py:2027
 msgid "Successfully converted {count} folders to title case"
 msgstr "{count} फ़ोल्डरों को सफलतापूर्वक टाइटल केस में बदला गया"
 
-#: folderTools.py:2005
+#: folderTools.py:2012
 msgid "Successfully converted {count} folders to uppercase"
 msgstr "{count} फ़ोल्डरों को सफलतापूर्वक अपरकेस में बदला गया"
 
-#: folderTools.py:412
+#: folderTools.py:413
 msgid "Successfully created 1 folder"
 msgstr "1 फ़ोल्डर सफलतापूर्वक बनाया गया"
 
-#: folderTools.py:410
+#: folderTools.py:411
 msgid "Successfully created main folder only"
 msgstr "मुख्य फ़ोल्डर केवल सफलतापूर्वक बनाया गया"
 
-#: folderTools.py:414
+#: folderTools.py:415
 msgid "Successfully created {count} of {total} folders"
 msgstr "{total} में से {count} फ़ोल्डर सफलतापूर्वक बनाए गए"
 
-#: folderTools.py:808
-#: folderTools.py:858
+#: folderTools.py:809
+#: folderTools.py:859
 msgid "Successfully created {} folders in '{}'"
 msgstr "'{}' में सफलतापूर्व {} फ़ोल्डर बनाए गए"
 
-#: batchRenameManager.py:248
+#: batchRenameManager.py:269
 msgid "Successfully renamed {0} files"
 msgstr "{0} फ़ाइलें सफलतापूर्वक नाम बदली गईं"
 
@@ -1980,31 +2087,31 @@ msgstr "{0} फ़ाइलें सफलतापूर्वक नाम �
 msgid "Successfully {0} {1} items."
 msgstr "{0} {1} आइटम सफलतापूर्वक किए गए।"
 
-#: contextMenu.py:827
+#: contextMenu.py:888
 msgid "TB"
 msgstr "टीबी"
 
-#: contextMenu.py:446
+#: contextMenu.py:475
 msgid "TXT to Folder"
 msgstr "टीएक्सटी से फ़ोल्डर"
 
-#: batchRenameManager.py:60
+#: batchRenameManager.py:61
 msgid "Tag pattern ([C] counter, [D] date, [N] name, [E] extension)"
 msgstr "टैग पैटर्न ([C] काउंटर, [D] दिनांक, [N] नाम, [E] एक्सटेंशन)"
 
-#: batchRenameManager.py:80
+#: batchRenameManager.py:81
 msgid "Tag pattern (e.g. [N]_[C].[E]):"
 msgstr "टैग पैटर्न (उदा. [N]_[C].[E]):"
 
-#: batchRenameManager.py:67
+#: batchRenameManager.py:68
 msgid "Text to find:"
 msgstr "खोजने के लिए पाठ:"
 
-#: folderTools.py:1193
+#: folderTools.py:1194
 msgid "The focused item has no file extension"
 msgstr "फ़ोकस किए गए आइटम का कोई फ़ाइल एक्सटेंशन नहीं है"
 
-#: robocopyManager.py:542
+#: robocopyManager.py:619
 msgid ""
 "The following {n} item(s) could not be copied:\n"
 "\n"
@@ -2014,7 +2121,7 @@ msgstr ""
 "\n"
 "{items}"
 
-#: freezeManager.py:1119
+#: freezeManager.py:1139
 msgid "The freezer is empty"
 msgstr "फ़्रीज़र खाली है"
 
@@ -2030,11 +2137,19 @@ msgstr "इस फ़ोल्डर को ISO में परिवर्त�
 msgid "This folder no longer exists: {0}"
 msgstr "यह फ़ोल्डर अब मौजूद नहीं है: {0}"
 
-#: contextMenu.py:437
+#: progressDialog.py:158
+msgid "Time elapsed: {value}"
+msgstr "बीता हुआ समय: {value}"
+
+#: progressDialog.py:159
+msgid "Time remaining: {value}"
+msgstr "शेष समय: {value}"
+
+#: contextMenu.py:466
 msgid "Title Case"
 msgstr "टाइटल केस"
 
-#: contextMenu.py:846
+#: contextMenu.py:907
 msgid "Today"
 msgstr "आज"
 
@@ -2042,7 +2157,7 @@ msgstr "आज"
 msgid "Top level only"
 msgstr "केवल शीर्ष स्तर"
 
-#: contextMenu.py:986
+#: contextMenu.py:1047
 msgid "Total capacity: {0}"
 msgstr "कुल क्षमता: {0}"
 
@@ -2050,134 +2165,138 @@ msgstr "कुल क्षमता: {0}"
 msgid "Total file size is too large to copy content"
 msgstr "सामग्री कॉपी करने के लिए कुल फ़ाइल का आकार बहुत बड़ा है"
 
+#: robocopyManager.py:428
+msgid "Transfer progress"
+msgstr "स्थानांतरण प्रगति"
+
 #: createFile.py:215
 msgid "Unable to get current directory after multiple attempts"
 msgstr "कई कोशिशों के बाद भी वर्तमान निर्देशिका प्राप्त करने में असमर्थ"
 
 #: fileOperations.py:1373
-#: xPlorer_engine.py:878
+#: xPlorer_engine.py:880
 msgid "Unable to get current path"
 msgstr "वर्तमान पथ प्राप्त करने में असमर्थ"
 
-#: folderTools.py:1132
-#: folderTools.py:1484
+#: folderTools.py:1133
+#: folderTools.py:1485
 msgid "Unable to get folder view"
 msgstr "फ़ोल्डर दृश्य प्राप्त करने में असमर्थ"
 
-#: batchRenameManager.py:386
+#: batchRenameManager.py:407
 msgid "Unable to read the last rename operation"
 msgstr "अंतिम नाम बदलने के ऑपरेशन को पढ़ने में असमर्थ"
 
-#: batchRenameManager.py:419
+#: batchRenameManager.py:440
 msgid "Undid rename of {0} files"
 msgstr "{0} फ़ाइलों का नाम बदलना पूर्ववत् किया गया"
 
-#: batchRenameManager.py:103
-#: contextMenu.py:396
+#: batchRenameManager.py:104
+#: contextMenu.py:425
 msgid "Undo Last Rename"
 msgstr "अंतिम नाम बदलना पूर्ववत् करें"
 
-#: freezeManager.py:729
-#: freezeManager.py:1081
+#: freezeManager.py:749
+#: freezeManager.py:1101
 msgid "Unfreeze"
 msgstr "अनफ़्रीज़ करें"
 
-#: freezeManager.py:647
+#: freezeManager.py:648
 msgid "Unfreeze &all"
 msgstr "सभी अनफ़्रीज़ करें (&a)"
 
-#: contextMenu.py:425
+#: contextMenu.py:454
 msgid "Unfreeze Selected"
 msgstr "चयनित अनफ़्रीज़ करें"
 
-#: freezeManager.py:711
+#: freezeManager.py:731
 msgid "Unfreeze all"
 msgstr "सभी अनफ़्रीज़ करें"
 
-#: freezeManager.py:730
+#: freezeManager.py:750
 msgid "Unfreeze all files and folders"
 msgstr "सभी फ़ाइलों और फ़ोल्डरों को अनफ़्रीज़ करें"
 
-#: freezeManager.py:710
+#: freezeManager.py:730
 msgid "Unfreeze all {count} items?"
 msgstr "क्या सभी {count} आइटम अनफ़्रीज़ करें?"
 
-#: freezeManager.py:723
+#: freezeManager.py:743
 msgid "Unfreeze all, {count} items"
 msgstr "सभी अनफ़्रीज़ करें, {count} आइटम"
 
-#: freezeManager.py:701
-#: freezeManager.py:1083
+#: freezeManager.py:721
+#: freezeManager.py:1103
 msgid "Unfreeze, {count} items"
 msgstr "अनफ्रीज, {count} आइटम्स"
 
-#: contextMenu.py:230
+#: contextMenu.py:232
 msgid "Unpin"
 msgstr "पिन हटाएं"
 
-#: workspaceManager.py:323
+#: workspaceManager.py:359
 msgid "Unpin from Top"
 msgstr "टॉप से अनपिन करें"
 
-#: contextMenu.py:259
+#: contextMenu.py:261
 msgid "Unpinned"
 msgstr "पिन हटाया गया"
 
-#: workspaceManager.py:341
+#: workspaceManager.py:377
 msgid "Unpinned: {0}"
 msgstr "अनपिन किया गया: {0}"
 
-#: contextMenu.py:433
+#: contextMenu.py:462
 msgid "Uppercase"
 msgstr "अपरकेस"
 
-#: batchRenameManager.py:77
+#: batchRenameManager.py:78
 msgid "Use regular expressions (regex)"
 msgstr "रेगुलर एक्सप्रेसन्स (रेगेक्स) का उपयोग करें"
 
-#: contextMenu.py:985
+#: contextMenu.py:1046
 msgid "Used space: {0}"
 msgstr "इस्तेमाल की गई जगह: {0}"
 
-#: folderTools.py:1565
+#: folderTools.py:1566
 msgid "Wildcard"
 msgstr "वाइल्डकार्ड"
 
-#: contextMenu.py:520
-#: workspaceManager.py:255
+#: contextMenu.py:551
+#: workspaceManager.py:291
 msgid "Workspace Manager"
 msgstr "वर्कस्पेस मैनेजर"
 
-#: workspaceManager.py:395
+#: workspaceManager.py:431
 msgid "Workspace deleted: {0}"
 msgstr "वर्कस्पेस हटाया गया: {0}"
 
-#: workspaceManager.py:210
-#: xPlorer_engine.py:1147
+#: workspaceManager.py:246
+#: xPlorer_engine.py:1128
 msgid "Workspace manager not available"
 msgstr "वर्कस्पेस मैनेजर उपलब्ध नहीं है"
 
-#: workspaceManager.py:81
+#: workspaceManager.py:117
 msgid "Workspace name:"
 msgstr "वर्कस्पेस का नाम:"
 
-#: workspaceManager.py:545
+#: workspaceManager.py:581
 msgid "Workspace not found: {0}"
 msgstr "वर्कस्पेस नहीं मिला: {0}"
 
-#: workspaceManager.py:736
+#: workspaceManager.py:839
 msgid "Workspace saved: {0}"
 msgstr "वर्कस्पेस सहेजा गया: {0}"
 
-#: workspaceManager.py:384
+#: workspaceManager.py:420
 msgid "Workspace updated: {0}"
 msgstr "वर्कस्पेस अपडेट किया गया: {0}"
 
-#: xPlorer_engine.py:1155
+#: xPlorer_engine.py:1136
 msgid "Workspace: Open menu (single tap), add selected folder or save current as workspace (double tap), or edit saved workspaces (triple tap)"
 msgstr "वर्कस्पेस: मेनू खोलें (एक बार टैप करें), चयनित फ़ोल्डर जोड़ें या वर्तमान को वर्कस्पेस के रूप में सहेजें (दो बार टैप करें), या सहेजे गए वर्कस्पेस को संपादित करें (तीन बार टैप करें)"
 
-#: contextMenu.py:848
+#: contextMenu.py:909
 msgid "Yesterday"
 msgstr "कल"
 
@@ -2190,11 +2309,11 @@ msgstr "ज़िप"
 msgid "Zipped {0} items from the basket"
 msgstr "बास्केट से {0} आइटम ज़िप किए गए"
 
-#: contextMenu.py:827
+#: contextMenu.py:888
 msgid "bytes"
 msgstr "बाइट्स"
 
-#: compressionManager.py:124
+#: compressionManager.py:175
 msgid "compression failed"
 msgstr "संपीड़न विफल रहा"
 
@@ -2202,15 +2321,15 @@ msgstr "संपीड़न विफल रहा"
 msgid "copied"
 msgstr "कॉपी किया गया"
 
-#: contextMenu.py:508
+#: contextMenu.py:537
 msgid "copy"
 msgstr "प्रतिलिपि बनाएँ"
 
-#: robocopyManager.py:276
-msgid "estimating time remaining"
-msgstr "शेष समय का अनुमान लगाया जा रहा है"
+#: contextMenu.py:543
+msgid "copy again"
+msgstr "दोबारा कॉपी करें"
 
-#: contextMenu.py:855
+#: contextMenu.py:916
 msgid "less than a minute ago"
 msgstr "एक मिनट से भी कम समय पहले"
 
@@ -2222,7 +2341,7 @@ msgstr "अधिकतम"
 msgid "mirror copied"
 msgstr "मिरर कॉपी किया गया"
 
-#: contextMenu.py:510
+#: contextMenu.py:539
 msgid "move"
 msgstr "ले जाएँ"
 
@@ -2242,24 +2361,24 @@ msgstr "नई फ़ाइल_{index}"
 msgid "no access"
 msgstr "कोई पहुँच नहीं"
 
-#: folderTools.py:1723
+#: folderTools.py:1727
 msgid "not select {name}"
 msgstr "{name} चयनित नहीं है"
 
-#: contextMenu.py:512
+#: contextMenu.py:541
 msgid "paste"
 msgstr "पेस्ट करें"
 
-#: folderTools.py:1723
+#: folderTools.py:1727
 msgid "select {name}"
 msgstr "{name} चयनित करें"
 
-#: contextMenu.py:469
+#: contextMenu.py:498
 msgid "unCompress zip"
 msgstr "ज़िप अनकंप्रेस करें"
 
-#: contextMenu.py:91
-#: contextMenu.py:105
+#: contextMenu.py:93
+#: contextMenu.py:107
 msgid "unavailable"
 msgstr "अनुपलब्ध"
 
@@ -2268,21 +2387,21 @@ msgid "unknown date"
 msgstr "अज्ञात दिनांक"
 
 #: xPlorer_engine.py:313
-#: xPlorer_engine.py:901
-#: xPlorer_engine.py:924
-#: xPlorer_engine.py:940
-#: xPlorer_engine.py:972
-#: xPlorer_engine.py:997
-#: xPlorer_engine.py:1038
-#: xPlorer_engine.py:1080
-#: xPlorer_engine.py:1106
-#: xPlorer_engine.py:1128
-#: xPlorer_engine.py:1156
-#: xPlorer_engine.py:1424
+#: xPlorer_engine.py:902
+#: xPlorer_engine.py:921
+#: xPlorer_engine.py:937
+#: xPlorer_engine.py:965
+#: xPlorer_engine.py:986
+#: xPlorer_engine.py:1027
+#: xPlorer_engine.py:1065
+#: xPlorer_engine.py:1087
+#: xPlorer_engine.py:1109
+#: xPlorer_engine.py:1137
+#: xPlorer_engine.py:1418
 msgid "xPlorer"
 msgstr "एक्सप्लोरर"
 
-#: contextMenu.py:537
+#: contextMenu.py:568
 msgid "xPlorer Settings"
 msgstr "एक्सप्लोरर सेटिंग्स"
 
@@ -2290,7 +2409,7 @@ msgstr "एक्सप्लोरर सेटिंग्स"
 msgid "zipped"
 msgstr "ज़िप किया गया"
 
-#: contextMenu.py:285
+#: contextMenu.py:288
 msgid "{0} (pinned)"
 msgstr "{0} (पिन किया गया)"
 
@@ -2321,11 +2440,11 @@ msgstr "{0} फ़ाइलें मिलीं"
 msgid "{0} folders"
 msgstr "{0} फ़ोल्डर"
 
-#: contextMenu.py:865
+#: contextMenu.py:926
 msgid "{0} hour ago"
 msgstr "{0} घंटा पहले"
 
-#: contextMenu.py:866
+#: contextMenu.py:927
 msgid "{0} hours ago"
 msgstr "{0} घंटे पहले"
 
@@ -2334,31 +2453,35 @@ msgstr "{0} घंटे पहले"
 msgid "{0} matches found"
 msgstr "{0} मिलान मिले"
 
-#: contextMenu.py:859
+#: contextMenu.py:920
 msgid "{0} minute ago"
 msgstr "{0} मिनट पहले"
 
-#: contextMenu.py:860
+#: contextMenu.py:921
 msgid "{0} minutes ago"
 msgstr "{0} मिनट पहले"
 
-#: robocopyManager.py:530
+#: robocopyManager.py:409
+msgid "{action} {idx} of {total}: {name}"
+msgstr "{action} {idx}/{total}: {name}"
+
+#: robocopyManager.py:607
 msgid "{action} {n} item(s) to {dest}"
 msgstr "{action} {n} आइटम को {dest} पर"
 
-#: robocopyManager.py:518
+#: robocopyManager.py:593
 msgid "{action} {n} item(s) to {dest} ({failed} failed)"
 msgstr "{action} {n} आइटम को {dest} पर ({failed} विफल)"
 
-#: contextMenu.py:788
+#: contextMenu.py:849
 msgid "{count} files could not be changed"
 msgstr "{count} फ़ाइलों को बदला नहीं जा सका"
 
-#: freezeManager.py:460
+#: freezeManager.py:461
 msgid "{count} files could not be made read-only"
 msgstr "{count} फ़ाइलों को रीड-ओनली नहीं बनाया जा सका"
 
-#: freezeManager.py:472
+#: freezeManager.py:473
 msgid "{count} files could not be made writable again"
 msgstr "{count} फ़ाइलों को दोबारा लिखने योग्य नहीं बनाया जा सका"
 
@@ -2370,11 +2493,11 @@ msgstr "{count} फ़ाइलें पढ़ी नहीं जा सकी
 msgid "{count} files created"
 msgstr "{count} फ़ाइलें बनाई गईं"
 
-#: workspaceManager.py:167
+#: workspaceManager.py:203
 msgid "{count} folders in the list"
 msgstr "{count} फ़ोल्डर सूची में"
 
-#: freezeManager.py:628
+#: freezeManager.py:629
 msgid "{count} frozen items. {result}"
 msgstr "{count} फ़्रोज़न आइटम। {result}"
 
@@ -2382,39 +2505,31 @@ msgstr "{count} फ़्रोज़न आइटम। {result}"
 msgid "{count} items {size}"
 msgstr "{count} आइटम {size}"
 
-#: folderTools.py:1661
+#: folderTools.py:1665
 msgid "{count} matches"
 msgstr "{count} मिलान"
 
-#: freezeManager.py:1050
+#: freezeManager.py:1070
 msgid "{count} system locations skipped"
 msgstr "{count} सिस्टम स्थान छोड़े गए"
 
-#: robocopyManager.py:281
-msgid "{h}h {m}m remaining"
-msgstr "{h}घंटा {m}मिनट शेष"
-
-#: freezeManager.py:673
+#: freezeManager.py:674
 msgid "{label}, not found"
 msgstr "{label}, नहीं मिला"
 
-#: freezeManager.py:675
+#: freezeManager.py:676
 msgid "{label}, replaced by another item"
 msgstr "{label}, किसी अन्य आइटम द्वारा प्रतिस्थापित"
 
-#: robocopyManager.py:283
-msgid "{m}m {s}s remaining"
-msgstr "{m} मिनट {s} सेकंड शेष"
-
-#: workspaceManager.py:297
+#: workspaceManager.py:333
 msgid "{name} (pinned)"
 msgstr "{name} (पिन किया गया)"
 
-#: freezeManager.py:1043
+#: freezeManager.py:1063
 msgid "{name} is a system location and cannot be frozen"
 msgstr "{name} एक सिस्टम लोकेशन है और इसे फ्रीज नहीं किया जा सकता"
 
-#: freezeManager.py:626
+#: freezeManager.py:627
 msgid "{name} is frozen. {result}"
 msgstr "{name} फ्रीज है। {result}"
 
@@ -2434,22 +2549,14 @@ msgstr ""
 msgid "{name}, folder"
 msgstr "{name}, फ़ोल्डर"
 
-#: freezeManager.py:669
+#: freezeManager.py:670
 msgid "{name}, {kind}, in {location}"
 msgstr "{name}, {kind}, {location} में"
 
-#: robocopyManager.py:345
-msgid "{pct}% - item {idx}/{total}: {name}"
-msgstr "{pct}% - आइटम {idx}/{total}: {name}"
-
-#: folderTools.py:185
+#: folderTools.py:186
 msgid "{subfolders} subfolders and {files} files"
 msgstr "{subfolders} उपफ़ोल्डर और {files} फ़ाइलें"
 
-#: contextMenu.py:642
+#: contextMenu.py:673
 msgid "{subfolders} subfolders, {files} files"
 msgstr "{subfolders} उपफ़ोल्डर, {files} फ़ाइलें"
-
-#: robocopyManager.py:284
-msgid "{s}s remaining"
-msgstr "{s} सेकंड शेष"

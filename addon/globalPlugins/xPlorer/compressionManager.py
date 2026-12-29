@@ -16,6 +16,7 @@ import winUser
 import time
 import core
 from .folderTools import loadConfig
+from .progressDialog import TransferProgressDialog, setProcessSuspended
 
 addonHandler.initTranslation()
 
@@ -31,11 +32,15 @@ class CompressionManager:
 		self.compressThread = None
 		self.unzipThread = None
 		self.cancelled = False
+		self._pauseEvent = Event()
+		self._pauseEvent.set()
+		self._activeProcess = None
+		self._builtInRunning = False
 
 	def cleanup(self):
 		if self.progressDialog:
 			try:
-				self.progressDialog.Destroy()
+				self.progressDialog.closeDialog()
 			except (RuntimeError, AttributeError):
 				pass
 		if self.compressThread and self.compressThread.is_alive():
@@ -43,19 +48,92 @@ class CompressionManager:
 		if self.unzipThread and self.unzipThread.is_alive():
 			self.unzipThread.join(timeout=1.0)
 
+	def _resetCompressionState(self):
+		self.cancelled = False
+		self._pauseEvent.set()
+		self._activeProcess = None
+
 	def _updateProgress(self, percent, message):
-		if self.progressDialog:
-			def do_update():
-				if self.progressDialog:
-					cont, _ignore = self.progressDialog.Update(percent, message)
-					if percent % 10 == 0:
-						tones.beep(800 + percent * 2, 50)
-					if not cont:
-						self.cancelled = True
-			wx.CallAfter(do_update)
+		dialog = self.progressDialog
+		if not dialog:
+			return
+		def do_update():
+			if self.progressDialog is dialog:
+				dialog.setProgress(percent, message)
+		wx.CallAfter(do_update)
+
+	def _setCompressionPaused(self, paused):
+		process = self._activeProcess
+		if process is not None and process.poll() is None:
+			try:
+				return setProcessSuspended(process, paused)
+			except (OSError, AttributeError) as e:
+				log.error(f"xPlorer: could not suspend 7-Zip: {e}")
+				return False
+		if self._builtInRunning:
+			if paused:
+				self._pauseEvent.clear()
+			else:
+				self._pauseEvent.set()
+			return True
+		return False
+
+	def _cancelCompression(self):
+		self.cancelled = True
+		self._pauseEvent.set()
+		process = self._activeProcess
+		if process is not None and process.poll() is None:
+			try:
+				setProcessSuspended(process, False)
+				process.terminate()
+			except (OSError, AttributeError) as e:
+				log.debugWarning(f"xPlorer: could not stop 7-Zip: {e}")
+
+	def _isSingleFilledFolder(self, selectedItems):
+		# One selected folder is zipped by its contents, so extracting "name.zip"
+		# into "name\\" gives name\\file and not name\\name\\file.
+		if len(selectedItems) != 1 or not os.path.isdir(selectedItems[0]):
+			return False
+		try:
+			return bool(os.listdir(selectedItems[0]))
+		except OSError:
+			return False
+
+	def _runSevenZip(self, cmd):
+		process = subprocess.Popen(
+			cmd, stdout=subprocess.PIPE, stderr=subprocess.STDOUT, universal_newlines=True,
+			creationflags=subprocess.CREATE_NO_WINDOW
+		)
+		self._activeProcess = process
+		lastPercent = 0
+		msg = _("Compressing")
+		while True:
+			if self.cancelled:
+				process.terminate()
+				break
+			try:
+				line = process.stdout.readline()
+			except (OSError, ValueError) as e:
+				log.error(f"Error reading stdout: {e}")
+				break
+			if not line:
+				break
+			if "%" not in line:
+				continue
+			try:
+				percent = int(line.split("%")[0].strip())
+			except ValueError:
+				continue
+			if percent > lastPercent:
+				lastPercent = percent
+				self._updateProgress(lastPercent, msg)
+		try:
+			return process.wait()
+		finally:
+			self._activeProcess = None
 
 	def _compressInBackground(self, sevenZipPath, selectedItems, callback):
-		self.cancelled = False
+		self._resetCompressionState()
 		try:
 			if len(selectedItems) == 1:
 				sourcePath = selectedItems[0]
@@ -76,45 +154,18 @@ class CompressionManager:
 				zipPath = f"{name} ({counter}){ext}"
 				counter += 1
 
-			cmd = [sevenZipPath, "a", "-tzip", zipPath]
-			cmd.extend(selectedItems)
+			targetArgs = [zipPath]
+			if self._isSingleFilledFolder(selectedItems):
+				targetArgs.append(os.path.join(selectedItems[0], "*"))
+			else:
+				targetArgs.extend(selectedItems)
 
-			process = subprocess.Popen(cmd, stdout=subprocess.PIPE, stderr=subprocess.STDOUT, universal_newlines=True, creationflags=subprocess.CREATE_NO_WINDOW)
-
-			last_percent = 0
-			msg = _("Compressing...")
-			start_time = time.time()
-
-			while True:
-				if self.cancelled:
-					process.terminate()
-					break
-				if time.time() - start_time > 30:
-					try:
-						process.terminate()
-						log.warning("Compression timeout after 30 seconds")
-						callback(False, _("Compression timed out"))
-						return
-					except (OSError, AttributeError):
-						pass
-				try:
-					line = process.stdout.readline()
-					if not line:
-						break
-					if '%' in line:
-						try:
-							percent_str = line.split('%')[0].strip()
-							percent = int(percent_str)
-							if percent > last_percent:
-								last_percent = percent
-								self._updateProgress(percent, f"{msg} {percent}%")
-						except ValueError:
-							pass
-				except Exception as e:
-					log.error(f"Error reading stdout: {e}")
-					break
-
-			return_code = process.poll()
+			# -bsp1 makes 7-Zip report progress through a pipe; without it newer
+			# versions print no percentages and the dialog never advances.
+			return_code = self._runSevenZip([sevenZipPath, "a", "-tzip", "-bsp1"] + targetArgs)
+			if return_code == 7 and not self.cancelled:
+				log.debug("xPlorer: 7-Zip rejected -bsp1, compressing without a progress switch")
+				return_code = self._runSevenZip([sevenZipPath, "a", "-tzip"] + targetArgs)
 
 			if self.cancelled:
 				callback(False, _("Compression cancelled"))
@@ -144,15 +195,19 @@ class CompressionManager:
 		def destroy_dialog():
 			if self.progressDialog:
 				try:
-					self.progressDialog.Destroy()
+					self.progressDialog.closeDialog()
 				except (RuntimeError, AttributeError):
 					pass
 				self.progressDialog = None
+			core.callLater(300, ui.message, message)
 		wx.CallAfter(destroy_dialog)
 
 	def compressZip(self):
 		focus = api.getFocusObject()
 		if not focus or focus.appModule.appName != "explorer":
+			return
+		if self.progressDialog and self.compressThread and self.compressThread.is_alive():
+			ui.message(_("Compression is already running"))
 			return
 
 		def handleSelection(selectedItems, _hwnd):
@@ -165,19 +220,16 @@ class CompressionManager:
 				self.plugin.lastExplorerHwnd = api.getForegroundObject().windowHandle
 
 				sevenZipPath = self._find7zip()
-				style = wx.PD_APP_MODAL | wx.PD_CAN_ABORT | wx.PD_ELAPSED_TIME | wx.PD_REMAINING_TIME | wx.STAY_ON_TOP
-
 				def show_and_start():
 					try:
-						self.progressDialog = wx.ProgressDialog(
-							_("Compressing files"),
-							_("Starting..."),
-							maximum=100,
-							parent=gui.mainFrame,
-							style=style
+						self.progressDialog = TransferProgressDialog(
+							gui.mainFrame, self._setCompressionPaused, self._cancelCompression,
+							title=_("Compressing files"), groupLabel=_("Compression progress"),
+							activeStatus=_("Compressing")
 						)
+						self.progressDialog.Show()
 						self.progressDialog.Raise()
-						wx.CallAfter(self.progressDialog.SetFocus)
+						wx.CallAfter(self.progressDialog.focusFirstField)
 						wx.CallAfter(ui.message, _("Compressing files"))
 
 						if sevenZipPath:
@@ -200,7 +252,7 @@ class CompressionManager:
 						log.error(f"Compression start failed: {e}")
 						ui.message(_("Failed to start compression"))
 						if self.progressDialog:
-							self.progressDialog.Destroy()
+							self.progressDialog.closeDialog()
 							self.progressDialog = None
 
 				wx.CallAfter(show_and_start)
@@ -211,12 +263,11 @@ class CompressionManager:
 		self.plugin._getSelectedItemsAsync(handleSelection)
 
 	def _find7zip(self):
-		paths = [
-			os.path.join(os.environ.get("ProgramFiles", "C:\\Program Files"), "7-Zip", "7z.exe"),
-			os.path.join(os.environ.get("ProgramFiles(x86)", "C:\\Program Files (x86)"), "7-Zip", "7z.exe"),
-			os.path.join(os.environ.get("ProgramW6432", "C:\\Program Files"), "7-Zip", "7z.exe"),
-		]
-		for path in paths:
+		for variable in ("ProgramFiles", "ProgramFiles(x86)", "ProgramW6432"):
+			baseDir = os.environ.get(variable)
+			if not baseDir:
+				continue
+			path = os.path.join(baseDir, "7-Zip", "7z.exe")
 			if os.path.exists(path):
 				return path
 		return None
@@ -240,7 +291,8 @@ class CompressionManager:
 		return total
 
 	def _compressWithBuiltIn(self, selectedItems, callback):
-		self.cancelled = False
+		self._resetCompressionState()
+		self._builtInRunning = True
 		try:
 			if len(selectedItems) == 1:
 				sourcePath = selectedItems[0]
@@ -263,9 +315,11 @@ class CompressionManager:
 
 			total_size = self._getTotalSize(selectedItems)
 			current_size = 0
+			flattenFolder = self._isSingleFilledFolder(selectedItems)
 
 			with zipfile.ZipFile(zipPath, 'w', zipfile.ZIP_DEFLATED) as zipf:
 				for item in selectedItems:
+					self._pauseEvent.wait()
 					if self.cancelled:
 						break
 					arcname = os.path.basename(item)
@@ -274,21 +328,22 @@ class CompressionManager:
 						zipf.write(item, arcname)
 						current_size += size
 						percent = int(current_size * 100 / total_size) if total_size > 0 else 0
-						self._updateProgress(percent, _("Compressing: {percent}%").format(percent=percent))
+						self._updateProgress(percent, _("Compressing"))
 					elif os.path.isdir(item):
-						for root, _, files in os.walk(item):
+						for root, _dirs, files in os.walk(item):
 							if self.cancelled:
 								break
 							for file in files:
+								self._pauseEvent.wait()
 								if self.cancelled:
 									break
 								file_path = os.path.join(root, file)
-								relative_path = os.path.relpath(file_path, os.path.dirname(item))
+								relative_path = os.path.relpath(file_path, item if flattenFolder else os.path.dirname(item))
 								size = os.path.getsize(file_path)
-								zipf.write(file_path, os.path.join(arcname, relative_path))
+								zipf.write(file_path, relative_path)
 								current_size += size
 								percent = int(current_size * 100 / total_size) if total_size > 0 else 0
-								self._updateProgress(percent, _("Compressing: {percent}%").format(percent=percent))
+								self._updateProgress(percent, _("Compressing"))
 
 			if self.cancelled:
 				if os.path.exists(zipPath):
@@ -300,6 +355,8 @@ class CompressionManager:
 		except Exception as e:
 			log.error(f"Built-in compression failed: {e}")
 			callback(False, _("Built-in compression failed: {error}").format(error=str(e)))
+		finally:
+			self._builtInRunning = False
 
 	def _isArchiveFile(self, path):
 		if os.path.splitext(path)[1].lower() in ARCHIVE_EXTENSIONS:
@@ -493,14 +550,16 @@ class CompressionManager:
 					usedFolders.setdefault(parentDir.casefold(), set())
 				)
 				targetDir = os.path.join(parentDir, folderName + "\\")
+				targetExistedBefore = os.path.exists(targetDir)
 				if self._extractOne(archivePath, targetDir, announce=False):
 					succeeded += 1
 				else:
 					failedNames.append(os.path.basename(archivePath))
-					try:
-						os.rmdir(targetDir)
-					except OSError:
-						pass
+					if not targetExistedBefore:
+						try:
+							os.rmdir(targetDir)
+						except OSError:
+							pass
 				wx.CallAfter(tones.beep, 700, 60)
 			total = len(archivePaths)
 			if not failedNames:

@@ -147,3 +147,44 @@ def launchExplorer(arguments):
 		if maximizeWanted:
 			_cancelPendingLaunch()
 		raise
+
+
+_SW_RESTORE = 9
+_SWP_NOSIZE = 0x0001
+_SWP_NOMOVE = 0x0002
+_SWP_SHOWWINDOW = 0x0040
+_HWND_TOPMOST = -1
+_HWND_NOTOPMOST = -2
+_VK_MENU = 0x12
+_KEYEVENTF_KEYUP = 0x0002
+
+_frontUser32 = ctypes.WinDLL("user32")
+_frontUser32.IsWindow.argtypes = [wintypes.HWND]
+_frontUser32.IsIconic.argtypes = [wintypes.HWND]
+_frontUser32.ShowWindow.argtypes = [wintypes.HWND, ctypes.c_int]
+_frontUser32.SetForegroundWindow.argtypes = [wintypes.HWND]
+_frontUser32.SetWindowPos.argtypes = [
+	wintypes.HWND, wintypes.HWND, ctypes.c_int, ctypes.c_int, ctypes.c_int, ctypes.c_int, wintypes.UINT,
+]
+
+
+def forceForegroundWindow(hwnd):
+	if not hwnd or not _frontUser32.IsWindow(hwnd):
+		return False
+	# A synthesized Alt tap satisfies Windows' foreground-lock heuristic, which
+	# otherwise silently ignores SetForegroundWindow from a background thread.
+	_frontUser32.keybd_event(_VK_MENU, 0, 0, 0)
+	_frontUser32.keybd_event(_VK_MENU, 0, _KEYEVENTF_KEYUP, 0)
+	return bool(_frontUser32.SetForegroundWindow(hwnd))
+
+
+def bringWindowToFront(hwnd):
+	if not hwnd or not _frontUser32.IsWindow(hwnd):
+		return
+	if _frontUser32.IsIconic(hwnd):
+		_frontUser32.ShowWindow(hwnd, _SW_RESTORE)
+	# Toggling topmost raises the window in z-order even when it may not
+	# take the foreground, so a window can never stay hidden behind others.
+	flags = _SWP_NOMOVE | _SWP_NOSIZE | _SWP_SHOWWINDOW
+	_frontUser32.SetWindowPos(hwnd, _HWND_TOPMOST, 0, 0, 0, 0, flags)
+	_frontUser32.SetWindowPos(hwnd, _HWND_NOTOPMOST, 0, 0, 0, 0, flags)

@@ -2,6 +2,7 @@
 
 import os
 import json
+import ctypes
 import stat
 import time
 import threading
@@ -639,7 +640,7 @@ class FreezerDialog(wx.Dialog):
 		mainSizer = wx.BoxSizer(wx.VERTICAL)
 		listLabel = wx.StaticText(self, label=_("&Frozen items:"))
 		mainSizer.Add(listLabel, 0, wx.LEFT | wx.RIGHT | wx.TOP, 10)
-		self._list = wx.ListBox(self, style=wx.LB_EXTENDED, size=(560, 280), name=_("Frozen items"))
+		self._list = wx.ListBox(self, style=wx.LB_MULTIPLE, size=(560, 280), name=_("Frozen items"))
 		mainSizer.Add(self._list, 1, wx.ALL | wx.EXPAND, 10)
 
 		buttonSizer = wx.BoxSizer(wx.HORIZONTAL)
@@ -676,21 +677,40 @@ class FreezerDialog(wx.Dialog):
 			labels.append(label)
 		self._list.Set(labels)
 		if labels:
-			self._list.SetSelection(min(selectIndex, len(labels) - 1))
+			self._setCaretIndex(min(selectIndex, len(labels) - 1))
 		self.SetTitle(_("Freezer - {count} frozen items").format(count=len(labels)))
 		hasItems = bool(labels)
 		self._unfreezeButton.Enable(hasItems)
 		self._unfreezeAllButton.Enable(hasItems)
 
+	_LB_SETCARETINDEX = 0x019E
+	_LB_GETCARETINDEX = 0x019F
+
+	def _setCaretIndex(self, index):
+		# Moves the focus rectangle without selecting: programmatic selection on a
+		# multi-select listbox is not used here.
+		ctypes.windll.user32.SendMessageW(self._list.GetHandle(), self._LB_SETCARETINDEX, index, 0)
+
+	def _selectedIndexes(self):
+		# Items ticked with Space; when none are, the item under the caret counts,
+		# so arrowing to an item and pressing Unfreeze selected acts on it.
+		indexes = [index for index in self._list.GetSelections() if index < len(self._entries)]
+		if indexes or not self._list.GetCount():
+			return indexes
+		caretIndex = ctypes.windll.user32.SendMessageW(self._list.GetHandle(), self._LB_GETCARETINDEX, 0, 0)
+		if 0 <= caretIndex < len(self._entries):
+			return [caretIndex]
+		return []
+
 	def _selectedPaths(self):
-		return [self._entries[index]["path"] for index in self._list.GetSelections() if index < len(self._entries)]
+		return [self._entries[index]["path"] for index in self._selectedIndexes()]
 
 	def _onUnfreezeSelected(self, event):
 		paths = self._selectedPaths()
 		if not paths:
 			ui.message(_("No item selected"))
 			return
-		firstIndex = min(self._list.GetSelections())
+		firstIndex = min(self._selectedIndexes())
 		removedEntries, saveOk = _store.remove(paths)
 		restoreAsync(removedEntries)
 		self.refresh(firstIndex)

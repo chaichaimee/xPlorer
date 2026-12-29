@@ -370,6 +370,7 @@ class GlobalPlugin(globalPluginHandler.GlobalPlugin):
 			self._freezeTapState = GestureDoubleTapHandler(_double_tap_threshold)
 			self._releasingGesture = None
 			inputCore.decide_executeGesture.register(self._decideFreezeGesture)
+			inputCore.decide_executeGesture.register(self._noteNavigationGesture)
 
 			# Multi-select: while active, Ctrl is genuinely held down at the
 			# OS level so the user's own unmodified arrow/space/enter/
@@ -399,6 +400,7 @@ class GlobalPlugin(globalPluginHandler.GlobalPlugin):
 		update.stop()
 		log.debug("xPlorer GlobalPlugin.terminate starting")
 		inputCore.decide_executeGesture.unregister(self._decideFreezeGesture)
+		inputCore.decide_executeGesture.unregister(self._noteNavigationGesture)
 		try:
 			super().terminate()
 			gui.settingsDialogs.NVDASettingsDialog.categoryClasses.remove(xPlorerSettingsPanel)
@@ -878,28 +880,27 @@ class GlobalPlugin(globalPluginHandler.GlobalPlugin):
 				ui.message(_("Unable to get current path"))
 		self._getCurrentPathDeferred(do_copy, 200)
 
-	def _handleNonExplorerGesture(self, gesture):
-		try:
-			display_name = gesture.displayName
-			if ":" in display_name:
-				key_name = display_name.split(":", 1)[1]
-				KeyboardInputGesture.fromName(key_name).send()
-		except Exception as e:
-			log.debug(f"xPlorer: _handleNonExplorerGesture could not replay gesture: {e}")
+	# Outside File Explorer these keys are not claimed at all (see getScript), so
+	# NVDA's own commands and the focused program receive them normally.
+	_EXPLORER_ONLY_SCRIPTS = frozenset({
+		"script_copySelectedNamesOrAddressBar", "script_invertSelection_double_tap",
+		"script_compressZip_double_tap", "script_robocopyMultitap", "script_renameFile",
+		"script_fileBasket", "script_createFolderWithAutoPaste",
+	})
+
+	def _isExplorerFocused(self):
+		focus = api.getFocusObject()
+		return bool(focus and focus.appModule and focus.appModule.appName == "explorer")
 
 	def script_copySelectedNamesOrAddressBar(self, gesture):
 		if not self.clipboard:
 			ui.message(_("Clipboard manager not available"))
 			return
-		focus = api.getFocusObject()
-		if not focus or focus.appModule.appName != "explorer":
-			self._handleNonExplorerGesture(gesture)
-			return
 		self._copyTapState.registerTap(self._processCopyTap, triggerAtCount=3)
 
 	script_copySelectedNamesOrAddressBar.__doc__ = _("Clipboard Operations: Copy selected names (single tap), copy content (double tap), or copy address bar (triple tap)")
 	script_copySelectedNamesOrAddressBar.category = _("xPlorer")
-	script_copySelectedNamesOrAddressBar.gestures = ["kb(desktop):NVDA+shift+c"]
+	script_copySelectedNamesOrAddressBar.gestures = ["kb:NVDA+shift+c"]
 
 	def _processCopyTap(self):
 		tapCount = self._copyTapState.consumeTapCount()
@@ -914,15 +915,11 @@ class GlobalPlugin(globalPluginHandler.GlobalPlugin):
 		if not self.selection:
 			ui.message(_("Selection manager not available"))
 			return
-		focus = api.getFocusObject()
-		if not focus or focus.appModule.appName != "explorer":
-			self._handleNonExplorerGesture(gesture)
-			return
 		self._invertTapState.registerTap(self._processInvertTap, triggerAtCount=3)
 
 	script_invertSelection_double_tap.__doc__ = _("Selection: Select by extension (single tap), invert selection (double tap), or multi-select (triple tap)")
 	script_invertSelection_double_tap.category = _("xPlorer")
-	script_invertSelection_double_tap.gestures = ["kb(desktop):NVDA+shift+v"]
+	script_invertSelection_double_tap.gestures = ["kb:NVDA+shift+v"]
 
 	def _processInvertTap(self):
 		tapCount = self._invertTapState.consumeTapCount()
@@ -938,7 +935,7 @@ class GlobalPlugin(globalPluginHandler.GlobalPlugin):
 
 	script_openSelectBySearch.__doc__ = _("Select by Search: Opens Select by Search (single tap), Flat View (double tap), or Batch Rename Tool (triple tap)")
 	script_openSelectBySearch.category = _("xPlorer")
-	script_openSelectBySearch.gestures = ["kb(desktop):NVDA+shift+a"]
+	script_openSelectBySearch.gestures = ["kb(desktop):NVDA+shift+a", "kb(laptop):NVDA+alt+a"]
 
 	def _processSearchTap(self):
 		tapCount = self._searchTapState.consumeTapCount()
@@ -962,15 +959,11 @@ class GlobalPlugin(globalPluginHandler.GlobalPlugin):
 		if not self.fileOps or not self.compression:
 			ui.message(_("Compression manager not available"))
 			return
-		focus = api.getFocusObject()
-		if not focus or focus.appModule.appName != "explorer":
-			self._handleNonExplorerGesture(gesture)
-			return
 		self._compressTapState.registerTap(self._processCompressTap, triggerAtCount=4)
 
 	script_compressZip_double_tap.__doc__ = _("Say size (single tap), compress zip (double tap), unzip (triple tap), or folder to ISO (quadruple tap)")
 	script_compressZip_double_tap.category = _("xPlorer")
-	script_compressZip_double_tap.gestures = ["kb(desktop):NVDA+shift+z"]
+	script_compressZip_double_tap.gestures = ["kb(desktop):NVDA+shift+z", "kb(laptop):NVDA+alt+z"]
 
 	def _processCompressTap(self):
 		tapCount = self._compressTapState.consumeTapCount()
@@ -987,15 +980,11 @@ class GlobalPlugin(globalPluginHandler.GlobalPlugin):
 		if not self.robocopy:
 			ui.message(_("Robocopy manager not available"))
 			return
-		focus = api.getFocusObject()
-		if not focus or focus.appModule.appName != "explorer":
-			self._handleNonExplorerGesture(gesture)
-			return
 		self._robocopyTapState.registerTap(self._processRobocopyTap, triggerAtCount=3)
 
 	script_robocopyMultitap.__doc__ = _("Robocopy: single tap copy, double tap paste, triple tap move")
 	script_robocopyMultitap.category = _("xPlorer")
-	script_robocopyMultitap.gestures = ["kb(desktop):NVDA+shift+r"]
+	script_robocopyMultitap.gestures = ["kb:NVDA+shift+r"]
 
 	def _processRobocopyTap(self):
 		tapCount = self._robocopyTapState.consumeTapCount()
@@ -1031,14 +1020,14 @@ class GlobalPlugin(globalPluginHandler.GlobalPlugin):
 		if inExplorer:
 			self._cache_selected_folders_for_case()
 		self._contextMenuTapState.registerTap(
-			lambda: self._processContextMenuTap(inExplorer, gesture), triggerAtCount=3
+			lambda: self._processContextMenuTap(inExplorer), triggerAtCount=3
 		)
 
 	script_openXPlorerContextMenu.__doc__ = _("Open xPlorer context menu (single tap), Recent Locations (double tap), or Current folder size list (triple tap)")
 	script_openXPlorerContextMenu.category = _("xPlorer")
-	script_openXPlorerContextMenu.gestures = ["kb(desktop):NVDA+shift+x"]
+	script_openXPlorerContextMenu.gestures = ["kb:NVDA+shift+x"]
 
-	def _processContextMenuTap(self, inExplorer, gesture):
+	def _processContextMenuTap(self, inExplorer):
 		tapCount = self._contextMenuTapState.consumeTapCount()
 		if tapCount == 1:
 			# The main menu itself is useful outside Explorer too (Workspace
@@ -1051,12 +1040,12 @@ class GlobalPlugin(globalPluginHandler.GlobalPlugin):
 			self._showContextMenu()
 		elif tapCount == 2:
 			if not inExplorer:
-				self._handleNonExplorerGesture(gesture)
+				ui.message(_("Not in File Explorer"))
 				return
 			self._showRecentLocationsMenu()
 		elif tapCount >= 3:
 			if not inExplorer:
-				self._handleNonExplorerGesture(gesture)
+				ui.message(_("Not in File Explorer"))
 				return
 			if not self.fileOps:
 				ui.message(_("File operations manager not available"))
@@ -1070,15 +1059,11 @@ class GlobalPlugin(globalPluginHandler.GlobalPlugin):
 		self._executeWithSilence(self.fileOps.renameFile)
 
 	def script_renameFile(self, gesture):
-		focus = api.getFocusObject()
-		if not focus or focus.appModule.appName != "explorer":
-			self._handleNonExplorerGesture(gesture)
-			return
 		self._renameTapState.registerTap(self._processRenameTap, triggerAtCount=3)
 
 	script_renameFile.__doc__ = _("Rename selected file (single tap), rename using clipboard text (double tap), or undo the last batch rename operation (triple tap)")
 	script_renameFile.category = _("xPlorer")
-	script_renameFile.gestures = ["kb(desktop):NVDA+shift+f2"]
+	script_renameFile.gestures = ["kb:NVDA+shift+f2"]
 
 	def _processRenameTap(self):
 		tapCount = self._renameTapState.consumeTapCount()
@@ -1096,15 +1081,11 @@ class GlobalPlugin(globalPluginHandler.GlobalPlugin):
 			self._executeWithSilence(self.batchRename.undoLastRename)
 
 	def script_fileBasket(self, gesture):
-		focus = api.getFocusObject()
-		if not focus or focus.appModule.appName != "explorer":
-			self._handleNonExplorerGesture(gesture)
-			return
 		self._fileBasketTapState.registerTap(self._processFileBasketTap, triggerAtCount=3)
 
 	script_fileBasket.__doc__ = _("File Basket: Add selected item(s) to the file basket (single tap), open the file basket (double tap), or clear the file basket (triple tap)")
 	script_fileBasket.category = _("xPlorer")
-	script_fileBasket.gestures = ["kb(desktop):NVDA+shift+n"]
+	script_fileBasket.gestures = ["kb(desktop):NVDA+shift+n", "kb(laptop):NVDA+alt+n"]
 
 	def _processFileBasketTap(self):
 		tapCount = self._fileBasketTapState.consumeTapCount()
@@ -1126,7 +1107,7 @@ class GlobalPlugin(globalPluginHandler.GlobalPlugin):
 
 	script_freezeMultitap.__doc__ = _("Freeze: freeze selected items (single tap), unfreeze selected items (double tap), or open the Freezer list (triple tap)")
 	script_freezeMultitap.category = _("xPlorer")
-	script_freezeMultitap.gestures = ["kb(desktop):NVDA+shift+k"]
+	script_freezeMultitap.gestures = ["kb:NVDA+shift+k"]
 
 	def _processFreezeTap(self):
 		tapCount = self._freezeTapState.consumeTapCount()
@@ -1154,7 +1135,7 @@ class GlobalPlugin(globalPluginHandler.GlobalPlugin):
 
 	script_openWorkspaceMenu.__doc__ = _("Workspace: Open menu (single tap), add selected folder or save current as workspace (double tap), or edit saved workspaces (triple tap)")
 	script_openWorkspaceMenu.category = _("xPlorer")
-	script_openWorkspaceMenu.gestures = ["kb(desktop):NVDA+shift+m"]
+	script_openWorkspaceMenu.gestures = ["kb(desktop):NVDA+shift+m", "kb(laptop):NVDA+alt+w"]
 
 	def _processWorkspaceTap(self):
 		tapCount = self._workspaceTapState.consumeTapCount()
@@ -1294,6 +1275,20 @@ class GlobalPlugin(globalPluginHandler.GlobalPlugin):
 			return "paste"
 		return None
 
+	_NAVIGATION_WATCH_IDENTIFIERS = frozenset({"kb:tab", "kb:shift+tab", "kb:f6", "kb:shift+f6"})
+
+	def _noteNavigationGesture(self, gesture, **kwargs):
+		# Input thread: only hands the key to the main thread and never holds it.
+		try:
+			manager = getattr(self, "manager", None)
+			if manager and getattr(manager, "_explorer_focused", False) and self._NAVIGATION_WATCH_IDENTIFIERS.intersection(
+				gesture.normalizedIdentifiers
+			):
+				queueHandler.queueFunction(queueHandler.eventQueue, manager.beginNavigationWatch)
+		except (AttributeError, RuntimeError, TypeError):
+			pass
+		return True
+
 	def _isFreezeGuardContext(self):
 		focus = api.getFocusObject()
 		if not focus or not focus.appModule:
@@ -1401,15 +1396,14 @@ class GlobalPlugin(globalPluginHandler.GlobalPlugin):
 			freezeGuardScript = self._getFreezeGuardScript(gesture)
 			if freezeGuardScript:
 				return freezeGuardScript
-		return super().getScript(gesture)
+		script = super().getScript(gesture)
+		if getattr(script, "__name__", None) in self._EXPLORER_ONLY_SCRIPTS and not self._isExplorerFocused():
+			return None
+		return script
 
 	def script_createFolderWithAutoPaste(self, gesture):
 		if not type_clipboard_into_rename_if_suitable:
 			ui.message(_("Folder creator helper not available"))
-			return
-		focus = api.getFocusObject()
-		if not focus or focus.appModule.appName != "explorer":
-			self._handleNonExplorerGesture(gesture)
 			return
 		gesture.send()
 		from .folderTools import loadConfig
@@ -1422,7 +1416,7 @@ class GlobalPlugin(globalPluginHandler.GlobalPlugin):
 
 	script_createFolderWithAutoPaste.__doc__ = _("Create new folder and paste clipboard content into rename field")
 	script_createFolderWithAutoPaste.category = _("xPlorer")
-	script_createFolderWithAutoPaste.gestures = ["kb(desktop):control+shift+n"]
+	script_createFolderWithAutoPaste.gestures = ["kb:control+shift+n"]
 
 	def _openSettings(self):
 		try:

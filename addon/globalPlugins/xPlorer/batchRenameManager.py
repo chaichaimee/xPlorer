@@ -14,6 +14,7 @@ import addonHandler
 import core
 from logHandler import log
 from . import freezeManager
+from . import regexGuard
 from .folderTools import CONFIG_DIR
 
 addonHandler.initTranslation()
@@ -175,8 +176,19 @@ class BatchRenameDialog(wx.Dialog):
 		self.preview_list.Clear()
 		usePattern = self.mode_combo.GetSelection() == 1
 		newNames = []
+		self._previewProblem = None
+		findValue = self.find_text.GetValue()
+		usingRegex = not usePattern and bool(findValue) and self.regex_checkbox.GetValue()
+		budget = regexGuard.TimeBudget(regexGuard.PREVIEW_BUDGET_SECONDS)
+		if usingRegex and regexGuard.isRiskyPattern(findValue):
+			self._previewProblem = _("Regular expression rejected: too long or too complex")
 
 		for index, filePath in enumerate(self.selected_files):
+			if self._previewProblem:
+				break
+			if usingRegex and budget.exceeded():
+				self._previewProblem = _("Preview stopped: the regular expression is too slow")
+				break
 			oldName = os.path.basename(filePath)
 			if usePattern:
 				candidate = self._applyTagPattern(filePath, index)
@@ -203,6 +215,11 @@ class BatchRenameDialog(wx.Dialog):
 			seen.add(finalName)
 			newNames[index] = finalName
 
+		if self._previewProblem:
+			self.new_names = []
+			self.preview_list.Set([self._previewProblem])
+			return
+
 		self.new_names = newNames
 		self.preview_list.Set(newNames)
 
@@ -212,6 +229,10 @@ class BatchRenameDialog(wx.Dialog):
 			event.Skip()
 
 	def _on_apply(self, event):
+		problem = getattr(self, "_previewProblem", None)
+		if problem:
+			ui.message(problem)
+			return
 		hasChanges = any(
 			os.path.basename(filePath) != newName
 			for filePath, newName in zip(self.selected_files, self.new_names)

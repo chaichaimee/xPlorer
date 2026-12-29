@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
-"Project-Id-Version: xPlorer 2026.12.2\n"
+"Project-Id-Version: xPlorer 2027.1.0\n"
 "Report-Msgid-Bugs-To: chaicm75@gmail.com\n"
-"POT-Creation-Date: 2026-11-25 17:14+0700\n"
+"POT-Creation-Date: 2026-12-29 16:18+0700\n"
 "PO-Revision-Date: \n"
 "Last-Translator: chaiBot and Malee Yamazaki\n"
 "Language-Team: Thai\n"
@@ -12,27 +12,27 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "X-Generator: ChaiBot Addon\n"
 
-#: contextMenu.py:1063
+#: contextMenu.py:1124
 msgid " (partial)"
 msgstr "(บางส่วน)"
 
-#: compressionManager.py:511
+#: compressionManager.py:570
 msgid " and {count} more"
 msgstr "และอีก {count} รายการ"
 
-#: folderTools.py:249
+#: folderTools.py:250
 msgid "&Apply"
 msgstr "&นำไปใช้"
 
-#: folderTools.py:250
+#: folderTools.py:251
 msgid "&Cancel"
 msgstr "&ยกเลิก"
 
-#: freezeManager.py:648
+#: freezeManager.py:649
 msgid "&Close"
 msgstr "&ปิด"
 
-#: freezeManager.py:640
+#: freezeManager.py:641
 msgid "&Frozen items:"
 msgstr "รายการที่แ&ช่แข็ง:"
 
@@ -40,7 +40,7 @@ msgstr "รายการที่แ&ช่แข็ง:"
 msgid "&Later"
 msgstr "ภายหลัง(&L)"
 
-#: freezeManager.py:646
+#: freezeManager.py:647
 msgid "&Unfreeze selected"
 msgstr "&เลิกแช่แข็งรายการที่เลือก"
 
@@ -65,12 +65,13 @@ msgstr ", รูปแบบ UDF"
 msgid ", {count} items skipped"
 msgstr ", ข้ามไป {count} รายการ"
 
-#: batchRenameManager.py:257
-#: batchRenameManager.py:425
+#: batchRenameManager.py:278
+#: batchRenameManager.py:446
 msgid "...and {0} more errors"
 msgstr "...และข้อผิดพลาดอื่นๆ อีก {0} รายการ"
 
-#: robocopyManager.py:541
+#: robocopyManager.py:388
+#: robocopyManager.py:618
 msgid "...and {n} more"
 msgstr "...และอีก {n} รายการ"
 
@@ -78,7 +79,7 @@ msgstr "...และอีก {n} รายการ"
 msgid "1 file created"
 msgstr "สร้าง 1 ไฟล์แล้ว"
 
-#: compressionManager.py:449
+#: compressionManager.py:506
 msgid "7-Zip is required to extract this file type"
 msgstr "จำเป็นต้องใช้ 7-Zip เพื่อแยกไฟล์ประเภทนี้"
 
@@ -90,16 +91,16 @@ msgstr "การสแกนหาไฟล์ซ้ำกำลังทำง
 msgid "A file with this name already exists"
 msgstr "มีไฟล์ที่มีชื่อนี้อยู่แล้ว"
 
-#: folderTools.py:1116
-#: folderTools.py:1468
+#: folderTools.py:1117
+#: folderTools.py:1469
 msgid "A selection operation is already in progress"
 msgstr "การดำเนินการเลือกกำลังดำเนินอยู่แล้ว"
 
-#: contextMenu.py:1018
+#: contextMenu.py:1079
 msgid "Accessed: {0}"
 msgstr "เข้าถึงเมื่อ: {0}"
 
-#: freezeManager.py:623
+#: freezeManager.py:624
 msgid "Action canceled"
 msgstr "ยกเลิกการทำงานแล้ว"
 
@@ -107,20 +108,20 @@ msgstr "ยกเลิกการทำงานแล้ว"
 msgid "Action:"
 msgstr "การกระทำ:"
 
-#: workspaceManager.py:101
-#: workspaceManager.py:202
+#: workspaceManager.py:137
+#: workspaceManager.py:238
 msgid "Add Folder..."
 msgstr "เพิ่มโฟลเดอร์..."
 
-#: workspaceManager.py:202
+#: workspaceManager.py:238
 msgid "Add Path"
 msgstr "เพิ่มพาธ"
 
-#: workspaceManager.py:233
+#: workspaceManager.py:269
 msgid "Add at least one folder to this workspace"
 msgstr "เพิ่มอย่างน้อยหนึ่งโฟลเดอร์ในพื้นที่ทำงานนี้"
 
-#: workspaceManager.py:73
+#: workspaceManager.py:109
 msgid "Add to workspace:"
 msgstr "เพิ่มไปยังพื้นที่ทำงาน:"
 
@@ -128,7 +129,7 @@ msgstr "เพิ่มไปยังพื้นที่ทำงาน:"
 msgid "Added to basket. Total items: {0}"
 msgstr "เพิ่มลงในตะกร้าแล้ว จำนวนรายการทั้งหมด: {0}"
 
-#: workspaceManager.py:240
+#: workspaceManager.py:276
 msgid "Added to existing workspace {name}"
 msgstr "เพิ่มไปยังพื้นที่ทำงานที่มีอยู่ {name}"
 
@@ -136,24 +137,24 @@ msgstr "เพิ่มไปยังพื้นที่ทำงานที
 msgid "Added {0}"
 msgstr "เพิ่ม {0} แล้ว"
 
-#: workspaceManager.py:188
+#: workspaceManager.py:224
 msgid "Added {count} folders"
 msgstr "เพิ่ม {count} โฟลเดอร์แล้ว"
 
-#: workspaceManager.py:764
-#: workspaceManager.py:771
+#: workspaceManager.py:867
+#: workspaceManager.py:874
 msgid "Added {name}"
 msgstr "เพิ่ม {name} แล้ว"
 
-#: workspaceManager.py:358
+#: workspaceManager.py:394
 msgid "All workspaces cleared"
 msgstr "ล้างพื้นที่ทำงานทั้งหมดแล้ว"
 
-#: workspaceManager.py:766
+#: workspaceManager.py:869
 msgid "Already added: {name}"
 msgstr "เพิ่มแล้ว: {name}"
 
-#: freezeManager.py:1055
+#: freezeManager.py:1075
 msgid "Already frozen"
 msgstr "ถูกตรึงไว้แล้ว"
 
@@ -169,7 +170,7 @@ msgstr "มีรายการชื่อ {name} อยู่แล้ว"
 msgid "Applied"
 msgstr "ใช้การตั้งค่าแล้ว"
 
-#: batchRenameManager.py:96
+#: batchRenameManager.py:97
 #: fileOperations.py:295
 msgid "Apply"
 msgstr "ใช้งาน"
@@ -188,12 +189,12 @@ msgstr "ตะกร้าว่างเปล่าอยู่แล้ว"
 msgid "Basket is empty"
 msgstr "ตะกร้าว่างเปล่า"
 
-#: contextMenu.py:391
+#: contextMenu.py:420
 msgid "Batch Rename Tool"
 msgstr "เครื่องมือเปลี่ยนชื่อชุด"
 
-#: xPlorer_engine.py:959
-#: xPlorer_engine.py:1094
+#: xPlorer_engine.py:956
+#: xPlorer_engine.py:1079
 msgid "Batch rename manager not available"
 msgstr "ตัวจัดการการเปลี่ยนชื่อชุดไม่พร้อมใช้งาน"
 
@@ -201,17 +202,22 @@ msgstr "ตัวจัดการการเปลี่ยนชื่อช
 msgid "Browse"
 msgstr "เรียกดู"
 
-#: compressionManager.py:302
+#: compressionManager.py:357
 msgid "Built-in compression failed: {error}"
 msgstr "การบีบอัดในตัวล้มเหลว: {error}"
 
-#: robocopyManager.py:364
+#: robocopyManager.py:440
 msgid "Calculating total size..."
 msgstr "กำลังคำนวณขนาดรวม..."
 
-#: batchRenameManager.py:98
+#: progressDialog.py:150
+msgid "Calculating..."
+msgstr "กำลังคำนวณ..."
+
+#: batchRenameManager.py:99
 #: fileOperations.py:294
-#: workspaceManager.py:110
+#: progressDialog.py:95
+#: workspaceManager.py:146
 msgid "Cancel"
 msgstr "ยกเลิก"
 
@@ -223,28 +229,28 @@ msgstr "ไม่สามารถคัดลอกเนื้อหาขอ
 msgid "Cannot find unique name for: {name}"
 msgstr "หาชื่อที่ไม่ซ้ำกันไม่ได้สำหรับ: {name}"
 
-#: xPlorer_engine.py:1431
+#: xPlorer_engine.py:1425
 msgid "Cannot open settings dialog"
 msgstr "ไม่สามารถเปิดหน้าต่างตั้งค่าได้"
 
-#: folderTools.py:733
+#: folderTools.py:734
 msgid "Cannot process RTF file: striprtf module not available"
 msgstr "ไม่สามารถประมวลผลไฟล์ RTF ได้: ไม่มีโมดูล striprtf"
 
-#: contextMenu.py:442
+#: contextMenu.py:471
 msgid "Case Converter for Folders"
 msgstr "เครื่องมือแปลงตัวพิมพ์สำหรับโฟลเดอร์"
 
-#: xPlorer_engine.py:1484
+#: xPlorer_engine.py:1478
 msgid "Case converter not available"
 msgstr "ไม่มีเครื่องมือแปลงตัวพิมพ์"
 
-#: compressionManager.py:364
+#: compressionManager.py:421
 msgid "Choose extraction method:"
 msgstr "เลือกวิธีการแตกไฟล์:"
 
-#: workspaceManager.py:329
-#: workspaceManager.py:350
+#: workspaceManager.py:365
+#: workspaceManager.py:386
 msgid "Clear All Workspaces"
 msgstr "ล้างพื้นที่ทำงานทั้งหมด"
 
@@ -256,11 +262,11 @@ msgstr "ล้างตะกร้า"
 msgid "Clear History"
 msgstr "ล้างประวัติ"
 
-#: contextMenu.py:231
+#: contextMenu.py:233
 msgid "Clear all (except pinned)"
 msgstr "ล้างทั้งหมด (ยกเว้นที่ปักหมุดไว้)"
 
-#: contextMenu.py:264
+#: contextMenu.py:266
 msgid "Cleared recent locations"
 msgstr "ล้างตำแหน่งล่าสุดแล้ว"
 
@@ -268,11 +274,11 @@ msgstr "ล้างตำแหน่งล่าสุดแล้ว"
 msgid "Cleared {0} from basket"
 msgstr "ล้าง {0} ออกจากตะกร้าแล้ว"
 
-#: contextMenu.py:498
+#: contextMenu.py:527
 msgid "Clipboard Operations"
 msgstr "การดำเนินการคลิปบอร์ด"
 
-#: xPlorer_engine.py:900
+#: xPlorer_engine.py:901
 msgid "Clipboard Operations: Copy selected names (single tap), copy content (double tap), or copy address bar (triple tap)"
 msgstr "การดำเนินการคลิปบอร์ด: คัดลอกชื่อที่เลือก (แตะครั้งเดียว), คัดลอกเนื้อหา (แตะสองครั้ง) หรือคัดลอกแถบที่อยู่ (แตะสามครั้ง)"
 
@@ -280,7 +286,7 @@ msgstr "การดำเนินการคลิปบอร์ด: คั�
 msgid "Clipboard is empty"
 msgstr "คลิปบอร์ดว่างเปล่า"
 
-#: xPlorer_engine.py:892
+#: xPlorer_engine.py:897
 msgid "Clipboard manager not available"
 msgstr "ไม่มีตัวจัดการคลิปบอร์ด"
 
@@ -288,18 +294,19 @@ msgstr "ไม่มีตัวจัดการคลิปบอร์ด"
 msgid "Clipboard text is not a valid name"
 msgstr "ข้อความในคลิปบอร์ดไม่ใช่ชื่อที่ถูกต้อง"
 
-#: contextMenu.py:737
+#: contextMenu.py:771
 #: duplicateFinderManager.py:115
 #: fileBasketManager.py:76
 #: fileOperations.py:352
 #: flatViewManager.py:53
 #: operationHistoryManager.py:46
+#: progressDialog.py:288
 #: syncCompareManager.py:59
-#: workspaceManager.py:277
+#: workspaceManager.py:313
 msgid "Close"
 msgstr "ปิด"
 
-#: workspaceManager.py:637
+#: workspaceManager.py:674
 msgid "Closed {count} folders from workspace {name}"
 msgstr "ปิด {count} โฟลเดอร์จากพื้นที่ทำงาน {name} แล้ว"
 
@@ -311,77 +318,79 @@ msgstr "เปรียบเทียบโฟลเดอร์"
 msgid "Comparing..."
 msgstr "กำลังเปรียบเทียบ..."
 
-#: robocopyManager.py:525
+#: robocopyManager.py:602
 msgid "Complete"
 msgstr "เสร็จสมบูรณ์"
 
-#: compressionManager.py:298
+#: compressionManager.py:353
 msgid "Completed"
 msgstr "เสร็จสิ้น"
 
-#: contextMenu.py:472
+#: contextMenu.py:501
 msgid "Compress"
 msgstr "บีบอัด"
 
-#: contextMenu.py:467
+#: contextMenu.py:496
 msgid "Compress zip"
 msgstr "บีบอัด zip"
 
-#: compressionManager.py:173
-#: compressionManager.py:181
+#: compressionManager.py:109
+#: compressionManager.py:228
+#: compressionManager.py:331
+#: compressionManager.py:346
+msgid "Compressing"
+msgstr "กำลังบีบอัด"
+
+#: compressionManager.py:227
+#: compressionManager.py:233
 msgid "Compressing files"
 msgstr "กำลังบีบอัดไฟล์"
 
-#: compressionManager.py:85
-msgid "Compressing..."
-msgstr "กำลังบีบอัด..."
-
-#: compressionManager.py:277
-#: compressionManager.py:291
-msgid "Compressing: {percent}%"
-msgstr "กำลังบีบอัด: {percent}%"
-
-#: compressionManager.py:120
-#: compressionManager.py:296
+#: compressionManager.py:171
+#: compressionManager.py:351
 msgid "Compression cancelled"
 msgstr "ยกเลิกการบีบอัดแล้ว"
 
-#: compressionManager.py:122
-#: compressionManager.py:299
+#: compressionManager.py:173
+#: compressionManager.py:354
 msgid "Compression completed {name}"
 msgstr "บีบอัด {name} เสร็จสิ้น"
 
-#: xPlorer_engine.py:963
+#: compressionManager.py:210
+msgid "Compression is already running"
+msgstr "การบีบอัดกำลังทำงานอยู่แล้ว"
+
+#: xPlorer_engine.py:960
 msgid "Compression manager not available"
 msgstr "ไม่พบตัวจัดการการบีบอัด"
 
-#: compressionManager.py:96
-msgid "Compression timed out"
-msgstr "การบีบอัดหมดเวลา"
+#: compressionManager.py:227
+msgid "Compression progress"
+msgstr "ความคืบหน้าการบีบอัด"
 
-#: contextMenu.py:1022
+#: contextMenu.py:1083
 msgid "Contents: calculating..."
 msgstr "เนื้อหา: กำลังคำนวณ..."
 
-#: contextMenu.py:1065
+#: contextMenu.py:1126
 msgid "Contents: {0} files, {1} folders{2}"
 msgstr "เนื้อหา: {0} ไฟล์, {1} โฟลเดอร์{2}"
 
-#: xPlorer_engine.py:1027
-#: xPlorer_engine.py:1443
-#: xPlorer_engine.py:1455
+#: xPlorer_engine.py:1016
+#: xPlorer_engine.py:1437
+#: xPlorer_engine.py:1449
 msgid "Context menu manager not available"
 msgstr "ไม่พบตัวจัดการเมนูบริบท"
 
-#: folderTools.py:1976
+#: folderTools.py:1983
 msgid "Conversion already in progress"
 msgstr "กำลังดำเนินการแปลงอยู่แล้ว"
 
-#: folderTools.py:1993
+#: folderTools.py:2000
 msgid "Converting"
 msgstr "กำลังแปลง"
 
-#: robocopyManager.py:503
+#: robocopyManager.py:576
 msgid "Copied"
 msgstr "คัดลอกแล้ว"
 
@@ -401,17 +410,17 @@ msgstr "คัดลอก {0} รายการจากตะกร้าแ�
 msgid "Copied {count} item names to clipboard"
 msgstr "คัดลอกชื่อ {count} รายการไปยังคลิปบอร์ดแล้ว"
 
-#: folderTools.py:1788
+#: folderTools.py:1792
 msgid "Copied {count} items"
 msgstr "คัดลอก {count} รายการแล้ว"
 
-#: xPlorer_engine.py:872
+#: xPlorer_engine.py:874
 msgid "Copied: {path}"
 msgstr "คัดลอก: {path}"
 
 #: fileBasketManager.py:51
 #: fileBasketManager.py:159
-#: folderTools.py:1767
+#: folderTools.py:1771
 msgid "Copy"
 msgstr "คัดลอก"
 
@@ -419,15 +428,19 @@ msgstr "คัดลอก"
 msgid "Copy Selected to Right"
 msgstr "คัดลอกสิ่งที่เลือกไปยังด้านขวา"
 
-#: contextMenu.py:491
+#: contextMenu.py:520
 msgid "Copy address bar"
 msgstr "คัดลอกแถบที่อยู่"
 
-#: contextMenu.py:493
+#: robocopyManager.py:588
+msgid "Copy again"
+msgstr "คัดลอกอีกครั้ง"
+
+#: contextMenu.py:522
 msgid "Copy content"
 msgstr "คัดลอกเนื้อหา"
 
-#: contextMenu.py:495
+#: contextMenu.py:524
 msgid "Copy selected file and folder names"
 msgstr "คัดลอกชื่อไฟล์และโฟลเดอร์ที่เลือก"
 
@@ -435,7 +448,19 @@ msgstr "คัดลอกชื่อไฟล์และโฟลเดอร
 msgid "Copy {lines} Lines from {files} files"
 msgstr "คัดลอก {lines} บรรทัดจาก {files} ไฟล์"
 
-#: folderTools.py:1836
+#: robocopyManager.py:419
+msgid "Copying"
+msgstr "กำลังคัดลอก"
+
+#: robocopyManager.py:420
+msgid "Copying files"
+msgstr "กำลังคัดลอกไฟล์"
+
+#: contextMenu.py:814
+msgid "Could not change the administrator setting"
+msgstr "ไม่สามารถเปลี่ยนการตั้งค่าผู้ดูแลระบบได้"
+
+#: folderTools.py:1840
 msgid "Could not delete one or more items"
 msgstr "ไม่สามารถลบรายการอย่างน้อยหนึ่งรายการได้"
 
@@ -445,9 +470,9 @@ msgstr "ไม่สามารถดาวน์โหลดการอัป
 
 #: clipboardManager.py:53
 #: clipboardManager.py:153
-#: folderTools.py:1795
-#: folderTools.py:1805
-#: xPlorer_engine.py:876
+#: folderTools.py:1799
+#: folderTools.py:1809
+#: xPlorer_engine.py:878
 msgid "Could not open clipboard"
 msgstr "ไม่สามารถเปิดคลิปบอร์ดได้"
 
@@ -455,11 +480,11 @@ msgstr "ไม่สามารถเปิดคลิปบอร์ดได
 msgid "Could not open the containing folder"
 msgstr "ไม่สามารถเปิดโฟลเดอร์ที่บรรจุอยู่ได้"
 
-#: folderTools.py:1739
+#: folderTools.py:1743
 msgid "Could not open the file"
 msgstr "ไม่สามารถเปิดไฟล์ได้"
 
-#: folderTools.py:1819
+#: folderTools.py:1823
 msgid "Could not open the folder"
 msgstr "ไม่สามารถเปิดโฟลเดอร์ได้"
 
@@ -476,39 +501,39 @@ msgstr "ไม่สามารถอ่านโฟลเดอร์นี้
 msgid "Could not save settings"
 msgstr "ไม่สามารถบันทึกการตั้งค่าได้"
 
-#: freezeManager.py:699
-#: freezeManager.py:721
-#: freezeManager.py:1052
-#: freezeManager.py:1076
+#: freezeManager.py:719
+#: freezeManager.py:741
+#: freezeManager.py:1072
+#: freezeManager.py:1096
 msgid "Could not save the freezer list"
 msgstr "ไม่สามารถบันทึกรายการที่แช่แข็งไว้ได้"
 
-#: xPlorer_engine.py:1219
+#: xPlorer_engine.py:1200
 msgid "Could not start multi-select"
 msgstr "ไม่สามารถเริ่มการเลือกหลายรายการได้"
 
-#: batchRenameManager.py:85
+#: batchRenameManager.py:86
 msgid "Counter start value:"
 msgstr "ค่าเริ่มต้นตัวนับ:"
 
-#: contextMenu.py:375
+#: contextMenu.py:404
 #: createFile.py:17
 msgid "Create File"
 msgstr "สร้างไฟล์"
 
-#: folderTools.py:203
+#: folderTools.py:204
 msgid "Create Multiple Folders"
 msgstr "สร้างหลายโฟลเดอร์"
 
-#: contextMenu.py:461
+#: contextMenu.py:490
 msgid "Create Multiple Folders..."
 msgstr "สร้างหลายโฟลเดอร์..."
 
-#: folderTools.py:232
+#: folderTools.py:233
 msgid "Create main folder and then subfolders"
 msgstr "สร้างโฟลเดอร์หลักแล้วค่อยสร้างโฟลเดอร์ย่อย"
 
-#: xPlorer_engine.py:1423
+#: xPlorer_engine.py:1417
 msgid "Create new folder and paste clipboard content into rename field"
 msgstr "สร้างโฟลเดอร์ใหม่และวางเนื้อหาคลิปบอร์ดลงในช่องเปลี่ยนชื่อ"
 
@@ -520,11 +545,11 @@ msgstr "สร้าง ISO {name} แล้ว"
 msgid "Created {count} file(s) in {path}"
 msgstr "สร้างไฟล์ {count} ไฟล์ใน {path} แล้ว"
 
-#: folderTools.py:399
+#: folderTools.py:400
 msgid "Created {count} of {total} folders..."
 msgstr "กำลังสร้าง {count} จาก {total} โฟลเดอร์..."
 
-#: contextMenu.py:1012
+#: contextMenu.py:1073
 msgid "Created: {0}"
 msgstr "สร้างแล้ว: {0}"
 
@@ -537,11 +562,11 @@ msgstr "กำลังสร้าง ISO"
 msgid "Creating ISO: {percent}%"
 msgstr "กำลังสร้าง ISO: {percent}%"
 
-#: folderTools.py:386
+#: folderTools.py:387
 msgid "Creating folders in background..."
 msgstr "กำลังสร้างโฟลเดอร์ในเบื้องหลัง..."
 
-#: contextMenu.py:524
+#: contextMenu.py:555
 msgid "Current folder size list"
 msgstr "รายการขนาดโฟลเดอร์ปัจจุบัน"
 
@@ -553,33 +578,33 @@ msgstr "รายการขนาดโฟลเดอร์ปัจจุบ
 msgid "Current folder size list settings"
 msgstr "การตั้งค่ารายการขนาดโฟลเดอร์ปัจจุบัน"
 
-#: folderTools.py:1768
+#: folderTools.py:1772
 msgid "Cut"
 msgstr "ตัด"
 
-#: freezeManager.py:30
+#: freezeManager.py:31
 msgid "Cut canceled"
 msgstr "ยกเลิกการตัดแล้ว"
 
-#: folderTools.py:1802
+#: folderTools.py:1806
 msgid "Cut {count} items"
 msgstr "ตัด {count} รายการแล้ว"
 
-#: folderTools.py:1771
-#: folderTools.py:1827
-#: workspaceManager.py:328
+#: folderTools.py:1775
+#: folderTools.py:1831
+#: workspaceManager.py:364
 msgid "Delete"
 msgstr "ลบ"
 
-#: workspaceManager.py:275
+#: workspaceManager.py:311
 msgid "Delete Workspace"
 msgstr "ลบพื้นที่ทำงาน"
 
-#: workspaceManager.py:349
+#: workspaceManager.py:385
 msgid "Delete all saved workspaces? This cannot be undone."
 msgstr "ต้องการลบพื้นที่ทำงานที่บันทึกไว้ทั้งหมดใช่หรือไม่ การดำเนินการนี้ไม่สามารถย้อนกลับได้"
 
-#: freezeManager.py:27
+#: freezeManager.py:28
 msgid "Delete canceled"
 msgstr "ยกเลิกการลบแล้ว"
 
@@ -599,11 +624,11 @@ msgstr "รูปแบบการแสดงผล"
 msgid "Downloading {name} {version}"
 msgstr "กำลังดาวน์โหลด {name} {version}"
 
-#: contextMenu.py:964
+#: contextMenu.py:1025
 msgid "Drive: {0}"
 msgstr "ไดรฟ์: {0}"
 
-#: contextMenu.py:411
+#: contextMenu.py:440
 #: duplicateFinderManager.py:79
 msgid "Duplicate Finder"
 msgstr "เครื่องมือค้นหาไฟล์ซ้ำ"
@@ -612,25 +637,25 @@ msgstr "เครื่องมือค้นหาไฟล์ซ้ำ"
 msgid "Duplicate groups:"
 msgstr "กลุ่มไฟล์ซ้ำ:"
 
-#: workspaceManager.py:115
-#: workspaceManager.py:273
+#: workspaceManager.py:151
+#: workspaceManager.py:309
 msgid "Edit Workspace"
 msgstr "แก้ไขพื้นที่ทำงาน"
 
-#: folderTools.py:236
+#: folderTools.py:237
 msgid "Edit individual folder names"
 msgstr "แก้ไขชื่อโฟลเดอร์ทีละรายการ"
 
-#: folderTools.py:1246
-#: folderTools.py:1841
+#: folderTools.py:1247
+#: folderTools.py:1845
 msgid "Enter a search term or pattern first"
 msgstr "ป้อนคำค้นหาหรือรูปแบบก่อน"
 
-#: workspaceManager.py:229
+#: workspaceManager.py:265
 msgid "Enter a workspace name"
 msgstr "ป้อนชื่อพื้นที่ทำงาน"
 
-#: folderTools.py:195
+#: folderTools.py:196
 msgid "Error calculating folder info"
 msgstr "ข้อผิดพลาดในการคำนวณข้อมูลโฟลเดอร์"
 
@@ -638,7 +663,7 @@ msgstr "ข้อผิดพลาดในการคำนวณข้อม
 msgid "Error calculating size"
 msgstr "ข้อผิดพลาดในการคำนวณขนาด"
 
-#: compressionManager.py:209
+#: compressionManager.py:261
 msgid "Error compressing files"
 msgstr "ข้อผิดพลาดในการบีบอัดไฟล์"
 
@@ -655,7 +680,7 @@ msgstr "ข้อผิดพลาดในการคัดลอกชื่
 msgid "Error copying {0}"
 msgstr "ข้อผิดพลาดในการคัดลอก {0}"
 
-#: folderTools.py:777
+#: folderTools.py:778
 msgid "Error creating base folder"
 msgstr "ข้อผิดพลาดในการสร้างโฟลเดอร์หลัก"
 
@@ -663,11 +688,11 @@ msgstr "ข้อผิดพลาดในการสร้างโฟลเ
 msgid "Error creating files"
 msgstr "ข้อผิดพลาดในการสร้างไฟล์"
 
-#: xPlorer_engine.py:1478
+#: xPlorer_engine.py:1472
 msgid "Error creating folders"
 msgstr "ข้อผิดพลาดในการสร้างโฟลเดอร์"
 
-#: folderTools.py:377
+#: folderTools.py:378
 msgid "Error creating main folder"
 msgstr "ข้อผิดพลาดในการสร้างโฟลเดอร์หลัก"
 
@@ -675,16 +700,16 @@ msgstr "ข้อผิดพลาดในการสร้างโฟลเ
 msgid "Error creating zip file"
 msgstr "ข้อผิดพลาดในการสร้างไฟล์ซิป"
 
-#: xPlorer_engine.py:1528
+#: xPlorer_engine.py:1522
 msgid "Error during conversion"
 msgstr "ข้อผิดพลาดระหว่างการแปลง"
 
-#: compressionManager.py:127
+#: compressionManager.py:178
 msgid "Error in compression process: {error}"
 msgstr "ข้อผิดพลาดในกระบวนการบีบอัด: {error}"
 
-#: folderTools.py:1166
-#: folderTools.py:1169
+#: folderTools.py:1167
+#: folderTools.py:1170
 msgid "Error inverting selection"
 msgstr "ข้อผิดพลาดในการสลับการเลือก"
 
@@ -704,19 +729,19 @@ msgstr "เกิดข้อผิดพลาดในการเปิดโ
 msgid "Error opening rename dialog"
 msgstr "เกิดข้อผิดพลาดในการเปิดกล่องโต้ตอบเปลี่ยนชื่อ"
 
-#: xPlorer_engine.py:1437
+#: xPlorer_engine.py:1431
 msgid "Error opening settings"
 msgstr "เกิดข้อผิดพลาดในการเปิดการตั้งค่า"
 
-#: folderTools.py:867
+#: folderTools.py:868
 msgid "Error processing text file: {}"
 msgstr "เกิดข้อผิดพลาดในการประมวลผลไฟล์ข้อความ: {}"
 
-#: folderTools.py:744
+#: folderTools.py:745
 msgid "Error reading RTF file"
 msgstr "เกิดข้อผิดพลาดในการอ่านไฟล์ RTF"
 
-#: folderTools.py:871
+#: folderTools.py:872
 msgid "Error reading file encoding"
 msgstr "เกิดข้อผิดพลาดในการอ่านการเข้ารหัสไฟล์"
 
@@ -727,7 +752,7 @@ msgstr "เกิดข้อผิดพลาดในการอ่านก
 msgid "Error renaming file"
 msgstr "เกิดข้อผิดพลาดในการเปลี่ยนชื่อไฟล์"
 
-#: batchRenameManager.py:244
+#: batchRenameManager.py:265
 msgid "Error renaming {0} to {1}: {2}"
 msgstr "เกิดข้อผิดพลาดในการเปลี่ยนชื่อ {0} เป็น {1}: {2}"
 
@@ -735,28 +760,28 @@ msgstr "เกิดข้อผิดพลาดในการเปลี่
 msgid "Error scanning for duplicates"
 msgstr "เกิดข้อผิดพลาดในการสแกนหาไฟล์ซ้ำ"
 
-#: folderTools.py:1200
+#: folderTools.py:1201
 msgid "Error selecting by extension"
 msgstr "เกิดข้อผิดพลาดในการเลือกตามนามสกุล"
 
-#: folderTools.py:1269
+#: folderTools.py:1270
 msgid "Error selecting by search"
 msgstr "เกิดข้อผิดพลาดในการเลือกด้วยการค้นหา"
 
-#: folderTools.py:1512
-#: folderTools.py:1515
+#: folderTools.py:1513
+#: folderTools.py:1516
 msgid "Error selecting items"
 msgstr "เกิดข้อผิดพลาดในการเลือกรายการ"
 
-#: compressionManager.py:324
+#: compressionManager.py:381
 msgid "Error uncompressing file"
 msgstr "เกิดข้อผิดพลาดในการคลายบีบอัดไฟล์"
 
-#: batchRenameManager.py:414
+#: batchRenameManager.py:435
 msgid "Error undoing rename for {0}: {1}"
 msgstr "เกิดข้อผิดพลาดในการเลิกทำ 3 การเปลี่ยนชื่อสำหรับ {0}: {1}"
 
-#: folderTools.py:876
+#: folderTools.py:877
 msgid "Error: {}"
 msgstr "ข้อผิดพลาด: {}"
 
@@ -764,7 +789,7 @@ msgstr "ข้อผิดพลาด: {}"
 msgid "Execute"
 msgstr "ดำเนินการ"
 
-#: xPlorer_engine.py:1559
+#: xPlorer_engine.py:1553
 msgid "Explorer tree dumped to NVDA log"
 msgstr "ส่งออกโครงสร้าง Explorer ไปยังบันทึกของ NVDA แล้ว"
 
@@ -772,73 +797,77 @@ msgstr "ส่งออกโครงสร้าง Explorer ไปยัง�
 msgid "Extension:"
 msgstr "นามสกุล:"
 
-#: compressionManager.py:360
+#: compressionManager.py:417
 msgid "Extract Here"
 msgstr "แตกไฟล์ที่นี่"
 
-#: compressionManager.py:359
+#: compressionManager.py:416
 msgid "Extract to \"{folder}\\\""
 msgstr "แตกไฟล์ไปยัง \"{folder}\\\""
 
-#: compressionManager.py:365
+#: compressionManager.py:422
 msgid "Extract {name}"
 msgstr "แตกไฟล์ {name}"
 
-#: compressionManager.py:512
+#: compressionManager.py:571
 msgid "Extracted {done} of {total}. Failed: {names}"
 msgstr "แตกไฟล์แล้ว {done} จาก {total} ล้มเหลว: {names}"
 
-#: compressionManager.py:456
+#: compressionManager.py:513
 msgid "Extracted {name} to {path}"
 msgstr "แยก {name} ไปยัง {path} แล้ว"
 
-#: compressionManager.py:519
+#: compressionManager.py:578
 msgid "Extracting {count} files..."
 msgstr "กำลังแยก {count} ไฟล์..."
 
-#: compressionManager.py:469
+#: compressionManager.py:526
 msgid "Extracting..."
 msgstr "กำลังแยก..."
 
-#: compressionManager.py:452
+#: compressionManager.py:509
 msgid "Extraction completed to {path}"
 msgstr "การแยกไปยัง {path} เสร็จสมบูรณ์"
 
-#: compressionManager.py:507
+#: compressionManager.py:566
 msgid "Extraction completed: {count} files, each in its own folder"
 msgstr "การแยกเสร็จสมบูรณ์: {count} ไฟล์ แต่ละไฟล์อยู่ในโฟลเดอร์ของตัวเอง"
 
-#: compressionManager.py:440
+#: compressionManager.py:497
 msgid "Extraction failed"
 msgstr "การแยก ล้มเหลว"
 
-#: compressionManager.py:404
 #: compressionManager.py:461
+#: compressionManager.py:518
 msgid "Extraction failed: {error}"
 msgstr "การแยก ล้มเหลว: {error}"
 
-#: compressionManager.py:482
+#: compressionManager.py:539
 msgid "Extraction is already running"
 msgstr "การแยกกำลังทำงานอยู่แล้ว"
 
-#: compressionManager.py:435
+#: compressionManager.py:492
 msgid "Extraction timed out"
 msgstr "การแยกหมดเวลา"
 
-#: folderTools.py:1988
+#: robocopyManager.py:385
+msgid "Failed ({n}):"
+msgstr "ล้มเหลว ({n}):"
+
+#: folderTools.py:1995
 msgid "Failed to rename any folders"
 msgstr "ไม่สามารถเปลี่ยนชื่อโฟลเดอร์ใดๆ ได้"
 
-#: compressionManager.py:201
+#: compressionManager.py:253
 msgid "Failed to start compression"
 msgstr "ไม่สามารถเริ่มการบีบอัดได้"
 
-#: freezeManager.py:667
+#: freezeManager.py:668
 msgid "File"
 msgstr "ไฟล์"
 
-#: contextMenu.py:383
-#: contextMenu.py:386
+#: contextMenu.py:412
+#: contextMenu.py:415
 msgid "File Basket"
 msgstr "ตะกร้าไฟล์"
 
@@ -846,15 +875,15 @@ msgstr "ตะกร้าไฟล์"
 msgid "File Basket Collection"
 msgstr "การรวบรวมตะกร้าไฟล์"
 
-#: xPlorer_engine.py:1105
+#: xPlorer_engine.py:1086
 msgid "File Basket: Add selected item(s) to the file basket (single tap), open the file basket (double tap), or clear the file basket (triple tap)"
 msgstr "ตะกร้าไฟล์: เพิ่มรายการที่เลือกไปยังตะกร้าไฟล์ (แตะครั้งเดียว), เปิดตะกร้าไฟล์ (แตะสองครั้ง), หรือล้างตะกร้าไฟล์ (แตะสามครั้ง)"
 
-#: batchRenameManager.py:238
+#: batchRenameManager.py:259
 msgid "File already exists: {0}"
 msgstr "มีไฟล์นี้อยู่แล้ว: {0}"
 
-#: xPlorer_engine.py:1112
+#: xPlorer_engine.py:1093
 msgid "File basket manager not available"
 msgstr "ตัวจัดการตะกร้าไฟล์ไม่พร้อมใช้งาน"
 
@@ -887,13 +916,13 @@ msgstr "ชื่อไฟล์ {index}:"
 msgid "File name:"
 msgstr "ชื่อไฟล์:"
 
-#: folderTools.py:1733
+#: folderTools.py:1737
 msgid "File not found"
 msgstr "ไม่พบไฟล์"
 
-#: xPlorer_engine.py:1062
-#: xPlorer_engine.py:1068
-#: xPlorer_engine.py:1089
+#: xPlorer_engine.py:1051
+#: xPlorer_engine.py:1057
+#: xPlorer_engine.py:1074
 msgid "File operations manager not available"
 msgstr "ตัวจัดการการทำงานของไฟล์ไม่พร้อมใช้งาน"
 
@@ -901,7 +930,7 @@ msgstr "ตัวจัดการการทำงานของไฟล์
 msgid "File renamed to {name}"
 msgstr "เปลี่ยนชื่อไฟล์เป็น {name} แล้ว"
 
-#: contextMenu.py:970
+#: contextMenu.py:1031
 msgid "File system: {0}"
 msgstr "ระบบไฟล์: {0}"
 
@@ -921,15 +950,15 @@ msgstr "ไฟล์เท่านั้น"
 msgid "Filter (type to narrow the list):"
 msgstr "ตัวกรอง (พิมพ์เพื่อจำกัดรายการให้แคบลง):"
 
-#: batchRenameManager.py:59
+#: batchRenameManager.py:60
 msgid "Find and replace"
 msgstr "ค้นหาและแทนที่"
 
-#: robocopyManager.py:490
+#: robocopyManager.py:563
 msgid "Finished {n} of {total}: {name}"
 msgstr "เสร็จสิ้น {n} จาก {total}: {name}"
 
-#: contextMenu.py:451
+#: contextMenu.py:480
 msgid "Flat View"
 msgstr "มุมมองแบบแบน"
 
@@ -937,50 +966,50 @@ msgstr "มุมมองแบบแบน"
 msgid "Flat View: {0}"
 msgstr "มุมมองแบบแบน: {0}"
 
-#: xPlorer_engine.py:954
+#: xPlorer_engine.py:951
 msgid "Flat view tool not available"
 msgstr "เครื่องมือมุมมองแบบแบนไม่พร้อมใช้งาน"
 
-#: folderTools.py:1188
+#: folderTools.py:1189
 msgid "Focus a single file first to select others with the same extension"
 msgstr "โฟกัสไฟล์เดียว1ไฟล์ก่อน เพื่อเลือกไฟล์อื่นที่มีนามสกุลเดียวกัน"
 
 #: flatViewManager.py:46
-#: folderTools.py:302
-#: folderTools.py:342
-#: freezeManager.py:667
+#: folderTools.py:303
+#: folderTools.py:343
+#: freezeManager.py:668
 msgid "Folder"
 msgstr "โฟล์เดอร์"
 
-#: folderTools.py:768
-#: folderTools.py:838
+#: folderTools.py:769
+#: folderTools.py:839
 msgid "Folder '{}' already exists, creating '{}' instead"
 msgstr "มีโฟล์เดอร์ '{}' อยู่แล้ว กำลังสร้าง '{}' แทน"
 
-#: contextMenu.py:407
+#: contextMenu.py:436
 msgid "Folder Sync & Compare"
 msgstr "ซิงค์และเปรียบเทียบโฟลเดอร์"
 
-#: xPlorer_engine.py:1459
+#: xPlorer_engine.py:1453
 msgid "Folder creation dialog not available"
 msgstr "ไม่มีหน้าต่างสร้างโฟลเดอร์"
 
-#: xPlorer_engine.py:1408
+#: xPlorer_engine.py:1406
 msgid "Folder creator helper not available"
 msgstr "ไม่มีตัวช่วยสร้างโฟลเดอร์"
 
-#: contextMenu.py:564
-#: contextMenu.py:634
-#: contextMenu.py:637
-#: contextMenu.py:640
+#: contextMenu.py:595
+#: contextMenu.py:665
+#: contextMenu.py:668
+#: contextMenu.py:671
 msgid "Folder info"
 msgstr "ข้อมูลโฟลเดอร์"
 
-#: folderTools.py:217
+#: folderTools.py:218
 msgid "Folder title:"
 msgstr "ชื่อโฟลเดอร์:"
 
-#: contextMenu.py:456
+#: contextMenu.py:485
 msgid "Folder to ISO"
 msgstr "โฟลเดอร์เป็น ISO"
 
@@ -988,7 +1017,7 @@ msgstr "โฟลเดอร์เป็น ISO"
 msgid "Folders and files"
 msgstr "โฟลเดอร์และไฟล์"
 
-#: workspaceManager.py:86
+#: workspaceManager.py:122
 msgid "Folders in this workspace:"
 msgstr "โฟลเดอร์ในพื้นที่ทำงานนี้:"
 
@@ -1008,62 +1037,62 @@ msgstr "พบกลุ่มที่ซ้ำกัน {0} กลุ่ม"
 msgid "Found {0} duplicate groups, {1} redundant files"
 msgstr "พบกลุ่มที่ซ้ำกัน {0} กลุ่ม, ไฟล์ส่วนเกิน {1} ไฟล์"
 
-#: contextMenu.py:984
+#: contextMenu.py:1045
 msgid "Free space: {0}"
 msgstr "พื้นที่ว่าง: {0}"
 
-#: freezeManager.py:1059
+#: freezeManager.py:1079
 msgid "Freeze"
 msgstr "แช่แข็ง"
 
-#: contextMenu.py:423
+#: contextMenu.py:452
 msgid "Freeze Selected"
 msgstr "แช่แข็งรายการที่เลือก"
 
-#: xPlorer_engine.py:1123
+#: xPlorer_engine.py:1104
 msgid "Freeze manager not available"
 msgstr "ไม่มีตัวจัดการการแช่แข็ง"
 
-#: freezeManager.py:1061
+#: freezeManager.py:1081
 msgid "Freeze, {count} items"
 msgstr "แช่แข็งแล้ว, {count} รายการ"
 
-#: xPlorer_engine.py:1127
+#: xPlorer_engine.py:1108
 msgid "Freeze: freeze selected items (single tap), unfreeze selected items (double tap), or open the Freezer list (triple tap)"
 msgstr "แช่แข็ง: แช่แข็งรายการที่เลือก (แตะครั้งเดียว), ยกเลิกการแช่แข็งรายการที่เลือก (แตะสองครั้ง), หรือเปิดรายการที่แช่แข็ง (แตะสามครั้ง)"
 
-#: contextMenu.py:428
-#: freezeManager.py:635
+#: contextMenu.py:457
+#: freezeManager.py:636
 msgid "Freezer"
 msgstr "รายการที่แช่แข็ง"
 
-#: freezeManager.py:680
+#: freezeManager.py:681
 msgid "Freezer - {count} frozen items"
 msgstr "รายการที่แช่แข็ง - {count} รายการที่แช่แข็ง"
 
-#: freezeManager.py:832
-#: freezeManager.py:893
+#: freezeManager.py:852
+#: freezeManager.py:913
 msgid "Freezing"
 msgstr "กำลังตรึง"
 
-#: freezeManager.py:1086
+#: freezeManager.py:1106
 msgid "Frozen by a parent folder. Unfreeze the parent folder instead"
 msgstr "ถูกตรึงโดยโฟลเดอร์หลัก โปรดเลิกตรึงโฟลเดอร์หลักแทน"
 
-#: batchRenameManager.py:232
-#: batchRenameManager.py:402
+#: batchRenameManager.py:253
+#: batchRenameManager.py:423
 msgid "Frozen item skipped: {0}"
 msgstr "ข้ามรายการที่ถูกตรึง: {0}"
 
-#: freezeManager.py:642
+#: freezeManager.py:643
 msgid "Frozen items"
 msgstr "รายการที่ถูกตรึง"
 
-#: contextMenu.py:827
+#: contextMenu.py:888
 msgid "GB"
 msgstr "GB"
 
-#: contextMenu.py:439
+#: contextMenu.py:468
 msgid "Headline Case"
 msgstr "ตัวพิมพ์หัวข้อ"
 
@@ -1087,7 +1116,7 @@ msgstr "เหมือนกัน"
 msgid "Include subfolder contents in folder sizes"
 msgstr "รวมเนื้อหาของโฟลเดอร์ย่อยในขนาดโฟลเดอร์"
 
-#: folderTools.py:1557
+#: folderTools.py:1558
 msgid "Include subfolders (search all levels, like Flat View)"
 msgstr "รวมโฟลเดอร์ย่อย (ค้นหาทุกระดับ เช่น มุมมองแบบแบน)"
 
@@ -1099,16 +1128,16 @@ msgstr "รวมเนื้อหาของโฟลเดอร์ย่อ
 msgid "Including subfolders"
 msgstr "กำลังรวมโฟลเดอร์ย่อย"
 
-#: folderTools.py:353
+#: folderTools.py:354
 msgid "Invalid number for folders"
 msgstr "จำนวนโฟลเดอร์ไม่ถูกต้อง"
 
-#: folderTools.py:1642
-#: folderTools.py:1848
+#: folderTools.py:1646
+#: folderTools.py:1855
 msgid "Invalid regular expression: {0}"
 msgstr "นิพจน์เรกูลาเอ็กสเพรสชันไม่ถูกต้อง: {0}"
 
-#: contextMenu.py:479
+#: contextMenu.py:508
 msgid "Invert selection"
 msgstr "สลับการเลือก"
 
@@ -1124,7 +1153,7 @@ msgstr "รายการ"
 msgid "Items in the basket:"
 msgstr "รายการในตะกร้า:"
 
-#: contextMenu.py:827
+#: contextMenu.py:888
 msgid "KB"
 msgstr "KB"
 
@@ -1156,31 +1185,31 @@ msgstr "ซ้าย: {0}   ขวา: {1}"
 msgid "List folders before files"
 msgstr "แสดงโฟลเดอร์ก่อนไฟล์"
 
-#: workspaceManager.py:271
+#: workspaceManager.py:307
 msgid "Load Workspace"
 msgstr "โหลดพื้นที่ทำงาน"
 
-#: workspaceManager.py:670
+#: workspaceManager.py:705
 msgid "Loaded workspace {name}: opened {opened}, already open {reused}"
 msgstr "โหลดพื้นที่ทำงาน {name} แล้ว: เปิด {opened}, เปิดอยู่แล้ว {reused}"
 
-#: contextMenu.py:968
+#: contextMenu.py:1029
 msgid "Local"
 msgstr "ในเครื่อง"
 
-#: contextMenu.py:992
+#: contextMenu.py:1053
 msgid "Location: {0}"
 msgstr "ตำแหน่ง: {0}"
 
-#: contextMenu.py:435
+#: contextMenu.py:464
 msgid "Lowercase"
 msgstr "ตัวพิมพ์เล็ก"
 
-#: contextMenu.py:827
+#: contextMenu.py:888
 msgid "MB"
 msgstr "เมกะไบต์"
 
-#: contextMenu.py:402
+#: contextMenu.py:431
 msgid "Mark Left Folder (Sync Compare)"
 msgstr "กำหนดโฟลเดอร์ซ้าย (เปรียบเทียบซิงค์)"
 
@@ -1188,11 +1217,11 @@ msgstr "กำหนดโฟลเดอร์ซ้าย (เปรียบ�
 msgid "Marked as left folder: {0}. Navigate to the right folder and run compare again"
 msgstr "กำหนดเป็นโฟลเดอร์ซ้ายแล้ว: {0} ไปที่โฟลเดอร์ขวาแล้วเรียกใช้การเปรียบเทียบอีกครั้ง"
 
-#: folderTools.py:1577
+#: folderTools.py:1578
 msgid "Matching items (Enter opens, Ctrl+C/Ctrl+X copy/cut, Ctrl+Space toggles a pick, right-click or Menu key for more):"
 msgstr "รายการที่ตรงกัน (กด Enter เพื่อเปิด, Ctrl+C/Ctrl+X เพื่อคัดลอก/ตัด, Ctrl+Space เพื่อเลือก/ยกเลิกการเลือก, คลิกขวาหรือกดปุ่มเมนูสำหรับตัวเลือกเพิ่มเติม):"
 
-#: folderTools.py:350
+#: folderTools.py:351
 msgid "Maximum 100 folders allowed"
 msgstr "อนุญาตสูงสุด 100 โฟลเดอร์"
 
@@ -1205,11 +1234,11 @@ msgstr "คัดลอกแบบมิรเรอร์"
 msgid "Mirror copied {0} items from the basket"
 msgstr "คัดลอกแบบมิเรอร์ {0} รายการจากตะกร้า"
 
-#: batchRenameManager.py:406
+#: batchRenameManager.py:427
 msgid "Missing file, cannot undo: {0}"
 msgstr "ไม่พบไฟล์ ไม่สามารถเลิกทำได้: {0}"
 
-#: contextMenu.py:1015
+#: contextMenu.py:1076
 msgid "Modified: {0}"
 msgstr "แก้ไขเมื่อ: {0}"
 
@@ -1218,23 +1247,27 @@ msgstr "แก้ไขเมื่อ: {0}"
 msgid "Move"
 msgstr "ย้าย"
 
-#: workspaceManager.py:326
+#: workspaceManager.py:362
 msgid "Move Down"
 msgstr "ย้ายลง"
 
-#: workspaceManager.py:325
+#: workspaceManager.py:361
 msgid "Move Up"
 msgstr "ย้ายขึ้น"
 
-#: freezeManager.py:29
+#: robocopyManager.py:588
+msgid "Move again"
+msgstr "ย้ายอีกครั้ง"
+
+#: freezeManager.py:30
 msgid "Move canceled"
 msgstr "ยกเลิกการย้าย"
 
-#: folderTools.py:1826
+#: folderTools.py:1830
 msgid "Move {count} item(s) to the Recycle Bin?"
 msgstr "ย้าย {count} รายการ ไปยังถังรีไซเคิลหรือไม่"
 
-#: robocopyManager.py:503
+#: robocopyManager.py:576
 msgid "Moved"
 msgstr "ย้ายแล้ว"
 
@@ -1242,15 +1275,23 @@ msgstr "ย้ายแล้ว"
 msgid "Moved {0} items from the basket"
 msgstr "ย้าย {0} รายการออกจากตะกร้า"
 
-#: folderTools.py:1833
+#: folderTools.py:1837
 msgid "Moved {count} item(s) to the Recycle Bin"
 msgstr "ย้าย {count} รายการไปยังถังรีไซเคิล"
 
-#: batchRenameManager.py:43
+#: robocopyManager.py:419
+msgid "Moving"
+msgstr "กำลังย้าย"
+
+#: robocopyManager.py:420
+msgid "Moving files"
+msgstr "กำลังย้ายไฟล์"
+
+#: batchRenameManager.py:44
 msgid "Multi-Rename Tool"
 msgstr "เครื่องมือเปลี่ยนชื่อหลายรายการ"
 
-#: contextMenu.py:481
+#: contextMenu.py:510
 msgid "Multi-select"
 msgstr "เลือกหลายรายการ"
 
@@ -1270,11 +1311,11 @@ msgstr "ชื่อจาก A ถึง Z"
 msgid "Name, Z to A"
 msgstr "ชื่อจาก Z ถึง A"
 
-#: contextMenu.py:991
+#: contextMenu.py:1052
 msgid "Name: {0}"
 msgstr "ชื่อ: {0}"
 
-#: contextMenu.py:968
+#: contextMenu.py:1029
 msgid "Network name: {0}"
 msgstr "ชื่อเครือข่าย: {0}"
 
@@ -1282,14 +1323,14 @@ msgstr "ชื่อเครือข่าย: {0}"
 msgid "New name is the same as the current name"
 msgstr "ชื่อใหม่เหมือนกับชื่อปัจจุบัน"
 
-#: workspaceManager.py:75
+#: workspaceManager.py:111
 msgid "New workspace"
 msgstr "พื้นที่ทำงานใหม่"
 
 #: flatViewManager.py:225
 #: syncCompareManager.py:175
 #: syncCompareManager.py:189
-#: xPlorer_engine.py:1463
+#: xPlorer_engine.py:1457
 msgid "No Explorer folder detected"
 msgstr "ไม่พบโฟลเดอร์ Explorer"
 
@@ -1298,12 +1339,12 @@ msgstr "ไม่พบโฟลเดอร์ Explorer"
 msgid "No access to size data"
 msgstr "ไม่สามารถเข้าถึงข้อมูลขนาดได้"
 
-#: folderTools.py:1127
-#: folderTools.py:1479
+#: folderTools.py:1128
+#: folderTools.py:1480
 msgid "No active File Explorer window found"
 msgstr "ไม่พบหน้าต่าง File Explorer ที่ใช้งานอยู่"
 
-#: batchRenameManager.py:220
+#: batchRenameManager.py:241
 msgid "No changes to apply"
 msgstr "ไม่มีเปลี่ยนแปลงที่ต้องใช้"
 
@@ -1324,7 +1365,7 @@ msgstr "ไม่ได้เลือกกลุ่มไฟล์ที่ซ
 msgid "No files found"
 msgstr "ไม่พบไฟล์"
 
-#: batchRenameManager.py:335
+#: batchRenameManager.py:356
 msgid "No files selected or found in the current folder"
 msgstr "ไม่ได้เลือกหรือพบไฟล์ในโฟลเดอร์ปัจจุบัน"
 
@@ -1332,59 +1373,59 @@ msgstr "ไม่ได้เลือกหรือพบไฟล์ในโ
 msgid "No files were created"
 msgstr "ไม่มีการสร้างไฟล์"
 
-#: workspaceManager.py:221
+#: workspaceManager.py:257
 msgid "No folder selected"
 msgstr "ไม่ได้เลือกโฟลเดอร์"
 
-#: folderTools.py:2003
-#: folderTools.py:2009
-#: folderTools.py:2018
-#: folderTools.py:2024
+#: folderTools.py:2010
+#: folderTools.py:2016
+#: folderTools.py:2025
+#: folderTools.py:2031
 msgid "No folders found"
 msgstr "ไม่พบโฟลเดอร์"
 
-#: xPlorer_engine.py:1488
+#: xPlorer_engine.py:1482
 msgid "No folders selected"
 msgstr "ไม่ได้เลือกโฟลเดอร์"
 
-#: xPlorer_engine.py:1502
+#: xPlorer_engine.py:1496
 msgid "No folders selected or current folder not available"
 msgstr "ไม่ได้เลือกโฟลเดอร์ หรือโฟลเดอร์ปัจจุบันไม่พร้อมใช้งาน"
 
-#: folderTools.py:416
-#: folderTools.py:812
-#: folderTools.py:862
+#: folderTools.py:417
+#: folderTools.py:813
+#: folderTools.py:863
 msgid "No folders were created"
 msgstr "ไม่มีการสร้างโฟลเดอร์"
 
 #: fileBasketManager.py:107
 #: flatViewManager.py:176
 #: flatViewManager.py:190
-#: folderTools.py:146
-#: freezeManager.py:691
+#: folderTools.py:147
+#: freezeManager.py:711
 #: syncCompareManager.py:127
 msgid "No item selected"
 msgstr "ไม่ได้เลือกรายการ"
 
-#: contextMenu.py:899
+#: contextMenu.py:960
 msgid "No item to show properties for"
 msgstr "ไม่มีรายการให้แสดงคุณสมบัติ"
 
-#: folderTools.py:1139
-#: folderTools.py:1491
+#: folderTools.py:1140
+#: folderTools.py:1492
 msgid "No items in folder"
 msgstr "ไม่มีรายการในโฟลเดอร์"
 
 #: clipboardManager.py:30
 #: clipboardManager.py:68
-#: compressionManager.py:161
-#: compressionManager.py:330
+#: compressionManager.py:216
+#: compressionManager.py:387
 #: fileBasketManager.py:225
 #: fileOperations.py:1076
 #: fileOperations.py:1418
 #: fileOperations.py:1448
-#: freezeManager.py:1037
-#: freezeManager.py:1068
+#: freezeManager.py:1057
+#: freezeManager.py:1088
 msgid "No items selected"
 msgstr "ไม่ได้เลือกรายการ"
 
@@ -1392,7 +1433,7 @@ msgstr "ไม่ได้เลือกรายการ"
 msgid "No items to show"
 msgstr "ไม่มีรายการให้แสดง"
 
-#: folderTools.py:1274
+#: folderTools.py:1275
 msgid "No matches found for {term}"
 msgstr "ไม่พบผลลัพธ์ที่ตรงกับ {term}"
 
@@ -1401,21 +1442,21 @@ msgstr "ไม่พบผลลัพธ์ที่ตรงกับ {term}"
 msgid "No operations recorded yet"
 msgstr "ยังไม่มีการบันทึกการทำงาน"
 
-#: contextMenu.py:279
+#: contextMenu.py:282
 msgid "No recent locations yet"
 msgstr "ยังไม่มีตำแหน่งล่าสุด"
 
-#: batchRenameManager.py:378
-#: batchRenameManager.py:391
+#: batchRenameManager.py:399
+#: batchRenameManager.py:412
 msgid "No rename operation to undo"
 msgstr "ไม่มีการดำเนินการเปลี่ยนชื่อให้เลิกทำ"
 
-#: folderTools.py:1728
-#: folderTools.py:1764
-#: folderTools.py:1785
-#: folderTools.py:1799
-#: folderTools.py:1812
-#: folderTools.py:1823
+#: folderTools.py:1732
+#: folderTools.py:1768
+#: folderTools.py:1789
+#: folderTools.py:1803
+#: folderTools.py:1816
+#: folderTools.py:1827
 msgid "No result selected"
 msgstr "ไม่ได้เลือกผลลัพธ์"
 
@@ -1423,25 +1464,25 @@ msgstr "ไม่ได้เลือกผลลัพธ์"
 msgid "No text files selected"
 msgstr "ไม่ได้เลือกไฟล์ข้อความ"
 
-#: folderTools.py:754
-#: folderTools.py:824
+#: folderTools.py:755
+#: folderTools.py:825
 msgid "No valid folder names found in the file"
 msgstr "ไม่พบชื่อโฟลเดอร์ที่ถูกต้องในไฟล์"
 
-#: folderTools.py:371
+#: folderTools.py:372
 msgid "No valid folder names provided"
 msgstr "ไม่ได้ระบุชื่อโฟลเดอร์ที่ถูกต้อง"
 
-#: workspaceManager.py:190
+#: workspaceManager.py:226
 msgid "No valid folder paths found"
 msgstr "ไม่พบเส้นทางโฟลเดอร์ที่ถูกต้อง"
 
-#: workspaceManager.py:314
+#: workspaceManager.py:350
 msgid "No workspace selected"
 msgstr "ไม่ได้เลือกพื้นที่ทำงาน"
 
-#: workspaceManager.py:301
-#: workspaceManager.py:310
+#: workspaceManager.py:337
+#: workspaceManager.py:346
 msgid "No workspaces saved yet"
 msgstr "ยังไม่มีการบันทึกพื้นที่ทำงาน"
 
@@ -1449,16 +1490,16 @@ msgstr "ยังไม่มีการบันทึกพื้นที่
 msgid "None of the copies are directly in the scanned folder"
 msgstr "ไม่สำเนาใดอยู่"
 
-#: workspaceManager.py:675
+#: workspaceManager.py:710
 msgid "None of the folders in workspace {0} could be found"
 msgstr "ไม่พบโฟลเดอร์ใดในพื้นที่ทำงาน {0}"
 
-#: contextMenu.py:233
-#: contextMenu.py:269
+#: contextMenu.py:235
+#: contextMenu.py:271
 msgid "Normal display"
 msgstr "การแสดงผลปกติ"
 
-#: folderTools.py:1565
+#: folderTools.py:1566
 msgid "Normal search"
 msgstr "การค้นหาปกติ"
 
@@ -1466,26 +1507,32 @@ msgstr "การค้นหาปกติ"
 msgid "Not enough free disk space"
 msgstr "พื้นที่ว่างในดิสก์ไม่เพียงพอ"
 
-#: xPlorer_engine.py:1533
+#: xPlorer_engine.py:1527
 msgid "Not focused on File Explorer"
 msgstr "ไม่ได้โฟกัสอยู่ที่ File Explorer"
 
-#: freezeManager.py:1088
+#: freezeManager.py:1108
 msgid "Not frozen"
 msgstr "ไม่ได้แช่แข็ง"
 
 #: createFile.py:198
 #: fileOperations.py:1187
 #: fileOperations.py:1366
-#: folderTools.py:700
-#: folderTools.py:1102
-#: folderTools.py:1181
-#: folderTools.py:1214
-#: folderTools.py:1451
-#: xPlorer_engine.py:1138
-#: xPlorer_engine.py:1211
+#: folderTools.py:701
+#: folderTools.py:1103
+#: folderTools.py:1182
+#: folderTools.py:1215
+#: folderTools.py:1452
+#: xPlorer_engine.py:1043
+#: xPlorer_engine.py:1048
+#: xPlorer_engine.py:1119
+#: xPlorer_engine.py:1192
 msgid "Not in File Explorer"
 msgstr "ไม่อยู่ใน File Explorer"
+
+#: robocopyManager.py:362
+msgid "Nothing to copy again"
+msgstr "ไม่มีอะไรให้คัดลอกอีกครั้ง"
 
 #: duplicateFinderManager.py:170
 msgid "Nothing to remove in this group"
@@ -1495,11 +1542,11 @@ msgstr "ไม่มีสิ่งใดให้ลบในกลุ่มน
 msgid "Number of files to create:"
 msgstr "จำนวนไฟล์ที่ต้องสร้าง:"
 
-#: folderTools.py:347
+#: folderTools.py:348
 msgid "Number of folders must be at least 1"
 msgstr "จำนวนโฟลเดอร์ต้องมีอย่างน้อย 1"
 
-#: folderTools.py:225
+#: folderTools.py:226
 msgid "Number of folders:"
 msgstr "จำนวนโฟลเดอร์:"
 
@@ -1519,19 +1566,19 @@ msgstr "เฉพาะในขวา"
 msgid "Open Containing Folder"
 msgstr "เปิดโฟลเดอร์ที่บรรจุอยู่"
 
-#: contextMenu.py:418
+#: contextMenu.py:447
 msgid "Open Freezer"
 msgstr "เปิด Freezer"
 
-#: folderTools.py:1769
+#: folderTools.py:1773
 msgid "Open to path"
 msgstr "เปิดไปยังพาธ"
 
-#: xPlorer_engine.py:1037
+#: xPlorer_engine.py:1026
 msgid "Open xPlorer context menu (single tap), Recent Locations (double tap), or Current folder size list (triple tap)"
 msgstr "เปิดเมนูบริบท xPlorer (แตะครั้งเดียว), ตำแหน่งล่าสุด (แตะสองครั้ง), หรือรายการขนาดโฟลเดอร์ปัจจุบัน (แตะสามครั้ง)"
 
-#: contextMenu.py:533
+#: contextMenu.py:564
 #: operationHistoryManager.py:26
 msgid "Operation History"
 msgstr "ประวัติการทำงาน"
@@ -1540,19 +1587,19 @@ msgstr "ประวัติการทำงาน"
 msgid "Operation history cleared"
 msgstr "ล้างประวัติการทำงานแล้ว"
 
-#: workspaceManager.py:95
+#: workspaceManager.py:131
 msgid "Or paste/type folder paths here, one per line:"
 msgstr "หรือวาง/พิมพ์พาธโฟลเดอร์ที่นี่ บรรทัดละหนึ่งพาธ:"
 
-#: batchRenameManager.py:409
+#: batchRenameManager.py:430
 msgid "Original name is taken, cannot undo: {0}"
 msgstr "ชื่อเดิมถูกใช้ไปแล้ว ไม่สามารถเลิกทำได้: {0}"
 
-#: freezeManager.py:32
+#: freezeManager.py:33
 msgid "Overwrite canceled"
 msgstr "ยกเลิกการเขียนทับแล้ว"
 
-#: freezeManager.py:31
+#: freezeManager.py:32
 msgid "Paste canceled"
 msgstr "ยกเลิกการวางแล้ว"
 
@@ -1560,23 +1607,37 @@ msgstr "ยกเลิกการวางแล้ว"
 msgid "Path not found: {0}"
 msgstr "ไม่พบเส้นทาง: {0}"
 
-#: folderTools.py:1572
+#: folderTools.py:1573
 msgid "Pattern / search text (meaning depends on the mode above):"
 msgstr "รูปแบบ / ข้อความค้นหา (ความหมายขึ้นอยู่กับโหมดด้านบน):"
 
-#: contextMenu.py:230
+#: progressDialog.py:88
+#: progressDialog.py:242
+msgid "Pause"
+msgstr "พักชั่วคราว"
+
+#: progressDialog.py:231
+msgid "Pause is not available right now"
+msgstr "การพักชั่วคราวไม่สามารถใช้งานได้ในขณะนี้"
+
+#: progressDialog.py:237
+#: progressDialog.py:238
+msgid "Paused"
+msgstr "พักชั่วคราวแล้ว"
+
+#: contextMenu.py:232
 msgid "Pin"
 msgstr "ปักหมุด"
 
-#: workspaceManager.py:323
+#: workspaceManager.py:359
 msgid "Pin to Top"
 msgstr "ปักหมุดไว้ด้านบน"
 
-#: contextMenu.py:259
+#: contextMenu.py:261
 msgid "Pinned"
 msgstr "ปักหมุดแล้ว"
 
-#: workspaceManager.py:341
+#: workspaceManager.py:377
 msgid "Pinned to top: {0}"
 msgstr "ปักหมุดไว้ด้านบนแล้ว: {0}"
 
@@ -1584,11 +1645,11 @@ msgstr "ปักหมุดไว้ด้านบนแล้ว: {0}"
 msgid "Please choose a valid destination folder"
 msgstr "กรุณาเลือกโฟลเดอร์ปลายทางที่ถูกต้อง"
 
-#: folderTools.py:713
+#: folderTools.py:714
 msgid "Please select a .txt or .rtf file"
 msgstr "กรุณาเลือกไฟล์ .txt หรือ .rtf"
 
-#: compressionManager.py:335
+#: compressionManager.py:392
 msgid "Please select a compressed file"
 msgstr "กรุณาเลือกไฟล์บีบอัด"
 
@@ -1612,45 +1673,57 @@ msgstr "กรุณาเลือกเพียงโฟลเดอร์เ
 msgid "Please select only one item"
 msgstr "กรุณาเลือกเพียงรายการเดียว"
 
-#: folderTools.py:706
+#: folderTools.py:707
 msgid "Please select only one text file"
 msgstr "กรุณาเลือกเพียงไฟล์ข้อความเดียว"
 
-#: batchRenameManager.py:90
+#: batchRenameManager.py:91
 msgid "Preview of new file names:"
 msgstr "ตัวอย่างชื่อไฟล์ใหม่:"
 
-#: folderTools.py:1148
-#: folderTools.py:1495
+#: batchRenameManager.py:190
+msgid "Preview stopped: the regular expression is too slow"
+msgstr "หยุดตัวอย่างชั่วคราว: นิพจน์ทั่วไปทำงานช้าเกินไป"
+
+#: folderTools.py:1149
+#: folderTools.py:1496
 msgid "Processing {count} items in background..."
 msgstr "กำลังประมวลผล {count} รายการในเบื้องหลัง..."
 
-#: contextMenu.py:555
-#: contextMenu.py:929
+#: progressDialog.py:221
+msgid "Progress: {percent}%"
+msgstr "ความคืบหน้า: {percent}%"
+
+#: progressDialog.py:157
+msgid "Progress: {value}"
+msgstr "ความคืบหน้า: {value}"
+
+#: contextMenu.py:586
+#: contextMenu.py:990
 msgid "Properties"
 msgstr "คุณสมบัติ"
 
-#: xPlorer_engine.py:1449
+#: xPlorer_engine.py:1443
 msgid "Properties menu not available"
 msgstr "เมนูคุณสมบัติไม่สามารถใช้งานได้"
 
-#: contextMenu.py:750
+#: contextMenu.py:784
 msgid "Read-only"
 msgstr "read-only"
 
-#: contextMenu.py:750
+#: contextMenu.py:784
 msgid "Read-only (frozen, managed by the Freezer)"
 msgstr "อ่านอย่างเดียว (ถูกแช่แข็ง จัดการโดย Freezer)"
 
-#: contextMenu.py:790
+#: contextMenu.py:851
 msgid "Read-only turned off"
 msgstr "ปิดโหมดอ่านอย่างเดียว"
 
-#: contextMenu.py:790
+#: contextMenu.py:851
 msgid "Read-only turned on"
 msgstr "เปิด"
 
-#: contextMenu.py:530
+#: contextMenu.py:561
 msgid "Recent Locations"
 msgstr "ตำแหน่งที่ใช้ล่าสุด"
 
@@ -1658,16 +1731,22 @@ msgstr "ตำแหน่งที่ใช้ล่าสุด"
 msgid "Recent operations (most recent first):"
 msgstr "การดำเนินการล่าสุด (ล่าสุดก่อน):"
 
-#: folderTools.py:1565
+#: folderTools.py:1566
 msgid "Regex"
 msgstr "นิพจน์เรกูลาร์"
+
+#: batchRenameManager.py:184
+#: folderTools.py:1641
+#: folderTools.py:1850
+msgid "Regular expression rejected: too long or too complex"
+msgstr "นิพจน์ทั่วไปถูกปฏิเสธ: ยาวเกินไปหรือซับซ้อนเกินไป"
 
 #: syncCompareManager.py:52
 msgid "Relative Path"
 msgstr "พาธสัมพัทธ์"
 
 #: fileBasketManager.py:72
-#: workspaceManager.py:103
+#: workspaceManager.py:139
 msgid "Remove Selected"
 msgstr "ลบที่เลือก"
 
@@ -1675,19 +1754,19 @@ msgstr "ลบที่เลือก"
 msgid "Removed {0} duplicate copies of {1}"
 msgstr "ลบสำเนาที่ซ้ำกัน {0} สำเนาของ {1} แล้ว"
 
-#: freezeManager.py:28
+#: freezeManager.py:29
 msgid "Rename canceled"
 msgstr "ยกเลิกการเปลี่ยนชื่อ"
 
-#: batchRenameManager.py:54
+#: batchRenameManager.py:55
 msgid "Rename mode:"
 msgstr "โหมดการเปลี่ยนชื่อ:"
 
-#: contextMenu.py:502
+#: contextMenu.py:531
 msgid "Rename selected file"
 msgstr "เปลี่ยนชื่อไฟล์ที่เลือก"
 
-#: xPlorer_engine.py:1079
+#: xPlorer_engine.py:1064
 msgid "Rename selected file (single tap), rename using clipboard text (double tap), or undo the last batch rename operation (triple tap)"
 msgstr "เปลี่ยนชื่อไฟล์ที่เลือก (แตะครั้งเดียว), เปลี่ยนชื่อโดยใช้ข้อความในคลิปบอร์ด (แตะสองครั้ง), หรือเลิกทำ"
 
@@ -1699,7 +1778,7 @@ msgstr "เปลี่ยนชื่อ 1 ไฟล์แล้ว"
 msgid "Renamed to {name}"
 msgstr "เปลี่ยนชื่อเป็น {name} แล้ว"
 
-#: batchRenameManager.py:251
+#: batchRenameManager.py:272
 msgid "Renamed {0} files"
 msgstr "เปลี่ยนชื่อ {0} ไฟล์แล้ว"
 
@@ -1707,7 +1786,7 @@ msgstr "เปลี่ยนชื่อ {0} ไฟล์แล้ว"
 msgid "Renamed {old} to {new}"
 msgstr "เปลี่ยนชื่อ {old} เป็น {new} แล้ว"
 
-#: batchRenameManager.py:72
+#: batchRenameManager.py:73
 msgid "Replace with:"
 msgstr "แทนที่ด้วย:"
 
@@ -1715,56 +1794,80 @@ msgstr "แทนที่ด้วย:"
 msgid "Rescan"
 msgstr "สแกนใหม่"
 
-#: contextMenu.py:234
-#: contextMenu.py:269
+#: progressDialog.py:236
+msgid "Resume"
+msgstr "ทำต่อ"
+
+#: progressDialog.py:244
+msgid "Resumed"
+msgstr "ทำต่อแล้ว"
+
+#: contextMenu.py:236
+#: contextMenu.py:271
 msgid "Reversed display"
 msgstr "กลับลำดับการแสดงผล"
 
-#: batchRenameManager.py:418
+#: batchRenameManager.py:439
 msgid "Reverted {0} file names"
 msgstr "ย้อนกลับชื่อไฟล์ {0} ไฟล์แล้ว"
 
-#: contextMenu.py:515
+#: contextMenu.py:546
 msgid "Robocopy"
 msgstr "โรโบก็อปปี้"
 
-#: robocopyManager.py:499
+#: robocopyManager.py:572
 msgid "Robocopy cancelled"
 msgstr "ยกเลิก Robocopy แล้ว"
 
-#: robocopyManager.py:528
+#: robocopyManager.py:605
 msgid "Robocopy complete. {n} item(s) copied"
 msgstr "Robocopy เสร็จสมบูรณ์ คัดลอกแล้ว {n} รายการ"
 
-#: robocopyManager.py:514
-msgid "Robocopy finished. {ok} succeeded, {failed} failed"
-msgstr "Robocopy เสร็จสิ้น สำเร็จ {ok} รายการ, ล้มเหลว {failed} รายการ"
+#: robocopyManager.py:584
+msgid "Robocopy finished. {n} item(s) could not be transferred"
+msgstr "Robocopy เสร็จสิ้น ไม่สามารถถ่ายโอน {n} รายการได้"
 
-#: xPlorer_engine.py:988
+#: xPlorer_engine.py:981
 msgid "Robocopy manager not available"
 msgstr "ไม่พบตัวจัดการ Robocopy"
 
-#: robocopyManager.py:546
+#: robocopyManager.py:623
 msgid "Robocopy: Items That Could Not Be Copied"
 msgstr "Robocopy: รายการที่ไม่สามารถคัดลอกได้"
 
-#: xPlorer_engine.py:996
+#: xPlorer_engine.py:985
 msgid "Robocopy: single tap copy, double tap paste, triple tap move"
 msgstr "Robocopy: แตะครั้งเดียวคัดลอก แตะสองครั้งวาง แตะสามครั้งย้าย"
 
-#: contextMenu.py:404
+#: contextMenu.py:433
 msgid "Run Compare (Sync Compare)"
 msgstr "เรียกใช้การเปรียบเทียบ (เปรียบเทียบเพื่อซิงค์)"
 
-#: workspaceManager.py:108
+#: contextMenu.py:816
+msgid "Run as administrator turned off"
+msgstr "ปิดการทำงานในฐานะผู้ดูแลระบบแล้ว"
+
+#: contextMenu.py:816
+msgid "Run as administrator turned on"
+msgstr "เปิดการทำงานในฐานะผู้ดูแลระบบแล้ว"
+
+#: contextMenu.py:797
+msgid "Run this program as an administrator"
+msgstr "เรียกใช้โปรแกรมนี้ในฐานะผู้ดูแลระบบ"
+
+#: contextMenu.py:799
+msgid "Run this program as an administrator (set for all users)"
+msgstr "เรียกใช้โปรแกรมนี้ในฐานะผู้ดูแลระบบ (ตั้งค่าสำหรับผู้ใช้ทุกคน)"
+
+#: workspaceManager.py:144
 msgid "Save"
 msgstr "บันทึก"
 
-#: contextMenu.py:336
+#: contextMenu.py:339
 msgid "Save Current as Workspace..."
 msgstr "บันทึกปัจจุบันเป็นพื้นที่ทำงาน..."
 
-#: workspaceManager.py:51
+#: workspaceManager.py:87
 msgid "Save Workspace"
 msgstr "บันทึกพื้นที่ทำงาน"
 
@@ -1772,19 +1875,19 @@ msgstr "บันทึกพื้นที่ทำงาน"
 msgid "Save Zip File As"
 msgstr "บันทึกไฟล์ซิปเป็น"
 
-#: workspaceManager.py:263
+#: workspaceManager.py:299
 msgid "Saved workspaces (right-click or press the Menu key for pin/reorder/clear options):"
 msgstr "พื้นที่ทำงานที่บันทึกไว้ (คลิกขวาหรือกดปุ่มเมนูสำหรับตัวเลือกปักหมุด/จัดเรียงใหม่/ล้าง):"
 
-#: contextMenu.py:558
-#: contextMenu.py:608
-#: contextMenu.py:616
-#: contextMenu.py:622
-#: contextMenu.py:627
+#: contextMenu.py:589
+#: contextMenu.py:639
+#: contextMenu.py:647
+#: contextMenu.py:653
+#: contextMenu.py:658
 msgid "Say size"
 msgstr "แจ้งขนาด"
 
-#: xPlorer_engine.py:971
+#: xPlorer_engine.py:964
 msgid "Say size (single tap), compress zip (double tap), unzip (triple tap), or folder to ISO (quadruple tap)"
 msgstr "แจ้งขนาด (แตะครั้งเดียว), บีบอัดซิป (แตะสองครั้ง), แตกไฟล์ซิป (แตะสามครั้ง), หรือแปลงโฟลเดอร์เป็น ISO (แตะสี่ครั้ง)"
 
@@ -1800,7 +1903,7 @@ msgstr "กำลังสแกน กรุณารอสักครู่"
 msgid "Scanning..."
 msgstr "กำลังสแกน..."
 
-#: folderTools.py:1563
+#: folderTools.py:1564
 msgid "Search mode:"
 msgstr "โหมดค้นหา:"
 
@@ -1808,7 +1911,7 @@ msgstr "โหมดค้นหา:"
 msgid "Select Destination Directory"
 msgstr "เลือกไดเรกทอรีปลายทาง"
 
-#: workspaceManager.py:192
+#: workspaceManager.py:228
 msgid "Select Folder to Add"
 msgstr "เลือกโฟลเดอร์ที่จะเพิ่ม"
 
@@ -1816,24 +1919,24 @@ msgstr "เลือกโฟลเดอร์ที่จะเพิ่ม"
 msgid "Select a folder, or open one in Explorer, to scan for duplicates"
 msgstr "เลือกโฟลเดอร์ หรือเปิดโฟลเดอร์ใน Explorer เพื่อสแกนหาไฟล์ที่ซ้ำกัน"
 
-#: contextMenu.py:477
+#: contextMenu.py:506
 msgid "Select by Extension"
 msgstr "เลือกตามนามสกุล"
 
-#: contextMenu.py:483
-#: folderTools.py:1541
+#: contextMenu.py:512
+#: folderTools.py:1542
 msgid "Select by Search"
 msgstr "เลือกโดยการค้นหา"
 
-#: xPlorer_engine.py:939
+#: xPlorer_engine.py:936
 msgid "Select by Search: Opens Select by Search (single tap), Flat View (double tap), or Batch Rename Tool (triple tap)"
 msgstr "เลือกโดยการค้นหา: เปิดเลือกโดยการค้นหา (แตะครั้งเดียว), มุมมองแบบแบน (แตะสองครั้ง), หรือเครื่องมือเปลี่ยนชื่อชุด (แตะสามครั้ง)"
 
-#: folderTools.py:718
+#: folderTools.py:719
 msgid "Selected file does not exist"
 msgstr "ไฟล์ที่เลือกไม่มีอยู่"
 
-#: folderTools.py:152
+#: folderTools.py:153
 msgid "Selected item is not a folder"
 msgstr "รายการที่เลือกไม่ใช่โฟลเดอร์"
 
@@ -1845,36 +1948,36 @@ msgstr "รายการที่เลือกไม่มีอยู่อ
 msgid "Selected items are already in the basket"
 msgstr "รายการที่เลือกอยู่ในตะกร้าแล้ว"
 
-#: folderTools.py:1160
+#: folderTools.py:1161
 msgid "Selected {count} items"
 msgstr "เลือกแล้ว {count} รายการ"
 
-#: folderTools.py:1263
+#: folderTools.py:1264
 msgid "Selected {count} items matching {term}"
 msgstr "เลือกแล้ว {count} รายการที่ตรงกับ {term}"
 
-#: folderTools.py:1197
+#: folderTools.py:1198
 msgid "Selected {count} items {ext}"
 msgstr "เลือกแล้ว {count} รายการ {ext}"
 
-#: folderTools.py:1277
+#: folderTools.py:1278
 msgid "Selected {count} top-level items containing matches for {term}"
 msgstr "เลือกแล้ว {count} รายการระดับบนสุดที่มีรายการที่ตรงกับ {term}"
 
-#: contextMenu.py:486
+#: contextMenu.py:515
 msgid "Selection"
 msgstr "การเลือก"
 
-#: folderTools.py:1163
+#: folderTools.py:1164
 msgid "Selection inverted"
 msgstr "สลับการเลือกแล้ว"
 
-#: xPlorer_engine.py:915
-#: xPlorer_engine.py:947
+#: xPlorer_engine.py:916
+#: xPlorer_engine.py:944
 msgid "Selection manager not available"
 msgstr "ตัวจัดการการเลือกไม่สามารถใช้งานได้"
 
-#: xPlorer_engine.py:923
+#: xPlorer_engine.py:920
 msgid "Selection: Select by extension (single tap), invert selection (double tap), or multi-select (triple tap)"
 msgstr "การเลือก: เลือกตามนามสกุล (แตะครั้งเดียว), สลับการเลือก (แตะสองครั้ง), หรือเลือกหลายรายการ (แตะสามครั้ง)"
 
@@ -1886,7 +1989,7 @@ msgstr "การตั้งค่า..."
 msgid "Show"
 msgstr "แสดง"
 
-#: workspaceManager.py:91
+#: workspaceManager.py:127
 msgid "Show paths"
 msgstr "แสดงเส้นทาง"
 
@@ -1906,15 +2009,15 @@ msgstr "ขนาด จากใหญ่ไปเล็ก"
 msgid "Size, smallest to largest"
 msgstr "ขนาด จากเล็กไปใหญ่"
 
-#: contextMenu.py:1006
+#: contextMenu.py:1067
 msgid "Size: calculating..."
 msgstr "ขนาด: กำลังคำนวณ..."
 
-#: contextMenu.py:1008
+#: contextMenu.py:1069
 msgid "Size: {0}"
 msgstr "ขนาด: {0}"
 
-#: contextMenu.py:1064
+#: contextMenu.py:1125
 msgid "Size: {0}{1}"
 msgstr "ขนาด: {0}{1}"
 
@@ -1930,8 +2033,8 @@ msgstr "ไฟล์บางไฟล์จะใช้ชื่อเริ่
 msgid "Sort order"
 msgstr "ลำดับการเรียง"
 
-#: compressionManager.py:174
 #: fileOperations.py:1293
+#: progressDialog.py:56
 msgid "Starting..."
 msgstr "กำลังเริ่มต้น..."
 
@@ -1939,40 +2042,44 @@ msgstr "กำลังเริ่มต้น..."
 msgid "Status"
 msgstr "สถานะ"
 
-#: folderTools.py:2026
+#: progressDialog.py:156
+msgid "Status: {value}"
+msgstr "สถานะ: {value}"
+
+#: folderTools.py:2033
 msgid "Successfully converted {count} folders to headline case"
 msgstr "แปลงโฟลเดอร์ {count} โฟลเดอร์เป็นตัวพิมพ์หัวเรื่องเรียบร้อยแล้ว"
 
-#: folderTools.py:2011
+#: folderTools.py:2018
 msgid "Successfully converted {count} folders to lowercase"
 msgstr "แปลงโฟลเดอร์ {count} โฟลเดอร์เป็นตัวพิมพ์เล็กเรียบร้อยแล้ว"
 
-#: folderTools.py:2020
+#: folderTools.py:2027
 msgid "Successfully converted {count} folders to title case"
 msgstr "แปลงโฟลเดอร์ {count} โฟลเดอร์เป็นตัวพิมพ์หัวเรื่องเรียบร้อยแล้ว"
 
-#: folderTools.py:2005
+#: folderTools.py:2012
 msgid "Successfully converted {count} folders to uppercase"
 msgstr "แปลงโฟลเดอร์ {count} โฟลเดอร์เป็นตัวพิมพ์ใหญ่เรียบร้อยแล้ว"
 
-#: folderTools.py:412
+#: folderTools.py:413
 msgid "Successfully created 1 folder"
 msgstr "สร้าง 1 โฟลเดอร์เรียบร้อยแล้ว"
 
-#: folderTools.py:410
+#: folderTools.py:411
 msgid "Successfully created main folder only"
 msgstr "สร้างเฉพาะโฟลเดอร์หลักเรียบร้อยแล้ว"
 
-#: folderTools.py:414
+#: folderTools.py:415
 msgid "Successfully created {count} of {total} folders"
 msgstr "สร้างโฟลเดอร์ {count} จากทั้งหมด {total} โฟลเดอร์เรียบร้อยแล้ว"
 
-#: folderTools.py:808
-#: folderTools.py:858
+#: folderTools.py:809
+#: folderTools.py:859
 msgid "Successfully created {} folders in '{}'"
 msgstr "สร้าง {} โฟลเดอร์ใน '{}'เรียบร้อยแล้ว"
 
-#: batchRenameManager.py:248
+#: batchRenameManager.py:269
 msgid "Successfully renamed {0} files"
 msgstr "เปลี่ยนชื่อ {0} ไฟล์เรียบร้อยแล้ว"
 
@@ -1980,31 +2087,31 @@ msgstr "เปลี่ยนชื่อ {0} ไฟล์เรียบร้�
 msgid "Successfully {0} {1} items."
 msgstr "{0} {1} รายการเรียบร้อยแล้ว"
 
-#: contextMenu.py:827
+#: contextMenu.py:888
 msgid "TB"
 msgstr "เทราไบต์"
 
-#: contextMenu.py:446
+#: contextMenu.py:475
 msgid "TXT to Folder"
 msgstr "TXT เป็นโฟลเดอร์"
 
-#: batchRenameManager.py:60
+#: batchRenameManager.py:61
 msgid "Tag pattern ([C] counter, [D] date, [N] name, [E] extension)"
 msgstr "รูปแบบแท็ก ([C] ตัวนับ, [D] วันที่, [N] ชื่อ, [E] นามสกุล)"
 
-#: batchRenameManager.py:80
+#: batchRenameManager.py:81
 msgid "Tag pattern (e.g. [N]_[C].[E]):"
 msgstr "รูปแบบแท็ก (เช่น [N]_[C].[E]):"
 
-#: batchRenameManager.py:67
+#: batchRenameManager.py:68
 msgid "Text to find:"
 msgstr "ข้อความที่ต้องการค้นหา:"
 
-#: folderTools.py:1193
+#: folderTools.py:1194
 msgid "The focused item has no file extension"
 msgstr "รายการที่โฟกัสไม่มีนามสกุลไฟล์"
 
-#: robocopyManager.py:542
+#: robocopyManager.py:619
 msgid ""
 "The following {n} item(s) could not be copied:\n"
 "\n"
@@ -2014,7 +2121,7 @@ msgstr ""
 "\n"
 "{items}"
 
-#: freezeManager.py:1119
+#: freezeManager.py:1139
 msgid "The freezer is empty"
 msgstr "ช่องแช่แข็งว่างเปล่า"
 
@@ -2030,11 +2137,19 @@ msgstr "ไม่สามารถแปลงโฟลเดอร์นี้
 msgid "This folder no longer exists: {0}"
 msgstr "โฟลเดอร์นี้ไม่มีอยู่อีกต่อไป: {0}"
 
-#: contextMenu.py:437
+#: progressDialog.py:158
+msgid "Time elapsed: {value}"
+msgstr "เวลาที่ผ่านไป: {value}"
+
+#: progressDialog.py:159
+msgid "Time remaining: {value}"
+msgstr "เวลาที่เหลือ: {value}"
+
+#: contextMenu.py:466
 msgid "Title Case"
 msgstr "ตัวพิมพ์ใหญ่ขึ้นต้นแต่ละคำ"
 
-#: contextMenu.py:846
+#: contextMenu.py:907
 msgid "Today"
 msgstr "วันนี้"
 
@@ -2042,7 +2157,7 @@ msgstr "วันนี้"
 msgid "Top level only"
 msgstr "เฉพาะระดับบนสุดเท่านั้น"
 
-#: contextMenu.py:986
+#: contextMenu.py:1047
 msgid "Total capacity: {0}"
 msgstr "ความจุรวม: {0}"
 
@@ -2050,134 +2165,138 @@ msgstr "ความจุรวม: {0}"
 msgid "Total file size is too large to copy content"
 msgstr "ขนาดไฟล์รวมใหญ่เกินกว่าจะคัดลอกเนื้อหาได้"
 
+#: robocopyManager.py:428
+msgid "Transfer progress"
+msgstr "ความคืบหน้าการถ่ายโอน"
+
 #: createFile.py:215
 msgid "Unable to get current directory after multiple attempts"
 msgstr "ไม่สามารถรับไดเรกทอรีปัจจุบันได้หลังจากพยายามหลายครั้ง"
 
 #: fileOperations.py:1373
-#: xPlorer_engine.py:878
+#: xPlorer_engine.py:880
 msgid "Unable to get current path"
 msgstr "ไม่สามารถรับเส้นทางปัจจุบันได้"
 
-#: folderTools.py:1132
-#: folderTools.py:1484
+#: folderTools.py:1133
+#: folderTools.py:1485
 msgid "Unable to get folder view"
 msgstr "ไม่สามารถรับมุมมองโฟลเดอร์ได้"
 
-#: batchRenameManager.py:386
+#: batchRenameManager.py:407
 msgid "Unable to read the last rename operation"
 msgstr "ไม่สามารถอ่านการดำเนินการเปลี่ยนชื่อล่าสุดได้"
 
-#: batchRenameManager.py:419
+#: batchRenameManager.py:440
 msgid "Undid rename of {0} files"
 msgstr "ยกเลิกการเปลี่ยนชื่อไฟล์ {0} ไฟล์แล้ว"
 
-#: batchRenameManager.py:103
-#: contextMenu.py:396
+#: batchRenameManager.py:104
+#: contextMenu.py:425
 msgid "Undo Last Rename"
 msgstr "เลิกทำ"
 
-#: freezeManager.py:729
-#: freezeManager.py:1081
+#: freezeManager.py:749
+#: freezeManager.py:1101
 msgid "Unfreeze"
 msgstr "ยกเลิกการแช่แข็ง"
 
-#: freezeManager.py:647
+#: freezeManager.py:648
 msgid "Unfreeze &all"
 msgstr "ยกเลิกการแช่แข็งทั้งหมด"
 
-#: contextMenu.py:425
+#: contextMenu.py:454
 msgid "Unfreeze Selected"
 msgstr "ยกเลิกการแช่แข็งรายการที่เลือก"
 
-#: freezeManager.py:711
+#: freezeManager.py:731
 msgid "Unfreeze all"
 msgstr "ยกเลิกการแช่แข็งทั้งหมด"
 
-#: freezeManager.py:730
+#: freezeManager.py:750
 msgid "Unfreeze all files and folders"
 msgstr "ยกเลิกการแช่แข็งไฟล์และโฟลเดอร์ทั้งหมด"
 
-#: freezeManager.py:710
+#: freezeManager.py:730
 msgid "Unfreeze all {count} items?"
 msgstr "ยกเลิกการตรึงรายการทั้งหมด {count} รายการหรือไม่"
 
-#: freezeManager.py:723
+#: freezeManager.py:743
 msgid "Unfreeze all, {count} items"
 msgstr "ยกเลิกการตรึงทั้งหมด, {count} รายการ"
 
-#: freezeManager.py:701
-#: freezeManager.py:1083
+#: freezeManager.py:721
+#: freezeManager.py:1103
 msgid "Unfreeze, {count} items"
 msgstr "ยกเลิกการตรึง, {count} รายการ"
 
-#: contextMenu.py:230
+#: contextMenu.py:232
 msgid "Unpin"
 msgstr "เลิกปักหมุด"
 
-#: workspaceManager.py:323
+#: workspaceManager.py:359
 msgid "Unpin from Top"
 msgstr "เลิกตรึงจากด้านบน"
 
-#: contextMenu.py:259
+#: contextMenu.py:261
 msgid "Unpinned"
 msgstr "เลิกปักหมุดแล้ว"
 
-#: workspaceManager.py:341
+#: workspaceManager.py:377
 msgid "Unpinned: {0}"
 msgstr "เลิกตรึงแล้ว: {0}"
 
-#: contextMenu.py:433
+#: contextMenu.py:462
 msgid "Uppercase"
 msgstr "ตัวพิมพ์ใหญ่"
 
-#: batchRenameManager.py:77
+#: batchRenameManager.py:78
 msgid "Use regular expressions (regex)"
 msgstr "ใช้ นิพจน์ทั่วไป (regex)"
 
-#: contextMenu.py:985
+#: contextMenu.py:1046
 msgid "Used space: {0}"
 msgstr "พื้นที่ที่ใช้: {0}"
 
-#: folderTools.py:1565
+#: folderTools.py:1566
 msgid "Wildcard"
 msgstr "อักขระตัวแทน"
 
-#: contextMenu.py:520
-#: workspaceManager.py:255
+#: contextMenu.py:551
+#: workspaceManager.py:291
 msgid "Workspace Manager"
 msgstr "ตัวจัดการพื้นที่ทำงาน"
 
-#: workspaceManager.py:395
+#: workspaceManager.py:431
 msgid "Workspace deleted: {0}"
 msgstr "ลบพื้นที่ทำงานแล้ว: {0}"
 
-#: workspaceManager.py:210
-#: xPlorer_engine.py:1147
+#: workspaceManager.py:246
+#: xPlorer_engine.py:1128
 msgid "Workspace manager not available"
 msgstr "ตัวจัดการพื้นที่ทำงานไม่พร้อมใช้งาน"
 
-#: workspaceManager.py:81
+#: workspaceManager.py:117
 msgid "Workspace name:"
 msgstr "ชื่อพื้นที่ทำงาน:"
 
-#: workspaceManager.py:545
+#: workspaceManager.py:581
 msgid "Workspace not found: {0}"
 msgstr "ไม่พบพื้นที่ทำงาน: {0}"
 
-#: workspaceManager.py:736
+#: workspaceManager.py:839
 msgid "Workspace saved: {0}"
 msgstr "บันทึกพื้นที่ทำงานแล้ว: {0}"
 
-#: workspaceManager.py:384
+#: workspaceManager.py:420
 msgid "Workspace updated: {0}"
 msgstr "อัปเดตพื้นที่ทำงานแล้ว: {0}"
 
-#: xPlorer_engine.py:1155
+#: xPlorer_engine.py:1136
 msgid "Workspace: Open menu (single tap), add selected folder or save current as workspace (double tap), or edit saved workspaces (triple tap)"
 msgstr "พื้นที่ทำงาน: เปิดเมนู (แตะครั้งเดียว), เพิ่มโฟลเดอร์ที่เลือกหรือบันทึกปัจจุบันเป็นพื้นที่ทำงาน (แตะสองครั้ง), หรือแก้ไขพื้นที่ทำงานที่บันทึกไว้ (แตะสามครั้ง)"
 
-#: contextMenu.py:848
+#: contextMenu.py:909
 msgid "Yesterday"
 msgstr "เมื่อวานนี้"
 
@@ -2190,11 +2309,11 @@ msgstr "ซิป"
 msgid "Zipped {0} items from the basket"
 msgstr "บีบอัด {0} รายการจากตะกร้าแล้ว"
 
-#: contextMenu.py:827
+#: contextMenu.py:888
 msgid "bytes"
 msgstr "ไบต์"
 
-#: compressionManager.py:124
+#: compressionManager.py:175
 msgid "compression failed"
 msgstr "การบีบอัดล้มเหลว"
 
@@ -2202,15 +2321,15 @@ msgstr "การบีบอัดล้มเหลว"
 msgid "copied"
 msgstr "คัดลอกแล้ว"
 
-#: contextMenu.py:508
+#: contextMenu.py:537
 msgid "copy"
 msgstr "คัดลอก"
 
-#: robocopyManager.py:276
-msgid "estimating time remaining"
-msgstr "กำลังประเมินเวลาที่เหลือ"
+#: contextMenu.py:543
+msgid "copy again"
+msgstr "คัดลอกอีกครั้ง"
 
-#: contextMenu.py:855
+#: contextMenu.py:916
 msgid "less than a minute ago"
 msgstr "น้อยกว่าหนึ่งนาทีที่แล้ว"
 
@@ -2222,7 +2341,7 @@ msgstr "ขยายใหญ่สุด"
 msgid "mirror copied"
 msgstr "คัดลอกแบบมิรเรอร์"
 
-#: contextMenu.py:510
+#: contextMenu.py:539
 msgid "move"
 msgstr "ย้าย"
 
@@ -2242,24 +2361,24 @@ msgstr "ไฟล์ใหม่_{index}"
 msgid "no access"
 msgstr "ไม่มีสิทธิ์เข้าถึง"
 
-#: folderTools.py:1723
+#: folderTools.py:1727
 msgid "not select {name}"
 msgstr "ไม่เลือก {name}"
 
-#: contextMenu.py:512
+#: contextMenu.py:541
 msgid "paste"
 msgstr "วาง"
 
-#: folderTools.py:1723
+#: folderTools.py:1727
 msgid "select {name}"
 msgstr "เลือก {name}"
 
-#: contextMenu.py:469
+#: contextMenu.py:498
 msgid "unCompress zip"
 msgstr "แตกไฟล์ซิป"
 
-#: contextMenu.py:91
-#: contextMenu.py:105
+#: contextMenu.py:93
+#: contextMenu.py:107
 msgid "unavailable"
 msgstr "ไม่พร้อมใช้งาน"
 
@@ -2268,21 +2387,21 @@ msgid "unknown date"
 msgstr "ไม่ทราบวันที่"
 
 #: xPlorer_engine.py:313
-#: xPlorer_engine.py:901
-#: xPlorer_engine.py:924
-#: xPlorer_engine.py:940
-#: xPlorer_engine.py:972
-#: xPlorer_engine.py:997
-#: xPlorer_engine.py:1038
-#: xPlorer_engine.py:1080
-#: xPlorer_engine.py:1106
-#: xPlorer_engine.py:1128
-#: xPlorer_engine.py:1156
-#: xPlorer_engine.py:1424
+#: xPlorer_engine.py:902
+#: xPlorer_engine.py:921
+#: xPlorer_engine.py:937
+#: xPlorer_engine.py:965
+#: xPlorer_engine.py:986
+#: xPlorer_engine.py:1027
+#: xPlorer_engine.py:1065
+#: xPlorer_engine.py:1087
+#: xPlorer_engine.py:1109
+#: xPlorer_engine.py:1137
+#: xPlorer_engine.py:1418
 msgid "xPlorer"
 msgstr "xPlorer"
 
-#: contextMenu.py:537
+#: contextMenu.py:568
 msgid "xPlorer Settings"
 msgstr "การตั้งค่า xPlorer"
 
@@ -2290,7 +2409,7 @@ msgstr "การตั้งค่า xPlorer"
 msgid "zipped"
 msgstr "บีบอัดเป็นซิปแล้ว"
 
-#: contextMenu.py:285
+#: contextMenu.py:288
 msgid "{0} (pinned)"
 msgstr "{0} (ปักหมุดแล้ว)"
 
@@ -2321,11 +2440,11 @@ msgstr "พบ {0} ไฟล์"
 msgid "{0} folders"
 msgstr "{0} โฟลเดอร์"
 
-#: contextMenu.py:865
+#: contextMenu.py:926
 msgid "{0} hour ago"
 msgstr "{0} ชั่วโมงที่แล้ว"
 
-#: contextMenu.py:866
+#: contextMenu.py:927
 msgid "{0} hours ago"
 msgstr "{0} ชั่วโมงที่แล้ว"
 
@@ -2334,31 +2453,35 @@ msgstr "{0} ชั่วโมงที่แล้ว"
 msgid "{0} matches found"
 msgstr "พบ {0} รายการที่ตรงกัน"
 
-#: contextMenu.py:859
+#: contextMenu.py:920
 msgid "{0} minute ago"
 msgstr "{0} นาทีที่แล้ว"
 
-#: contextMenu.py:860
+#: contextMenu.py:921
 msgid "{0} minutes ago"
 msgstr "{0} นาทีที่แล้ว"
 
-#: robocopyManager.py:530
+#: robocopyManager.py:409
+msgid "{action} {idx} of {total}: {name}"
+msgstr "{action} {idx} จาก {total}: {name}"
+
+#: robocopyManager.py:607
 msgid "{action} {n} item(s) to {dest}"
 msgstr "{action} {n} รายการ ไปยัง {dest}"
 
-#: robocopyManager.py:518
+#: robocopyManager.py:593
 msgid "{action} {n} item(s) to {dest} ({failed} failed)"
 msgstr "{action} {n} รายการ ไปยัง {dest} (ล้มเหลว {failed})"
 
-#: contextMenu.py:788
+#: contextMenu.py:849
 msgid "{count} files could not be changed"
 msgstr "ไม่สามารถเปลี่ยนไฟล์ได้ {count} ไฟล์"
 
-#: freezeManager.py:460
+#: freezeManager.py:461
 msgid "{count} files could not be made read-only"
 msgstr "ไม่สามารถเปลี่ยนไฟล์ {count} ไฟล์ให้เป็นแบบอ่านอย่างเดียวได้"
 
-#: freezeManager.py:472
+#: freezeManager.py:473
 msgid "{count} files could not be made writable again"
 msgstr "ไม่สามารถทำให้ไฟล์ {count} ไฟล์กลับมาเขียนทับได้อีกครั้ง"
 
@@ -2370,11 +2493,11 @@ msgstr "ไม่สามารถอ่านไฟล์ {count} ไฟล์
 msgid "{count} files created"
 msgstr "สร้าง {count} ไฟล์แล้ว"
 
-#: workspaceManager.py:167
+#: workspaceManager.py:203
 msgid "{count} folders in the list"
 msgstr "มี {count} โฟลเดอร์ในรายการ"
 
-#: freezeManager.py:628
+#: freezeManager.py:629
 msgid "{count} frozen items. {result}"
 msgstr "รายการที่ถูกตรึง {count} รายการ {result}"
 
@@ -2382,39 +2505,31 @@ msgstr "รายการที่ถูกตรึง {count} รายกา
 msgid "{count} items {size}"
 msgstr "{count} รายการ {size}"
 
-#: folderTools.py:1661
+#: folderTools.py:1665
 msgid "{count} matches"
 msgstr "พบ {count} รายการที่ตรงกัน"
 
-#: freezeManager.py:1050
+#: freezeManager.py:1070
 msgid "{count} system locations skipped"
 msgstr "ข้ามตำแหน่งระบบ {count} รายการ"
 
-#: robocopyManager.py:281
-msgid "{h}h {m}m remaining"
-msgstr "เหลือเวลาอีก {h} ชั่วโมง {m} นาที"
-
-#: freezeManager.py:673
+#: freezeManager.py:674
 msgid "{label}, not found"
 msgstr "ไม่พบ {label}"
 
-#: freezeManager.py:675
+#: freezeManager.py:676
 msgid "{label}, replaced by another item"
 msgstr "{label} ถูกแทนที่ด้วยรายการอื่น"
 
-#: robocopyManager.py:283
-msgid "{m}m {s}s remaining"
-msgstr "เหลือเวลาอีก {m} นาที {s} วินาที"
-
-#: workspaceManager.py:297
+#: workspaceManager.py:333
 msgid "{name} (pinned)"
 msgstr "{name} (ปักหมุดแล้ว)"
 
-#: freezeManager.py:1043
+#: freezeManager.py:1063
 msgid "{name} is a system location and cannot be frozen"
 msgstr "{name} เป็นตำแหน่งระบบและไม่สามารถตรึงไว้ได้"
 
-#: freezeManager.py:626
+#: freezeManager.py:627
 msgid "{name} is frozen. {result}"
 msgstr "ตรึง {name} แล้ว {result}"
 
@@ -2434,22 +2549,14 @@ msgstr ""
 msgid "{name}, folder"
 msgstr "โฟลเดอร์ {name}"
 
-#: freezeManager.py:669
+#: freezeManager.py:670
 msgid "{name}, {kind}, in {location}"
 msgstr "{name}, {kind}, ใน {location}"
 
-#: robocopyManager.py:345
-msgid "{pct}% - item {idx}/{total}: {name}"
-msgstr "{pct}% - รายการที่ {idx}/{total}: {name}"
-
-#: folderTools.py:185
+#: folderTools.py:186
 msgid "{subfolders} subfolders and {files} files"
 msgstr "{subfolders} โฟลเดอร์ย่อยและ {files} ไฟล์"
 
-#: contextMenu.py:642
+#: contextMenu.py:673
 msgid "{subfolders} subfolders, {files} files"
 msgstr "{subfolders} โฟลเดอร์ย่อย, {files} ไฟล์"
-
-#: robocopyManager.py:284
-msgid "{s}s remaining"
-msgstr "เหลือเวลาอีก {s} วินาที"
